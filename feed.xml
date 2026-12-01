@@ -1,5 +1,439 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>GBIF Literature Feed</title><link>https://sekitake.github.io/gbif-literature-feed/</link><description>Journal articles from GBIF Literature API where GBIF is used or cited.</description><language>en</language><lastBuildDate>Mon, 30 Nov 2026 01:41:45 GMT</lastBuildDate><item><title>基于MaxEnt的三裂叶豚草在贵州省的潜在地理分布预测</title><link>https://doi.org/10.3969/j.issn.2095-1787.20250078</link><description>DOI: https://doi.org/10.3969/j.issn.2095-1787.20250078
+<rss version="2.0"><channel><title>GBIF Literature Feed</title><link>https://sekitake.github.io/gbif-literature-feed/</link><description>Journal articles from GBIF Literature API where GBIF is used or cited.</description><language>en</language><lastBuildDate>Tue, 01 Dec 2026 09:09:34 GMT</lastBuildDate><item><title>Improving the Prediction of Treefrog Species Vulnerability to Climate Change: The Role of Abundance</title><link>https://doi.org/10.1111/jbi.70289</link><description>DOI: https://doi.org/10.1111/jbi.70289
+Journal: Journal of Biogeography
+Publisher: Wiley
+Published: 2026-07-04
+Authors: C. Rangel, M. M. Weber
+GBIF relevance: GBIF_USED
+
+Aim                     As climate changes intensify over time due to anthropogenic pressures, it is estimated that a global shift in the current biodiversity patterns, including the loss of several species. Amphibians are the most threatened group by climate change and, in addition to distribution shifts, declines in species abundances are also expected. A widely used tool in biodiversity studies for measuring and predicting species' responses to environmental changes is Ecological Niche Models</description><pubDate>Mon, 30 Nov 2026 16:20:45 GMT</pubDate><guid isPermaLink="false">gbif-literature:a1557eaf-aeef-30c6-ac18-6cfad72fd940</guid><category>Journal of Biogeography</category></item><item><title>Phylogenetic Structure and Environment Explain Body Size in North American Killifishes</title><link>https://doi.org/10.1111/jbi.70290</link><description>DOI: https://doi.org/10.1111/jbi.70290
+Journal: Journal of Biogeography
+Publisher: Wiley
+Published: 2026-07-04
+Authors: Manuel A. Galeana‐Rivera, Chris W. Hoagstrom, Wilfredo A. Matamoros
+GBIF relevance: GBIF_USED
+
+Aim                     Investigate maximum‐length patterns in North American killifishes within an evolutionary macroecological framework by examining how body size evolved, how it varies across the geographic range, and how large‐scale environmental variables shape body‐size geography.                                                           Location                     North America.                                                           Taxon                     North American killifishe</description><pubDate>Mon, 30 Nov 2026 16:17:40 GMT</pubDate><guid isPermaLink="false">gbif-literature:43a08121-68eb-3ef9-82c0-566cf42ff5f8</guid><category>Journal of Biogeography</category></item><item><title>Automatyczna klasyfikacja wybranych gatunków ptaków z użyciem sieci LSTM i mechanizmu uwagi na podstawie cyfrowych nagrań wokalizacji</title><link>https://doi.org/10.55225/sti.707</link><description>DOI: https://doi.org/10.55225/sti.707
+Journal: Science, Technology and Innovation
+Publisher: University of Applied Sciences in Tarnow, Poland
+Published: 2026-07-01
+Authors: Marcin Skobel, Robert Wielgat
+GBIF relevance: GBIF_CITED
+
+Cel: Niniejsza praca koncentruje się na opracowaniu i ewaluacji modelu uczenia głębokiego przeznaczonego do klasyfikacji sygnałów dźwiękowych 31 gatunków ptaków. Głównym celem było zbadanie wpływu mechanizmu uwagi typu Luong na zdolność sieci do generalizacji wzorców w danych sekwencyjnych. Materiał i metody: Zastosowano architekturę hybrydową łączącą warstwy długoterminowej pamięci krótkotrwałej (LSTM – Long Short-Term Memory) z globalnym mechanizmem uwagi. Proces przetwarzania danych obejmował</description><pubDate>Mon, 30 Nov 2026 16:09:39 GMT</pubDate><guid isPermaLink="false">gbif-literature:a48e0c7f-cbd1-3275-9fe3-408921c4fda4</guid><category>Science, Technology and Innovation</category></item><item><title>Diversidad florística y estructura del bosque siempreverde piemontano San Pedro de Alejandrino (Santo Domingo, Ecuador),Floristic Diversity and Structure of the San Pedro de Alejandrino Tropical Rainforest (Santo Domingo, Ecuador)</title><link>https://doi.org/10.14483/2256201x.23987</link><description>DOI: https://doi.org/10.14483/2256201x.23987
+Journal: Colombia forestal
+Publisher: Universidad Distrital Francisco Jose de Caldas
+Published: 2026-07-01
+Authors: Génesis Valeria Suatunce Vega, Carlos Luis Sánchez Fonseca, Yorgen Leyton Zambrano Cedeño, Rolando Manuel López Tobar
+GBIF relevance: GBIF_CITED
+
+Se caracterizó la diversidad florística y la estructura del bosque húmedo tropical de San Pedro de Alejandrino ubicado en Santo Domingo, Ecuador. Se establecieron seis parcelas de 400 m² a través de un muestreo sistemático (0.24 ha) y se identificaron 215 individuos con DAP ≥ 10 cm, los cuales se distribuyen en 46 especies, 35 géneros y 20 familias botánicas. Arecaceae y Meliaceae son las familias más representativas. Las especies más abundantes son Wettinia aequatorialis, Pourouma guianensis y </description><pubDate>Mon, 30 Nov 2026 15:44:26 GMT</pubDate><guid isPermaLink="false">gbif-literature:9504801d-d4b9-3481-b4a5-ed5d18e9ed33</guid><category>Colombia forestal</category></item><item><title>Percepciones de estudiantes de sexto grado sobre algunos mamíferos no carismáticos: implicaciones para la enseñanza de la biodiversidad multidimensional en la Escuela Normal Superior de Nocaima, Colombia</title><link>https://doi.org/10.17227/bio-grafia.vol.19.num37-22990</link><description>DOI: https://doi.org/10.17227/bio-grafia.vol.19.num37-22990
+Journal: Bio-grafía
+Publisher: Universidad Pedagogica Nacional
+Published: 2026-07-01
+Authors: Cristian Felipe Sánchez-Peña, Bayron Stick Gil-Bohórquez, Laura Alejandra Mejía-Agudelo
+GBIF relevance: GBIF_CITED
+
+Esta investigación se enmarca en una salida de campo realizada en la Escuela Normal Superior de Nocaima (Cundinamarca, Colombia), en el contexto del seminario “Integralidad del currículo escolar: el caso de la biodiversidad” del Doctorado Interinstitucional en Educación. El objetivo del estudio es analizar las percepciones de estudiantes de sexto grado sobre mamíferos locales clasificados como especies no carismáticas, a partir de las dimensiones estética, emocional y cultural, así como examinar</description><pubDate>Mon, 30 Nov 2026 15:31:56 GMT</pubDate><guid isPermaLink="false">gbif-literature:b8cc8d0b-ab68-3e03-b147-2001313d8f2c</guid><category>Bio-grafía</category></item><item><title>Secuencia en la distribución de muérdago enano ante el cambio climático: subcuenca Río Laxaxalpan, Puebla</title><link>https://doi.org/10.29298/rmcf.v17i96.1655</link><description>DOI: https://doi.org/10.29298/rmcf.v17i96.1655
+Journal: Revista Mexicana de Ciencias Forestales
+Publisher: Revista Mexicana de Ciencias Forestales
+Published: 2026-07-01
+Authors: Ramiro Pérez Miranda, Victor Javier Arriola-Padilla, Leticia Bonilla-Valencia, Ángel Emmanuel Cruz-Estrada, Norma Fernández Alejo
+GBIF relevance: GBIF_USED
+
+Las plantas parásitas constituyen un factor de deterioro para la salud de los bosques, y en los últimos años su distribución se ha extendido debido a las alteraciones climáticas. El objetivo del presente estudio fue determinar la distribución de la idoneidad actual y futura, bajo escenarios de cambio climático, de Arceuthobium globosum en bosques de templados de la subcuenca río Laxaxalpan, Puebla, México. Se utilizó el algoritmo MaxEnt y se evaluó el desempeño del modelo mediante los índices AU</description><pubDate>Mon, 30 Nov 2026 12:16:05 GMT</pubDate><guid isPermaLink="false">gbif-literature:570f7be2-9ddd-3962-9954-6444ea9865fb</guid><category>Revista Mexicana de Ciencias Forestales</category></item><item><title>Citizen science baseline dataset for monitored reef sites around Isla Solarte, Bocas del Toro, Panama (2023–2025)</title><link>https://doi.org/10.1007/s44289-026-00155-z</link><description>DOI: https://doi.org/10.1007/s44289-026-00155-z
+Journal: Discover Oceans
+Publisher: Springer Science and Business Media LLC
+Published: 2026-07-01
+Authors: Paula Sills, Rosie Young
+GBIF relevance: GBIF_CITED
+
+Caribbean coral reefs have experienced long-term declines in coral cover, structural complexity, and ecological function, yet many local reef systems remain underrepresented in sustained monitoring programs. This study presents a citizen science–generated site-level monitoring dataset for five fringing reef sites around Isla Solarte, Bocas del Toro, Panama, collected between 2023 and 2025. The objective was to establish a reproducible monitoring framework and describe reef conditions across thes</description><pubDate>Mon, 30 Nov 2026 11:41:38 GMT</pubDate><guid isPermaLink="false">gbif-literature:3a7626a5-5602-30ba-9b19-abd7e9176a2d</guid><category>Discover Oceans</category></item><item><title>Functional connectivity in China’s coastal MPAs: modeling critical corridors and restoration zones for economic fish under climate change</title><link>https://doi.org/10.3389/fmars.2026.1890963</link><description>DOI: https://doi.org/10.3389/fmars.2026.1890963
+Journal: Frontiers in Marine Science
+Publisher: Frontiers Media SA
+Published: 2026-08-03
+Authors: Han Dong, Xin Fang, Guodong Li, Fangping Cheng, Jiangning Zeng
+GBIF relevance: GBIF_USED
+
+Climate change is reshaping the distributions of marine species and disrupting functional connectivity among protected areas, yet few studies have quantified how these shifts alter the performance of marine protected area (MPA) networks. This study assessed climate-driven changes in functional connectivity for eight economically important fish species across 193 coastal MPAs in China under current conditions and two end-of-century scenarios (SSP1-2.6 and SSP5-8.5, 2090–2100). Ensemble species di</description><pubDate>Mon, 30 Nov 2026 10:55:43 GMT</pubDate><guid isPermaLink="false">gbif-literature:7dc0876a-e863-3a62-b100-98aa6aab6efc</guid><category>Frontiers in Marine Science</category></item><item><title>From historical to interoperable data: Darwin Core Standardisation of selected carabid beetles records in Italy (1977–1993)</title><link>https://doi.org/10.3897/bdj.14.e186831</link><description>DOI: https://doi.org/10.3897/bdj.14.e186831
+Journal: Biodiversity Data Journal
+Publisher: Pensoft Publishers
+Published: 2026-07-02
+Authors: Fabiola Durante, Roberto Pizzolotto
+GBIF relevance: GBIF_USED
+
+Carabid beetles (Coleoptera) are a group of living organisms with characteristics that make them suitable as model organisms for ecological studies, because they are good bioindicators and one of the most widespread beetle families in the world. Although numerous scientific works are available on the different aspects of carabid biology, there is a lack of open and standardised data. This work focuses on carabids present in various Italian habitats, from forests to pastures. Their presence was r</description><pubDate>Mon, 30 Nov 2026 10:23:25 GMT</pubDate><guid isPermaLink="false">gbif-literature:ce63b28d-1362-31d6-8f68-2e200af6eb33</guid><category>Biodiversity Data Journal</category></item><item><title>Strategic process for purchasing raw materials/supplies to manufacture artificial beehives at low cost</title><link>https://doi.org/10.35429/jio.2026.10.17.4.1.7</link><description>DOI: https://doi.org/10.35429/jio.2026.10.17.4.1.7
+Journal: Journal Industrial Organization
+Publisher: ECORFAN
+Published: 2026-07-03
+Authors: Yasmin Soto-Leyva, Arturo Santos-Osorio, Rosalía Bones-Martínez, Mario  Alberto García-Camacho
+GBIF relevance: GBIF_CITED
+
+Implementing a strategic process for acquiring raw materials and supplies is crucial  in the manufacture of beehives for native bees. This process allows for the selection  of high-quality suppliers of raw materials [wood] and supplies [wire for  meliponiculturists, cloves, etc.] that comply with the established standards and  regulations for beehive production. The factors considered in this process are:  quality of raw materials and supplies, compliance with standards and regulations,  competi</description><pubDate>Mon, 30 Nov 2026 08:10:42 GMT</pubDate><guid isPermaLink="false">gbif-literature:0f3122d5-859e-39a8-b3a3-85c6efad03e7</guid><category>Journal Industrial Organization</category></item><item><title>Diversity and Spatiotemporal Atlas of Ticks in the Beijing–Tianjin–Hebei Urban Agglomeration Based on the MaxEnt Model</title><link>https://doi.org/10.3390/vetsci13070651</link><description>DOI: https://doi.org/10.3390/vetsci13070651
+Journal: Veterinary Sciences
+Publisher: MDPI AG
+Published: 2026-07-03
+Authors: Lingling Chen, Wanying Gao, Yang Song, Zihao Huang, Jialing Long
+GBIF relevance: GBIF_USED
+
+Background: This study aims to delineate the present and projected suitable habitats for four dominant tick species in the Beijing–Tianjin–Hebei (BTH) region, providing a spatial basis for targeted tick-borne disease surveillance. Methods: We systematically reviewed the published literature and the Global Biodiversity Information Facility (GBIF) to compile tick occurrence records in the BTH region. A total of 167 geo-referenced occurrence records with verified coordinates were obtained for four </description><pubDate>Mon, 30 Nov 2026 07:57:29 GMT</pubDate><guid isPermaLink="false">gbif-literature:2c521910-6b39-3eb7-8bd7-1fbf3cc3ceea</guid><category>Veterinary Sciences</category></item><item><title>An Overview of the Genus Hyalella Smith, 1874 (Amphipoda, Hyalellidae): Progress and Future Perspectives</title><link>https://doi.org/10.3390/d18110660</link><description>DOI: https://doi.org/10.3390/d18110660
+Journal: Diversity
+Publisher: MDPI AG
+Published: 2026-10-28
+Authors: Giovanna O. Reis, Exequiel R. González, Paula B. Araujo, Giovanna M. Cardoso, Daniela S. Castiglioni
+GBIF relevance: GBIF_USED
+
+Hyalella Smith, 1874, is a diverse and ecologically important genus of freshwater amphipods widely distributed throughout the Americas, occurring from temperate North America to southern South America. Here, we provide a comprehensive overview of the current state of knowledge of Hyalella, integrating historical developments in its study with advances in taxonomy, systematics, biogeography, ecology, reproductive and population biology, and molecular research. Despite substantial progress in rece</description><pubDate>Mon, 30 Nov 2026 00:26:17 GMT</pubDate><guid isPermaLink="false">gbif-literature:d0e9c44c-e90a-338f-965a-504d011366f5</guid><category>Diversity</category></item><item><title>Analysis of Orthoptera Community Structure in Different Steppe Types of Inner Mongolia and Prediction of Suitable Habitats for Orthoptera</title><link>https://doi.org/10.3390/insects17111123</link><description>DOI: https://doi.org/10.3390/insects17111123
+Journal: Insects
+Publisher: MDPI AG
+Published: 2026-10-29
+Authors: Jin-Yao Ma, Yan-Rui Li, Xiao-Shuan Bai, Surnaa TabinKhalkha
+GBIF relevance: GBIF_USED
+
+To clarify the diversity distribution patterns of Orthoptera in Inner Mongolia grasslands and identify key environmental drivers, we systematically collected 28,540 specimens from five steppe types (meadow, typical, desert steppe, steppe desert, and desert), and combined field surveys with MaxEnt modeling using 81 spatially filtered occurrence points to predict suitable habitats. Oedipodinae and Gomphocerinae were the dominant groups. Species richness and Chao1 indices were significantly higher </description><pubDate>Mon, 30 Nov 2026 00:21:11 GMT</pubDate><guid isPermaLink="false">gbif-literature:d0dabf02-3586-3e85-809e-50928f433708</guid><category>Insects</category></item><item><title>Mitigating ecological connectivity loss: A comprehensive “service-habitat-network” approach to ecological network design in the Qilian Mountains</title><link>https://doi.org/10.1016/j.jenvman.2026.131261</link><description>DOI: https://doi.org/10.1016/j.jenvman.2026.131261
+Journal: Journal of Environmental Management
+Publisher: Elsevier BV
+Published: 2026-11-30
+Authors: Xiangbing Han, Jinghu Pan
+GBIF relevance: GBIF_USED
+
+Intensifying climate change and persistent human disturbance have triggered severe habitat fragmentation and biodiversity loss worldwide, among which the decline of ecological connectivity acts as the core driving force. Traditional ecological network construction predominantly depends on Morphological Spatial Pattern Analysis (MSPA) or subjective/equal-weighted superposition of ecosystem services, which cannot capture the nonlinear synergies and trade-offs among multiple services nor integrate </description><pubDate>Mon, 30 Nov 2026 00:13:20 GMT</pubDate><guid isPermaLink="false">gbif-literature:8be7270f-6aa6-37ab-b439-dff13882c173</guid><category>Journal of Environmental Management</category></item><item><title>Vanishing predators: geospatial analysis reveals hidden refuges for threatened felids in Guerrero, Mexico</title><link>https://doi.org/10.32800/abc.2026.49.0019</link><description>DOI: https://doi.org/10.32800/abc.2026.49.0019
+Journal: Animal Biodiversity and Conservation
+Publisher: Consorci del Museu de Ciencies Naturals de Barcelona
+Published: 2026-11-16
+Authors: Y. M. Flores-Monter, F. Ruíz-Gutiérrez, J. F. González-Maya, J. C. Chávez
+GBIF relevance: GBIF_USED
+
+Guerrero is a critical stronghold for Mexico’s six native felid species (Lynx rufus, Puma concolor, Herpailurus yagouaroundi, Leopardus pardalis, Leopardus wiedii, and Panthera onca), yet a lack of data hinders conservation. This study provides the first multi-species geospatial analysis for this region to identify key environmental drivers and map potential distributions. Using CATPCA and ordinary kriging interpolation, for climate surfaces, and spatially thinned maxnet/ENMeval for species dist</description><pubDate>Mon, 30 Nov 2026 00:04:26 GMT</pubDate><guid isPermaLink="false">gbif-literature:c83cad21-1303-35ee-8b58-d1de51bd2020</guid><category>Animal Biodiversity and Conservation</category></item><item><title>Pine needles as a sustainable bioresource for agro-food industry</title><link>https://doi.org/10.1080/10408398.2026.2749036</link><description>DOI: https://doi.org/10.1080/10408398.2026.2749036
+Journal: Critical Reviews in Food Science and Nutrition
+Publisher: Informa UK Limited
+Published: 2026-10-29
+Authors: Sachin Sharma, Priyanka Thakur, Anil Kumar Verma
+GBIF relevance: GBIF_USED
+
+Recently, the interest in renewable plant-derived resources for the agro-food sector has significantly increased as industries seek green and sustainable bioprocess substrates. Pine needles (PN) are produced in large quantities across temperate and subtropical regions yet remain comparatively underexplored despite their cultural and medicinal uses. This review examines PN as a bioresource, focusing on botanical diversity, physicochemical composition (including 15–30% hemicellulose, up to 43% lig</description><pubDate>Sun, 29 Nov 2026 23:57:18 GMT</pubDate><guid isPermaLink="false">gbif-literature:a25bd4f0-4801-35ca-9283-2cb86dc7e0cf</guid><category>Critical Reviews in Food Science and Nutrition</category></item><item><title>First record of the Eastern Dwarf Cricket Stenonemobius bicolor (Orthoptera: Grylloidea) in Slovakia</title><link>https://doi.org/10.83318/m3e4-ch39</link><description>DOI: https://doi.org/10.83318/m3e4-ch39
+Journal: Journal of the Czech Entomological Society
+Publisher: Česká Společnost Entomologická,https://ror.org,https://ror.org/0405wn630,ROR
+Published: 2026-10-25
+Authors: Petr Kočárek, Zdeněk Laštůvka
+GBIF relevance: GBIF_CITED
+
+Stenonemobius bicolor ponticus Gorochov, 1984 (Orthoptera: Grylloidea: Trigonidiidae: Nemobiinae) is a small thermophilic cricket particularly associated with warm, dry environments including xerothermic grasslands, steppe-like vegetation, and semi-arid habitats. This cricket has recently shown a notable increase of records in south-eastern Europe, most likely due to increased sampling efforts. This note reports the first faunistic record of S. bicolor ponticus from Slovakia, based on a female c</description><pubDate>Sun, 29 Nov 2026 23:44:20 GMT</pubDate><guid isPermaLink="false">gbif-literature:55928eab-4514-34a7-bf7a-0e5b9f93febc</guid><category>Journal of the Czech Entomological Society</category></item><item><title>Pseuduvaria andamanica (Annonaceae), a New Species Segregated from P. prainii, with Exclusion of P. reticulata from the Andaman Islands, India</title><link>https://doi.org/10.5735/085.063.0134</link><description>DOI: https://doi.org/10.5735/085.063.0134
+Journal: Annales Botanici Fennici
+Publisher: Finnish Zoological and Botanical Publishing Board
+Published: 2026-10-21
+Authors: Sukdeb Bera, Karthigeyan Kaliyamurthy
+GBIF relevance: GBIF_USED
+
+The present study resolves long-standing taxonomic ambiguities regarding the Andaman Islands endemic Pseuduvaria prainii (Annonaceae). We treat it as a distinct species characterised by a solitary, cordate, glabrous inner-petal gland, and smooth monocarps. We segregate and describe a new species, P. andamanica Sukd. Bera &amp; Karthig., from the Andaman Islands; it was previously misidentified as P. prainii. The new species can be distinguished by its shorter flowering pedicels, smaller flowers, cla</description><pubDate>Sun, 29 Nov 2026 23:17:50 GMT</pubDate><guid isPermaLink="false">gbif-literature:d51384f1-a027-307d-9d19-490a8394076a</guid><category>Annales Botanici Fennici</category></item><item><title>American Marten Habitat Suitability in the Northeastern United States</title><link>https://doi.org/10.1656/045.033.0402</link><description>DOI: https://doi.org/10.1656/045.033.0402
+Journal: Northeastern Naturalist
+Publisher: Humboldt Field Research Institute
+Published: 2026-10-31
+Authors: David Mandell, Michael E. Akresh
+GBIF relevance: GBIF_USED
+
+Martes americana (American Marten, hereinafter Marten) formerly occupied much of the northeastern US, but their range has contracted dramatically since European colonization due to exploitation, habitat destruction, and climate change. Future reintroductions of the Marten could restore them to sections of their former distribution, but research is needed to determine which parts of their former range are still suitable given current climatic and vegetative conditions. To determine the species' c</description><pubDate>Sun, 29 Nov 2026 22:48:43 GMT</pubDate><guid isPermaLink="false">gbif-literature:c8882c7c-1735-3f87-8e6f-c41ecdd7afac</guid><category>Northeastern Naturalist</category></item><item><title>Predicting habitat suitability and evaluating modeled environmental associations of Pinus massoniana under climate change in China</title><link>https://doi.org/10.1016/j.foreco.2026.124390</link><description>DOI: https://doi.org/10.1016/j.foreco.2026.124390
+Journal: Forest Ecology and Management
+Publisher: Elsevier BV
+Published: 2027-01-01
+Authors: Xiaolan Xie, Jun Wang, Yifeng Yang, Xiao Jiang
+GBIF relevance: GBIF_USED
+
+Understanding the suitable habitat and environmental drivers of Pinus massoniana is critical for the management of forest resources. In this study, we integrated occurrence records of P. massoniana with climatic, edaphic, and topographic variables to predict its potentially suitable habitat utilizing MaxEnt, XGBoost, and Random Forest (RF), and assessed projected habitat transitions under multiple Shared Socioeconomic Pathway (SSP) scenarios based on climate projections from the Coupled Model In</description><pubDate>Sun, 29 Nov 2026 22:13:09 GMT</pubDate><guid isPermaLink="false">gbif-literature:55b97a08-3139-3fb5-8baa-2fe2cd4ae557</guid><category>Forest Ecology and Management</category></item><item><title>Typification and historical clarifications of names within the genus Stellaria (Caryophyllaceae) in Ecuador</title><link>https://doi.org/10.1007/s12228-026-09889-8</link><description>DOI: https://doi.org/10.1007/s12228-026-09889-8
+Journal: Brittonia
+Publisher: Springer Science and Business Media LLC
+Published: 2026-10-31
+Authors: Emilio J. Trujillo, Priscilla Muriel
+GBIF relevance: GBIF_USED
+
+As with many other South American genera of Caryophyllaceae, the nomenclature of Stellaria has not been properly addressed. During the development of an ongoing volume in the Flora of Ecuador series, we identified instances of the nomenclatural problems (including issues of typification) in the species of Stellaria from Ecuador that need clarification to avoid taxonomic misinterpretations. In this study, after reviewing the nomenclature of the species, we identified a total of 21 taxon names, of</description><pubDate>Sat, 28 Nov 2026 17:32:44 GMT</pubDate><guid isPermaLink="false">gbif-literature:072341be-c4b5-3ca8-aad6-9c5e2fe27e8c</guid><category>Brittonia</category></item><item><title>Environmental correlates of diversification within the bee genus Melissodes (Hymenoptera: Apidae)</title><link>https://doi.org/10.1093/isd/ixag050</link><description>DOI: https://doi.org/10.1093/isd/ixag050
+Journal: Insect Systematics and Diversity
+Publisher: Oxford University Press (OUP)
+Published: 2026-10-21
+Authors: Christopher G Wilson, Eric R Hagen, Jeremy M Beaulieu
+GBIF relevance: GBIF_USED
+
+For decades, biologists have debated the extent to which extrinsic vs. intrinsic forces drive diversification in various clades. Since the most obvious traits an organism possesses are its intrinsic morphological characters, extrinsic correlates of diversification are often not the focus of model-based evolutionary analyses. However, the environment plays a major role in shaping species turnover, and model-based analyses of the relationships between species turnover and species’ niche characteri</description><pubDate>Sat, 28 Nov 2026 17:27:34 GMT</pubDate><guid isPermaLink="false">gbif-literature:70b38834-9a4b-350b-9822-7ffb2e388258</guid><category>Insect Systematics and Diversity</category></item><item><title>Experimental transplants reveal cryptogam responses to microclimate buffering across a boreal forest‐management gradient</title><link>https://doi.org/10.1111/1365-2664.70669</link><description>DOI: https://doi.org/10.1111/1365-2664.70669
+Journal: Journal of Applied Ecology
+Publisher: Wiley
+Published: 2026-11-25
+Authors: Shengmin Zhang, Jörgen Sjögren, Mari Jönsson
+GBIF relevance: GBIF_USED
+
+Understorey cryptogams are fundamental to forest biodiversity and ecosystem functioning, yet their persistence is increasingly threatened as climate warming and forest harvesting expose them to hotter, drier microclimates. Because stand structure can buffer below‐canopy temperatures and humidity, an important management challenge is to determine whether retention forestry can maintain microclimatic conditions that support sensitive cryptogams.We experimentally transplanted four bryophytes (Hyloc</description><pubDate>Thu, 26 Nov 2026 17:23:51 GMT</pubDate><guid isPermaLink="false">gbif-literature:447eae07-8b3f-3f73-b001-c9cfd24a512b</guid><category>Journal of Applied Ecology</category></item><item><title>Oreos (Oreosomatidae) of the World Ocean. 2. Species of the Genera Neocyttus, Oreosoma, and Pseudocyttus</title><link>https://doi.org/10.1134/s0032945225602180</link><description>DOI: https://doi.org/10.1134/s0032945225602180
+Journal: Journal of Ichthyology
+Publisher: Pleiades Publishing Ltd
+Published: 2026-10-01
+Authors: A. M. Orlov, A. N. Kotlyar, D. V. Pelenev
+GBIF relevance: GBIF_USED
+
+Species of the family Oreosomatidae belonging to the genera Neocyttus , Oreosoma , and Pseudocyttus are reviewed. Information is provided on their morphology, geographic and vertical distributions, selected aspects of their biology, and fisheries. The spiky oreo N. rhomboidalis inhabits subtropical and temperate waters of all oceans in the Southern Hemisphere and has been recorded between 14°40′ and 54°10′ S. The sharpnose oreo N. acanthorhynchus is known mainly from isolated captures on individ</description><pubDate>Wed, 25 Nov 2026 17:08:40 GMT</pubDate><guid isPermaLink="false">gbif-literature:54cd8fdd-e008-30cf-a348-096e79b5473f</guid><category>Journal of Ichthyology</category></item><item><title>Projected Climate‐Induced Range Dynamics of Alburnoides Species in Anatolia Using an Ensemble Species Distribution Model</title><link>https://doi.org/10.1002/aqc.70495</link><description>DOI: https://doi.org/10.1002/aqc.70495
+Journal: Aquatic Conservation: Marine and Freshwater Ecosystems
+Publisher: Wiley
+Published: 2026-10-30
+Authors: Esra Bayçelebi, Sadi Aksu, Gülşah Saç, Phillip Joschka Haubrock, Cüneyt Kaya
+GBIF relevance: GBIF_USED
+
+Freshwater ecosystems harbour a substantial proportion of global biodiversity yet face intense pressure from multiple stressors. Historical models indicate that Türkiye has served as a crucial hub of fish diversification since the Late Miocene, although projections suggest that freshwater biodiversity faces escalating threats. This study investigates the past, present and future distribution dynamics of 14 species belonging to the Alburnoides genus in Türkiye using an ensemble species distributi</description><pubDate>Wed, 25 Nov 2026 16:59:14 GMT</pubDate><guid isPermaLink="false">gbif-literature:2339e436-9e28-3a17-812a-36ed3a6e2467</guid><category>Aquatic Conservation: Marine and Freshwater Ecosystems</category></item><item><title>Does the Lack of Botanical Collections Affect the Knowledge and Conservation of Clusia L. (Clusiaceae) in the State of Amazonas, Brazil?</title><link>https://doi.org/10.1002/fedr.70189</link><description>DOI: https://doi.org/10.1002/fedr.70189
+Journal: Feddes Repertorium
+Publisher: Wiley
+Published: 2026-10-29
+Authors: Tulio Alex Martins Silva, Eliandra Coelho Moraes, Keller Maurício Santos Lucas, Cleissa Oliveira Martins, Layon Oreste Demarchi
+GBIF relevance: GBIF_USED
+
+Gaps in botanical collecting efforts limit our understanding of plant diversity and conservation, especially in megadiverse and poorly sampled regions like the Amazon. Using Clusia L., a species‐rich genus in the Amazon, as a model, this study evaluates how collecting deficits affect knowledge and species richness in Amazonas state, Brazil. We addressed which regions have the largest gaps in Clusia records, how collecting intensity over time influenced knowledge of Clusia diversity, and which sp</description><pubDate>Wed, 25 Nov 2026 16:41:48 GMT</pubDate><guid isPermaLink="false">gbif-literature:2b173fe4-8e27-3f30-be20-e0c74c489d08</guid><category>Feddes Repertorium</category></item><item><title>Liverwort flora of Mt. Ko and adjacent areas (middle Sikhote-Alin, south of the Russian Far East)</title><link>https://doi.org/10.17581/bp.2026.15220</link><description>DOI: https://doi.org/10.17581/bp.2026.15220
+Journal: Botanica Pacifica
+Publisher: Botanical Garden - Institute of the Far Eastern Branch of the RAS
+Published: 2026-10-24
+Authors: Ksenia G. Klimova, Vadim A. Bakalin
+GBIF relevance: GBIF_CITED
+
+The Ko Mt. is located in the northern part of the middle Sikhote-Alin and is the second-highest peak of this mountain system. It lies 200 km south of the highest peak – Tardoki-Yani Mt. – and also has experienced ancient glaciations, which are evidenced by well-preserved glacial landforms that have influenced the liverwort flora formation. The first data on liverwort flora for this area are presented: 123 species and one form are recorded; five species (Biantheridion undulifolium, Calypogeia kam</description><pubDate>Wed, 25 Nov 2026 16:21:48 GMT</pubDate><guid isPermaLink="false">gbif-literature:d46f1d42-e76d-3f34-8c6a-d1cdea43093b</guid><category>Botanica Pacifica</category></item><item><title>New and rare alien vascular plant species in the Republic of Karelia (European Russia)</title><link>https://doi.org/10.14258/turczaninowia.29.3.20</link><description>DOI: https://doi.org/10.14258/turczaninowia.29.3.20
+Journal: Turczaninowia
+Publisher: Altai State University
+Published: 2026-11-05
+Authors: Оksana А. Rudkovskaya
+GBIF relevance: GBIF_USED
+
+The article reports data about alien vascular plant species that are new (two species) or rare (five species) for the flora of Karelia. The first-time findings are Tilia platyphyllos, an escape from cultivation, growing in a forest community on the outskirts of Petrozavodsk, and Verbascum densiflorum in a crack habitat inside the city. Accidentally introduced Verbascum densiflorum was found at its northernmost location in Russia. New locations are reported also for the alien species previously k</description><pubDate>Wed, 25 Nov 2026 15:39:15 GMT</pubDate><guid isPermaLink="false">gbif-literature:4fd19609-ca1e-350f-9ec1-028f16a79648</guid><category>Turczaninowia</category></item><item><title>Predicted Changes in the Distribution Range of Apis cerana in Asia, Europe, and Africa Under Climate Change</title><link>https://doi.org/10.3390/agriculture16212337</link><description>DOI: https://doi.org/10.3390/agriculture16212337
+Journal: Agriculture
+Publisher: MDPI AG
+Published: 2026-10-27
+Authors: Areej A. AlKhalaf, Hossam F. Abou-Shaara, Mohamed I. Imam, Mahmoud Kamal, Sara A. AlAshaal
+GBIF relevance: GBIF_USED
+
+Honeybees play vital roles in pollination, plant reproduction, agricultural productivity, and biodiversity. The Eastern honeybee, Apis cerana, is ecologically and economically important across South, Southeast, and East Asia. This study used an optimized Maximum Entropy (MaxEnt) model to assess current climatic suitability and potential future range dynamics of A. cerana across Asia, Europe, and Africa under SSP126, SSP245, and SSP585 scenarios for 2050 and 2070. The optimal model used the linea</description><pubDate>Wed, 25 Nov 2026 15:28:47 GMT</pubDate><guid isPermaLink="false">gbif-literature:ac45d4b4-d275-3977-9b48-13e5c7619509</guid><category>Agriculture</category></item><item><title>The Sweet Spot: A Holistic Method of Taxonomically Adjusted Range Delineation for Global Unification</title><link>https://doi.org/10.3390/wild3040040</link><description>DOI: https://doi.org/10.3390/wild3040040
+Journal: Wild
+Publisher: MDPI AG
+Published: 2026-10-27
+Authors: Yong Zhang, Deyatima Ghosh, Dallin Bradshaw Kohler, Vishal Kumar Prasad, Sky T. Button
+GBIF relevance: GBIF_USED
+
+Wildlife conservation is an increasing necessity as well as a challenge, partially due to the absence of a consistent framework among countries. One of the basic needs for conservation planning is species range delineation, where a variety of methods are used for mapping species distributions, reflecting the variety in parties providing data as well as the tools and methods used to determine boundaries. So far, a unified method that can be adopted for all types of data and taxonomic units is abs</description><pubDate>Tue, 24 Nov 2026 16:31:42 GMT</pubDate><guid isPermaLink="false">gbif-literature:264376f1-cb60-3cc7-a57b-7366a770a47a</guid><category>Wild</category></item><item><title>Notes on the occurrence of Sida cordata (Burm.f.) Borss.Waalk. (Malvaceae) in Indonesia</title><link>https://doi.org/10.55981/floribunda.2026.17374</link><description>DOI: https://doi.org/10.55981/floribunda.2026.17374
+Journal: Floribunda
+Publisher: National Research and Innovation Agency
+Published: 2026-11-02
+Authors: Arifin Surya Dwipa Septian, Muhammad Rifqi Irsyam, Arifin Surya Dwipa Hariri
+GBIF relevance: GBIF_USED
+
+Sida cordata (Burm.f.) Borss.Waalk. is a widely distributed member of the genus Sida (Malvaceae), yet its modern occurrence and distribution on the mainland of Indonesia remain poorly documented following historical records from the Seribu Islands in 1948. Utilizing virtual herbarium networks and digital specimen examinations from major international repositories (such as Naturalis Biodiversity Center), this study updates the distribution of S. cordata in the region. Based on digital voucher eva</description><pubDate>Tue, 24 Nov 2026 15:49:33 GMT</pubDate><guid isPermaLink="false">gbif-literature:de8e53fd-81d0-3d94-bbcd-9d2c887aa5f5</guid><category>Floribunda</category></item><item><title>Climate-Driven Changes in the Habitat Suitability and Potential Co-Occurrence of Daurian Ground Squirrels and Pikas in Inner Mongolia: Implications for Brucellosis Surveillance</title><link>https://doi.org/10.3390/ani16213387</link><description>DOI: https://doi.org/10.3390/ani16213387
+Journal: Animals
+Publisher: MDPI AG
+Published: 2026-10-27
+Authors: Haiyan Jiang, Nan Yang, Jinyang Dong, Liyan Zhang, Liqiong Yan
+GBIF relevance: GBIF_USED
+
+Where a multi-host pathogen can circulate depends on where its hosts overlap, not on any single host’s range, yet climate-change projections for zoonoses rarely model two hosts jointly or test how a warming signal is channeled toward their overlap. We addressed this gap for brucellosis, which remains endemic across the pastoral landscapes of Inner Mongolia, China, by building ENMeval-optimized MaxEnt niche models for two candidate sylvatic hosts (infection of which with Brucella in this region h</description><pubDate>Tue, 24 Nov 2026 15:38:04 GMT</pubDate><guid isPermaLink="false">gbif-literature:03245ad3-b796-3232-ae2d-ad787e70e547</guid><category>Animals</category></item><item><title>Potentially Suitable Areas for Acanthoscelides obtectus (Say, 1831) in China Under Baseline and Future Climate Conditions Using an Optimized MaxEnt Model</title><link>https://doi.org/10.3390/insects17111103</link><description>DOI: https://doi.org/10.3390/insects17111103
+Journal: Insects
+Publisher: MDPI AG
+Published: 2026-10-26
+Authors: Xunuo He, Zhihao Dang, Hongzhou He, Sihua Yang, Xianfeng Li
+GBIF relevance: GBIF_USED
+
+Acanthoscelides obtectus (Say, 1831) threatens bean production and storage. We assessed its climatic suitability in China using an optimized maximum entropy (MaxEnt) model with seven bioclimatic variables. Final fitting used 342 spatially thinned occurrences and 10,000 background points sampled in proportion to cell area. Projections covered three global climate models, three Shared Socioeconomic Pathways (SSPs), and three future periods. Five-fold outer spatial validation yielded an area under </description><pubDate>Tue, 24 Nov 2026 15:18:16 GMT</pubDate><guid isPermaLink="false">gbif-literature:e43163a7-ce8a-3a63-b40e-ca790143e7b7</guid><category>Insects</category></item><item><title>How many species are there in the genus Tripterygium Hook. f. (Celastraceae)?</title><link>https://doi.org/10.14258/turczaninowia.29.3.21</link><description>DOI: https://doi.org/10.14258/turczaninowia.29.3.21
+Journal: Turczaninowia
+Publisher: Altai State University
+Published: 2026-11-05
+Authors: Ivan A. Savinov
+GBIF relevance: GBIF_USED
+
+Tripterygium Hook. f. is a small East Asian genus in the family Celastraceae, well known as an ornamental plant and for its use in traditional Chinese medicine. Over the years, the genus scope and interpretation of diagnostic characters have varied depending on the understanding of the species concept. This explains the inconsistency in the total number of species among various authors. In total, the list of accepted taxa ranges from one to eight items (T. bullockii, T. doianum, T. hypoglaucum, </description><pubDate>Tue, 24 Nov 2026 15:14:11 GMT</pubDate><guid isPermaLink="false">gbif-literature:a757d5d8-c6d2-338c-a07a-9398ac6ac057</guid><category>Turczaninowia</category></item><item><title>Spatiotemporal dynamics of potential distribution and unprotected habitat of Loddigesia mirabilis , an endemic hummingbird of the Amazonian Andes, Peru</title><link>https://doi.org/10.5751/ace-03124-210213</link><description>DOI: https://doi.org/10.5751/ace-03124-210213
+Journal: Avian Conservation and Ecology
+Publisher: Resilience Alliance, Inc.
+Published: 2026-10-19
+Authors: Gerson Meza-Mori, Betty Guzman, Antonio García-Bravo, Alexander Cotrina-Sanchez, Nilton Rojas-Briceño
+GBIF relevance: GBIF_USED
+
+The Marvelous Spatuletail (Loddigesia mirabilis) is a rare hummingbird endemic to the Amazonian Andes of Peru, and is classified as near threatened, mainly due to habitat loss caused by human activities. Understanding the distribution of its potential habitat under current and future conditions is essential for implementing conservation actions in priority areas. For this purpose, sighting records were collected through field trips and were integrated with data from international databases as we</description><pubDate>Tue, 24 Nov 2026 15:03:18 GMT</pubDate><guid isPermaLink="false">gbif-literature:8d5ac1b7-9d5c-383b-b30b-3a1d8e216a2f</guid><category>Avian Conservation and Ecology</category></item><item><title>青藏高原鸟类多样性: 确定性、随机性与尺度效应</title><link>https://doi.org/10.1360/csb-2026-0165</link><description>DOI: https://doi.org/10.1360/csb-2026-0165
+Journal: Chinese Science Bulletin
+Publisher: Science China Press., Co. Ltd.
+Published: 2026-06-09
+Authors: 塔星 张, 慧玲 胡, 江洪 冉
+GBIF relevance: GBIF_USED
+
+理解生物多样性空间分布的一般规律, 厘清其形成机制与关键影响因素, 对预测生物多样性未来变化趋势并制定科学保护方案具有重要意义. 本研究基于公共数据库和“堆叠物种分布模型”, 在5 km分辨率尺度上估算了青藏高原鸟类物种丰富度、系统发育多样性及功能多样性的空间分布格局, 并分析了生态学中确定性过程与随机过程对这些多样性指标的相对影响. 结果表明, “生态位填充”, 即在有限生态位空间内容纳更多物种, 是在大尺度上驱动青藏高原鸟类多样性自西北向东南递增的主要确定性机制; 而在小尺度上驱动多样性增加的机制可能会发生转换. 此外, 由三维地貌结构所主导的随机扩散过程, 在气候与初级生产力等确定性环境因子的强烈约束下往往被掩盖. 本研究初步阐明了随机过程与确定性过程对青藏高原鸟类多样性分布格局的驱动机制及其相互关系, 为深入理解生物多样性格局的形成机理及制定有针对性的保护策略提供了科学依据.</description><pubDate>Tue, 24 Nov 2026 09:31:16 GMT</pubDate><guid isPermaLink="false">gbif-literature:39c2bf4f-c9cb-305d-836a-c8d9ea29c4e7</guid><category>Chinese Science Bulletin</category></item><item><title>Proteomic taxonomic identification can identify cryptic diversity of Squamata in modern and paleontological specimens</title><link>https://doi.org/10.1038/s41598-025-14392-3</link><description>DOI: https://doi.org/10.1038/s41598-025-14392-3
+Journal: Scientific Reports
+Publisher: Springer Science and Business Media LLC
+Published: 2026-04-28
+Authors: Erin M. Keenan Early, Christopher J. Bell, Matthew J. Collins, Victoria L. Todd, Timothy M. Shanahan
+GBIF relevance: GBIF_USED
+
+Taxonomic identification of fauna is the foundation for multiple lines of ecological and paleoecological inquiry. However, genomic analyses are increasingly finding morphological similarities can mask species diversity. This cryptic diversity is especially relevant to Squamata (snakes, lizards, and amphisbaenians), members of which tend to be morphologically conserved. ZooMS (zooarchaeology by mass spectrometry) is a proteomic method for taxonomic identification primarily applied to mammals and </description><pubDate>Tue, 24 Nov 2026 09:25:51 GMT</pubDate><guid isPermaLink="false">gbif-literature:87a6b5d0-7ac8-374a-bae9-803f8ebc3966</guid><category>Scientific Reports</category></item><item><title>Oplonia doceana sp. nov. (Acanthaceae), from the Doce River basin: first record of the genus for Brazil and insights into Graptophyllinae generic delimitation</title><link>https://doi.org/10.1007/s00606-026-02004-0</link><description>DOI: https://doi.org/10.1007/s00606-026-02004-0
+Journal: Plant Systematics and Evolution
+Publisher: Springer Science and Business Media LLC
+Published: 2026-07-04
+Authors: Paulo Minatel Gonella, Cintia Kameyama, Ulisses Gonçalves Fernandes, Carrie A. Kiel, Eduardo P. Fernandez
+GBIF relevance: GBIF_USED
+
+We describe Oplonia doceana sp. nov. (Acanthaceae), a new species endemic to the campos rupestres of the João Pinto Formation in the Doce River basin, within the Atlantic Forest domain of southeastern Brazil. This is the first confirmed record of Oplonia in Brazil, extending the genus beyond its previously known range in Argentina, Bolivia, Peru, the West Indies, and Madagascar. Phylogenetic analysis based on plastid and nuclear regions supports its placement within Oplonia , where it is recover</description><pubDate>Tue, 24 Nov 2026 09:24:13 GMT</pubDate><guid isPermaLink="false">gbif-literature:66734c28-fd1b-3ce1-a02c-0390d1919910</guid><category>Plant Systematics and Evolution</category></item><item><title>Phantom refugia for fruit-eating migratory fishes in dammed Neotropical rivers</title><link>https://doi.org/10.20935/acadbiol8362</link><description>DOI: https://doi.org/10.20935/acadbiol8362
+Journal: Academia Biology
+Publisher: Academia.edu Journals
+Published: 2026-06-30
+Authors: Edivando Vitor do Couto, Rejane Guimarães Melo, Dayani Bailly, Leonardo da Silva Tomadon, Sandra Bibiana Correa
+GBIF relevance: GBIF_USED
+
+Introduction: Climate change, river impoundment, and riparian degradation act synergistically to threaten Neotropical freshwater biodiversity, yet conservation approaches rarely integrate these stressors simultaneously. We developed a triple mismatch framework combining species distribution models, dam fragmentation analysis, and vegetation condition assessment to identify priority conservation areas for two fruit-eating fish species in the Parana–Paraguay Basin.                   Materials and </description><pubDate>Tue, 24 Nov 2026 09:22:52 GMT</pubDate><guid isPermaLink="false">gbif-literature:39a34a8f-2846-373e-93fb-c044faf5abe5</guid><category>Academia Biology</category></item><item><title>Climate Change May Expand Geographic Distribution of Asian Butterflies Despite Climatic Niche Contraction</title><link>https://doi.org/10.3390/insects17070683</link><description>DOI: https://doi.org/10.3390/insects17070683
+Journal: Insects
+Publisher: MDPI AG
+Published: 2026-07-01
+Authors: Ehsan Rahimi, Chuleui Jung
+GBIF relevance: GBIF_USED
+
+This study presents a nuanced understanding of how butterflies may respond to climate change, suggesting that although many species could experience noticeable contractions in their climatic niches, a substantial number may still have the potential to considerably expand their geographic ranges. We modeled the distributions of 200 butterfly species across Asia using the MaxEnt algorithm. Habitat suitability maps were produced for both current conditions and future scenarios under moderate (SSP24</description><pubDate>Tue, 24 Nov 2026 09:10:59 GMT</pubDate><guid isPermaLink="false">gbif-literature:10d3281d-2552-3b41-8816-1499ed68a65e</guid><category>Insects</category></item><item><title>Capsicum in the hands of tradition: ethnobotanical knowledge and conservation in Indigenous and Quilombola communities</title><link>https://doi.org/10.32859/era.35.16.1-20</link><description>DOI: https://doi.org/10.32859/era.35.16.1-20
+Journal: Ethnobotany Research and Applications
+Publisher: Ilia State University
+Published: 2026-07-13
+Authors: Jéssica Gonsalez Cruz, Carlos Fellipe Meurer de Lima, Daiane Rodeghiero Vahl, Araceli Aguilar-Meléndez, Rosa Lía Barbieri
+GBIF relevance: GBIF_USED
+
+Background: Capsicum peppers are among the oldest domesticated native crops in South America, with their dispersal and usage deeply embedded in the cultural traditions of Indigenous and Quilombola communities. Brazil stands as a significant center of Capsicum diversity, however, ethnobotanical knowledge regarding the relationships between these peppers and the communities that shaped their cultural preeminence remains limited. This study reviews the literature on ethnobotanical knowledge documen</description><pubDate>Tue, 24 Nov 2026 09:04:31 GMT</pubDate><guid isPermaLink="false">gbif-literature:70522e7c-06ec-31dc-9c6e-5b82fb17f742</guid><category>Ethnobotany Research and Applications</category></item><item><title>Spatial association of seabirds and aquatic birds with highly pathogenic avian influenza (H5N1) outbreaks in Brazil: A nationwide ecological and statistical modelling approach</title><link>https://doi.org/10.1371/journal.pone.0350505</link><description>DOI: https://doi.org/10.1371/journal.pone.0350505
+Journal: PLOS One
+Publisher: Public Library of Science (PLoS)
+Published: 2026-07-01
+Authors: Byron Abdel Hernández-Ortiz, Thiago Araujo dos Santos, Camila Michele Appolinário, Angela Maria Arcila-Cardona
+GBIF relevance: GBIF_USED
+
+Identifying wild bird species associated with highly pathogenic avian influenza (HPAI) is essential for optimizing surveillance and mitigating spillover risks. This study analyzes Brazil’s nationwide HPAI surveillance data (up to July 2025), comprising 1,153 records across 127 bird and mammal species from 525 municipalities. Using a multi-model framework—including chi-square association tests, binary logistic regression, and spatial Generalized Additive Models (GAMs). Species–outbreak associatio</description><pubDate>Tue, 24 Nov 2026 09:02:01 GMT</pubDate><guid isPermaLink="false">gbif-literature:16aa201a-fbbe-3e3e-961b-d4e5e37434de</guid><category>PLOS One</category></item><item><title>Genetic diversity, population structure, and demographic history of Fritillaria thunbergii (Liliaceae) based on RAD markers: Implications for conservation and germplasm management</title><link>https://doi.org/10.1016/j.indcrop.2026.123802</link><description>DOI: https://doi.org/10.1016/j.indcrop.2026.123802
+Journal: Industrial Crops and Products
+Publisher: Elsevier BV
+Published: 2026-07-31
+Authors: Yu Liu, Rui-Sen Lu, Jun-Hao Gu, Shan-Shan Li, Min Chen
+GBIF relevance: GBIF_USED
+
+Fritillaria thunbergii (Liliaceae) is an economically and medicinally important species, widely used in traditional Chinese medicine. However, its genetic diversity, population structure, and evolutionary history remain insufficiently understood, limiting its effective conservation and breeding efforts. Here, we generated a genome-wide SNP dataset for F. thunbergii using ddRAD-seq, yielding 18,029 high-quality SNPs. Population genetic analyses revealed substantial variation in genetic diversity </description><pubDate>Tue, 24 Nov 2026 08:57:53 GMT</pubDate><guid isPermaLink="false">gbif-literature:b5525a1f-6c23-3504-9074-75504a1afbc2</guid><category>Industrial Crops and Products</category></item><item><title>How did this plant arrive here? Range expansion of the potentially invasive aquatic macrophyte Sagittaria montevidensis (Alismataceae) to Northeastern Brazil</title><link>https://doi.org/10.1590/1519-6984.303769</link><description>DOI: https://doi.org/10.1590/1519-6984.303769
+Journal: Brazilian Journal of Biology
+Publisher: FapUNIFESP (SciELO)
+Published: 2026-05-29
+Authors: M. C. A. Pestana, E. P. Silva, L. C. Santos-Júnior, R. V. C. Saraiva, R. F. Oliveira
+GBIF relevance: GBIF_USED
+
+Sagittaria montevidensis is an aquatic macrophyte distributed across South America, especially in southern Brazil. In this study, we report the first confirmed record of this species in northeastern Brazil, based on collections from irrigated rice fields in Arari (Maranhão State). The populations observed at the study sites exhibit vigorous active reproduction and show patterns warranting evaluation of possible herbicide resistance, indicating strong potential for establishment and spread in the</description><pubDate>Tue, 24 Nov 2026 08:56:06 GMT</pubDate><guid isPermaLink="false">gbif-literature:4a5f316e-fd5e-37ad-a0ba-a65ea96615fa</guid><category>Brazilian Journal of Biology</category></item><item><title>Traditional uses of native legumes of the Caatinga: an integrative review</title><link>https://doi.org/10.32859/era.35.11.1-14</link><description>DOI: https://doi.org/10.32859/era.35.11.1-14
+Journal: Ethnobotany Research and Applications
+Publisher: Ilia State University
+Published: 2026-07-13
+Authors: Izaias Regis Pereira Junior, Paulo Sérgio Santos-Neves, Eraldo Medeiro Costa Neto
+GBIF relevance: GBIF_CITED
+
+Background: The Caatinga, an exclusively Brazilian phytogeographic domain, hosts remarkable biodiversity and provides essential resources for local populations, who have historically depended on its flora to meet diverse needs. Among its plant groups, the Leguminosae (Fabaceae) stands out as the most representative, with high nutritional and pharmacological potential. However, knowledge regarding the ethnobotanical uses of native legumes by traditional communities remained scattered across the l</description><pubDate>Tue, 24 Nov 2026 08:49:51 GMT</pubDate><guid isPermaLink="false">gbif-literature:a8e66b92-26f6-3365-803e-5c469c630cad</guid><category>Ethnobotany Research and Applications</category></item><item><title>Prediction of Climate Change Impacts on the Suitable Habitat of Hyphantria cunea in China Based on Biomod2 Ensemble Models</title><link>https://doi.org/10.3390/insects17070686</link><description>DOI: https://doi.org/10.3390/insects17070686
+Journal: Insects
+Publisher: MDPI AG
+Published: 2026-07-01
+Authors: Youning Wang, Jiaxu Li, Wang Han
+GBIF relevance: GBIF_USED
+
+Global climate warming has intensified in recent years, with extreme weather events occurring more frequently and severely impacting ecosystems and social production. According to the “China Climate Change Blue Book (2023),” China’s temperature rise rate exceeds the global average, with increasingly significant impacts on ecosystems. Hyphantria cunea, an invasive forest pest first discovered in China in 1979, has spread widely, causing serious damage to forestry and agriculture and posing a sign</description><pubDate>Tue, 24 Nov 2026 08:47:22 GMT</pubDate><guid isPermaLink="false">gbif-literature:0c3573f2-4fba-3b9b-a442-5bbccbcc876d</guid><category>Insects</category></item><item><title>Invasiveness of pongamia, Millettia pinnata (L.) Panigrahi, in South Florida: an observational report</title><link>https://doi.org/10.3391/bir.2026.15.2.04</link><description>DOI: https://doi.org/10.3391/bir.2026.15.2.04
+Journal: BioInvasions Records
+Publisher: Regional Euro-Asian Biological Invasions Centre Oy (REABIC)
+Published: 2026-05-31
+Authors: Seokmin Kim, Zachary Brym, McCoy Murphy, Michael Sthreshley, Deah Lieurance
+GBIF relevance: GBIF_USED
+
+In response to substantial losses in crop production, Florida producers have been seeking alternative species for cultivation. Pongamia (Millettia pinnata / Pongamia pinnata), a fast-growing, subtropical, leguminous tree native to southern Asia, Australia, and the western Pacific islands, has emerged as a potential substitute after a historical period as a landscape ornamental in the region. However, due to its toxicity, prolific production, and ability to disperse long distances along bodies of</description><pubDate>Tue, 24 Nov 2026 08:42:23 GMT</pubDate><guid isPermaLink="false">gbif-literature:f7c5855b-926b-31bf-94e6-6777897ae6af</guid><category>BioInvasions Records</category></item><item><title>A first record of Hypolimnas misippus (Linnaeus, 1764) from nortwest Africa (Lepidoptera: Nymphalidae)</title><link>https://doi.org/10.57065/shilap.1133</link><description>DOI: https://doi.org/10.57065/shilap.1133
+Journal: SHILAP Revista de lepidopterología
+Publisher: Sociedad Hispano-Luso-Americana de Lepidopterologia
+Published: 2026-07-01
+Authors: Idriss Bouam, W. John Tennent, Fouad Bederrar, Abdelkarim Lachichi, Abdelwahab Chedad
+GBIF relevance: GBIF_USED
+
+The Lepidoptera fauna of Algeria is well documented in Mediterranean regions but remains poorly known across the country’s Saharan expanse. We report the first confirmed record of Hypolimnas misippus (Linnaeus, 1764) in northwestern Africa, based on a solitary male observed and photographed in the Ikenouine wetland in Illizi Province, southeastern Algeria. A notable migrant, the status of this species at the edges of its range remains fluid. The Ikenouine specimen is plausibly a naturally disper</description><pubDate>Tue, 24 Nov 2026 08:37:28 GMT</pubDate><guid isPermaLink="false">gbif-literature:b1e4a799-fbfa-3c4c-ab00-6e6cdd429cdf</guid><category>SHILAP Revista de lepidopterología</category></item><item><title>First record of non-native aquatic plant Hydrocharis laevigata (Humb. &amp; Bonpl. ex Willd.) Byng &amp; Christenh. in Czechia</title><link>https://doi.org/10.3391/bir.2026.15.2.05</link><description>DOI: https://doi.org/10.3391/bir.2026.15.2.05
+Journal: BioInvasions Records
+Publisher: Regional Euro-Asian Biological Invasions Centre Oy (REABIC)
+Published: 2026-05-31
+Authors: Michal Vavra
+GBIF relevance: GBIF_CITED
+
+Hydrocharis laevigata (syn. Limnobium laevigatum) is a floating aquatic plant native to Mexico and tropical America. The species has become invasive in Asia, Africa, Australia and North America, and is now spreading through European aquatic habitats. Naturalised populations have been found in Hungary and Spain, and the plant has been observed in Belgium, Germany, The Netherlands, Poland and Sweden. In June 2024, two separate populations were discovered in natural aquatic habitats in the Czech Re</description><pubDate>Tue, 24 Nov 2026 08:34:29 GMT</pubDate><guid isPermaLink="false">gbif-literature:d905522e-c55e-37a6-8b01-2d3d9c030cb3</guid><category>BioInvasions Records</category></item><item><title>Range expansion of the golden jackal (Canis aureus) in Europe</title><link>https://doi.org/10.53452/tu3112</link><description>DOI: https://doi.org/10.53452/tu3112
+Journal: Theriologia Ukrainica
+Publisher: National Museum of Natural History of the National Academy of Sciences of Ukraine
+Published: 2026-06-29
+Authors: Volodymyr Tytar
+GBIF relevance: GBIF_USED
+
+The golden jackal (Canis aureus) is undergoing one of the most rapid and extensive range expansions of any terrestrial carnivore in modern Europe, prompting an urgent need to understand its primary drivers. While climate warming has been widely invoked as a facilitating factor, quantitative evidence linking specific climatic thresholds to the expansion has remained limited. Here, we employ a species distribution modelling (SDM) framework using Maxent, calibrated with 840 spatially thinned occurr</description><pubDate>Tue, 24 Nov 2026 08:32:42 GMT</pubDate><guid isPermaLink="false">gbif-literature:a878c68e-1000-3a6e-b9e2-a720aeb29559</guid><category>Theriologia Ukrainica</category></item><item><title>Climatic niche dynamics and potential range expansion of the invasive cerambycid Xylotrechus chinensis in Europe</title><link>https://doi.org/10.1016/j.baae.2026.07.001</link><description>DOI: https://doi.org/10.1016/j.baae.2026.07.001
+Journal: Basic and Applied Ecology
+Publisher: Elsevier BV
+Published: 2026-08-31
+Authors: Jean-Pierre Rossi, Carole Kerdelhué, Alain Roques
+GBIF relevance: GBIF_USED
+
+Xylotrechus chinensis (Chevrolat, 1852) (Coleoptera: Cerambycidae – tiger longhorn beetle) is an Asian wood-boring species recently detected in Europe, where it is causing significant mortality in Morus trees. We analysed its ecological niche dynamics and tested the hypothesis of a climatic niche shift by comparing the climatic conditions associated with native and invasive populations. Ecological niche analyses allowed us to quantify five processes - abandonment, pioneering, unfilling, expansio</description><pubDate>Tue, 24 Nov 2026 08:30:03 GMT</pubDate><guid isPermaLink="false">gbif-literature:d5c96364-9140-3a42-82c1-9dc0fe1f7bf1</guid><category>Basic and Applied Ecology</category></item><item><title>Environmental filtering and niche differentiation across global hermit crab lineages</title><link>https://doi.org/10.1016/j.marenvres.2026.108236</link><description>DOI: https://doi.org/10.1016/j.marenvres.2026.108236
+Journal: Marine Environmental Research
+Publisher: Elsevier BV
+Published: 2026-06-30
+Authors: Lili Pelayo González, Guillermina Alcaraz
+GBIF relevance: GBIF_USED
+
+Environmental niche structure across large spatial scales provides insight into the processes that shape species distributions in marine systems. Hermit crabs (Paguroidea) are widely distributed benthic crustaceans that occupy a broad range of habitats, from shallow coastal environments to the deep sea. In this study, we analyzed global patterns of habitat suitability and partial environmental niche differentiation among representative hermit crab genera from the families Diogenidae, Paguridae, </description><pubDate>Tue, 24 Nov 2026 08:14:22 GMT</pubDate><guid isPermaLink="false">gbif-literature:d1beef31-9f7e-33a9-b359-16541b409e7f</guid><category>Marine Environmental Research</category></item><item><title>Análisis de la diversidad de quironómidos de la transición andino-amazónica (Caquetá, Colombia): una perspectiva regional,Diversity analysis of Chironomidae from the Andean-Amazonian transition (Caquetá, Colombia): a regional perspective</title><link>https://doi.org/10.15517/y4kf5z72</link><description>DOI: https://doi.org/10.15517/y4kf5z72
+Journal: Revista de Biología Tropical
+Publisher: Universidad de Costa Rica
+Published: 2026-06-30
+Authors: Jhonatan Gutiérrez-Garaviz, Odete Rocha, Marlon Peláez-Rodríguez, Susana Trivinho-Strixino
+GBIF relevance: GBIF_CITED
+
+Introduction: The family Chironomidae is one of the most diverse and abundant groups of aquatic macroinvertebrates in aquatic ecosystems. Objective: To analyze Chironomidae's composition and diversity in the Caquetá department's Andean-Amazonian corridor, Colombia. Methods: Three study zones (Andean, Transition, and Amazonian), each with ten sampling stations, were selected. We conducted four field campaigns to collect biological material and record riverscape characteristics. We assessed alpha </description><pubDate>Tue, 24 Nov 2026 08:12:05 GMT</pubDate><guid isPermaLink="false">gbif-literature:32f44761-64bd-3b81-b49f-aeaaa17a7a2d</guid><category>Revista de Biología Tropical</category></item><item><title>Integrative genomic and pathogenicity analyses reveal emerging Fusarium threats to cacao in Colombia</title><link>https://doi.org/10.1016/j.pmpp.2026.103368</link><description>DOI: https://doi.org/10.1016/j.pmpp.2026.103368
+Journal: Physiological and Molecular Plant Pathology
+Publisher: Elsevier BV
+Published: 2026-07-01
+Authors: Lorena Dávila, Edwin Rodriguez, Alejandro Villabona-Gelvez, José C. Huguet-Tapia, Paola Zuluaga
+GBIF relevance: GBIF_USED
+
+Cacao (Theobroma cacao L.), is a globally important crop with significant economic and social impact, particularly in Colombia, where it supports over 52,000 families and generates more than 62,000 direct and indirect jobs. However, cacao production is severely affected by pathogens, resulting in an estimated 38% annual yield loss. While global pathogens such as Phytophthora palmivora are widespread, others like Moniliophthora spp. and Ceratobasidium theobromae remained regionally restricted. Em</description><pubDate>Tue, 24 Nov 2026 08:09:28 GMT</pubDate><guid isPermaLink="false">gbif-literature:c3b2edfe-94db-3143-977b-8699c81517eb</guid><category>Physiological and Molecular Plant Pathology</category></item><item><title>Toxicity of green energy by-products beryllium and tungsten to temperate freshwater species from a Global Biodiversity Hotspot</title><link>https://doi.org/10.1093/etojnl/vgag094</link><description>DOI: https://doi.org/10.1093/etojnl/vgag094
+Journal: Environmental Toxicology and Chemistry
+Publisher: Oxford University Press (OUP)
+Published: 2026-07-01
+Authors: Helen E Nice, Tim J Storer, Rebecca Fisher, Rick Krassoi
+GBIF relevance: GBIF_CITED
+
+The globally distributed precious metals beryllium and tungsten have recently become elements of interest for environmental regulators due to their presence in mine tailings and their potential to migrate to the broader environment. The chronic toxicity of these elements to freshwater species is poorly understood, which is of particular concern in the Southwest Australia ecoregion, an area classified as a Global Biodiversity Hotspot, given the significant existing and proposed mining activities </description><pubDate>Tue, 24 Nov 2026 08:06:54 GMT</pubDate><guid isPermaLink="false">gbif-literature:f26c34e1-fe05-35a3-97a4-29e79d38b218</guid><category>Environmental Toxicology and Chemistry</category></item><item><title>Biogeography of body size in the common vampire bat ( Desmodus rotundus , Chiroptera) in Colombia</title><link>https://doi.org/10.1093/biolinnean/blag030</link><description>DOI: https://doi.org/10.1093/biolinnean/blag030
+Journal: Biological Journal of the Linnean Society
+Publisher: Oxford University Press (OUP)
+Published: 2026-04-21
+Authors: Karen D Sarmiento-Arias, Diego Soler-Tovar, Oscar Mahecha-J, Laura Ávila-Vargas, Luis E Escobar
+GBIF relevance: GBIF_CITED
+
+Biogeography can illuminate spatial patterns of intraspecific morphological variation along environmental gradients. We evaluated whether body size in the common vampire bat (Desmodus rotundus) varies with climate and elevation across Colombia using 1076 museum and field specimens (1921–2023). Field specimens originated from diverse environmental conditions, including sites with mean annual temperatures ranging from 8.94 to 28.94 °C, annual precipitations from 515 to 7132 mm, and elevations from</description><pubDate>Tue, 24 Nov 2026 08:02:32 GMT</pubDate><guid isPermaLink="false">gbif-literature:eb38f069-3b27-3033-b029-1f253e163010</guid><category>Biological Journal of the Linnean Society</category></item><item><title>Predicting global distribution shifts of Tabanus taeniola under different climate change scenarios</title><link>https://doi.org/10.1038/s41598-026-55413-z</link><description>DOI: https://doi.org/10.1038/s41598-026-55413-z
+Journal: Scientific Reports
+Publisher: Springer Science and Business Media LLC
+Published: 2026-07-03
+Authors: Abdalrahman E. Afifi, Refaat M. Gabre, Areej A. Al-Khalaf, Abeer M. Salem, Fadila Al Salameen
+GBIF relevance: GBIF_USED
+
+Climate change poses a significant threat to global biodiversity, altering species ranges and ecological dynamics. This study investigates the impact of climate change on Tabanus taeniola (Diptera: Tabanidae), a widely distributed horsefly with ecological importance in Africa and South America. Our objective was to model its current habitat suitability and predict future distribution shifts under various climatic scenarios. Using occurrence data from GBIF and and bioclimatic variables from World</description><pubDate>Tue, 24 Nov 2026 07:48:21 GMT</pubDate><guid isPermaLink="false">gbif-literature:861f4570-65fe-3907-a21d-4d6aa64bea63</guid><category>Scientific Reports</category></item><item><title>The changing global distribution of Diplolepis rosae (Hym., Diplolepididae) and potential consequences</title><link>https://doi.org/10.61215/nwjz.2026.22.1.04</link><description>DOI: https://doi.org/10.61215/nwjz.2026.22.1.04
+Journal: North-Western Journal of Zoology
+Publisher: Universitatea din Oradea
+Published: 2026-06-25
+Authors: Robert VERES, Chris LOONEY, Zoltán LÁSZLÓ
+GBIF relevance: GBIF_USED
+
+Human-mediated habitat loss, climate change, and the invasion of alien species often lead to changes in species distribution, community structure, and interspecific interactions, posing significant challenges for conservation biology and ecosystem management. The relationship between gall-inducing insects and their hosts is a model system that provides insight into complex ecological processes and helps identify habitat factors with idiosyncratic influences on species distribution. We explored a</description><pubDate>Tue, 24 Nov 2026 07:43:12 GMT</pubDate><guid isPermaLink="false">gbif-literature:b183dbc4-e2ac-3440-b76d-0d701cc9a81b</guid><category>North-Western Journal of Zoology</category></item><item><title>Abundance-based distribution modelling reveals climate-driven loss of functionally important kelp forest habitat</title><link>https://doi.org/10.1016/j.jenvman.2026.130184</link><description>DOI: https://doi.org/10.1016/j.jenvman.2026.130184
+Journal: Journal of Environmental Management
+Publisher: Elsevier BV
+Published: 2026-07-31
+Authors: Patrick Eskuche-Keith, Heather E. Sugden, Michael T. Burrows, Pippa J. Moore, Clare Fitzsimmons
+GBIF relevance: GBIF_USED
+
+Kelp forests are globally distributed foundational habitats that support coastal biodiversity and underpin key ecosystem services. Kelp taxa are vulnerable to climate-driven environmental change and major shifts at their range edges are expected, yet it remains unclear how populations will respond towards the centre of their distributions. We applied species distribution models using semi-quantitative density records of Laminaria hyperborea (Gunnerus) Foslie (Laminariaceae) to estimate current a</description><pubDate>Tue, 24 Nov 2026 07:40:46 GMT</pubDate><guid isPermaLink="false">gbif-literature:b8e9dae2-a122-3dea-b326-769b310f78fc</guid><category>Journal of Environmental Management</category></item><item><title>The Great Dividing Range as a driver of genetic divergence in a low‐dispersing dragonfly</title><link>https://doi.org/10.1111/een.70109</link><description>DOI: https://doi.org/10.1111/een.70109
+Journal: Ecological Entomology
+Publisher: Wiley
+Published: 2026-07-03
+Authors: Aaron M. Goodman, Ethan R. Tolman, Christopher D. Beatty, Mary E. Blair, John C. Abbott
+GBIF relevance: GBIF_USED
+
+Across complex landscapes, genetic structure can arise through a combination of geographic, ecological and historical processes. In mountain systems, isolation by distance (IBD), environment (IBE) and resistance (IBR) represent three such mechanisms but are often difficult to distinguish. The Great Dividing Range (GDR) of eastern Australia provides an ideal system for evaluating their relative contributions because of its varying elevation and climatic gradients.Here, we investigate the drivers </description><pubDate>Tue, 24 Nov 2026 07:35:23 GMT</pubDate><guid isPermaLink="false">gbif-literature:dbbb1097-2d43-3da5-9679-185a308523d9</guid><category>Ecological Entomology</category></item><item><title>Climate‐driven expansion of rice virus vector pests threatens global food security</title><link>https://doi.org/10.1002/ps.71062</link><description>DOI: https://doi.org/10.1002/ps.71062
+Journal: Pest Management Science
+Publisher: Wiley
+Published: 2026-07-01
+Authors: Deqiang Ai, Juhong Chen, Kun Jiang, Hong Sun, Wenjun Bu
+GBIF relevance: GBIF_USED
+
+BACKGROUND                     Climate change, rice viruses, and viruses vector pests are major threats of global rice production. The future climate could create more suitable habitats for insect vectors that transmit rice viruses. Here we leveraged large‐scale data to examine present and future (2041–2060) suitable habitats of six rice viruses that were transmitted by 10 insect vectors. We associated these habitat predictions with rice cultivation areas to assess potential climate change impac</description><pubDate>Tue, 24 Nov 2026 07:30:52 GMT</pubDate><guid isPermaLink="false">gbif-literature:8007c7ab-7be0-3719-a91c-542f1a31c4ba</guid><category>Pest Management Science</category></item><item><title>Nutrient‐Driven Expansion of Reef Fish Habitat Suitability in Indonesian Waters: A 24‐Year Analysis Reveals Iron and Phosphate as Dominant Drivers</title><link>https://doi.org/10.1111/maec.70109</link><description>DOI: https://doi.org/10.1111/maec.70109
+Journal: Marine Ecology
+Publisher: Wiley
+Published: 2026-07-03
+Authors: Muhammad Arif Nasution, Rika Astuti, Rudi Hermi, Fazril Saputra
+GBIF relevance: GBIF_USED
+
+Understanding the environmental factors associated with reef‐associated fish habitat suitability is important for conservation planning in tropical archipelagic systems, where temperature, nutrient dynamics, productivity, and water quality interact across space and time. This study examined temporal changes in predicted habitat suitability for reef‐associated fish across Indonesian waters from 2000 to 2023. Occurrence records were spatially thinned and modeled using MaxEnt with target‐group back</description><pubDate>Tue, 24 Nov 2026 07:18:04 GMT</pubDate><guid isPermaLink="false">gbif-literature:9854355a-2f2d-3dcf-8cde-2cd86222e712</guid><category>Marine Ecology</category></item><item><title>基于MaxEnt的三裂叶豚草在贵州省的潜在地理分布预测</title><link>https://doi.org/10.3969/j.issn.2095-1787.20250078</link><description>DOI: https://doi.org/10.3969/j.issn.2095-1787.20250078
 Journal: 生物安全学报(中英文)
 Publisher: 生物安全学报(中英文)
 Published: 2026-05-15
@@ -240,14 +674,7 @@ Published: 2026-06-15
 Authors: 曼妮 林, 彬彬 王, 楚涛 郑, 雨璐 莫, 雅宏 邢
 GBIF relevance: GBIF_USED
 
-摘 要 为比较不同扩散阶段外来植物的未来潜在分布格局及其环境响应差异,选取广布入侵种五爪金龙 (Ipomoea cairica (L. ) Sweet)、归化扩散种马齿苋(Portulaca oleracea L. )与潜在入侵种毛马齿苋(Portulaca pilosa L. )为研究对象,采用参数优化后的 MaxEnt 模型进行适生区预测;通过 Bootstrap 重采样量化预测不确定性、结合 多变量环境相似度曲面(MESS)分析识别外推风险,并模拟其在当前及未来两种气候情景( SSP1-2. 6、SSP5-8. 5) 下的分布变化。 结果表明:不同扩散阶段的外来物种主导环境因子存在显著差异;其中,五爪金龙分布同时受温度 因子与人为活动共同调控,马齿苋对人为干扰的响应更为敏感,毛马齿苋分布则主要受气候因子约束。 未来情景 下,3 种外来植物适生区均呈北移趋势,但扩张强度与迁移路径存在差异。 值得关注的是,这 3 种植物适生区在华 南及长江中下游等区域具有较大重叠,且在 SSP1-2. 6 情景下重叠范围更明显,识别出潜在的“共入侵”高风险区。 综上,研究从扩散阶段对比与重叠区识别两</description><pubDate>Fri, 20 Nov 2026 13:17:28 GMT</pubDate><guid isPermaLink="false">gbif-literature:d1015320-8ac5-3f8b-84cc-cf7667db2ae1</guid><category>东北林业大学学报</category></item><item><title>青藏高原鸟类多样性: 确定性、随机性与尺度效应</title><link>https://doi.org/10.1360/csb-2026-0165</link><description>DOI: https://doi.org/10.1360/csb-2026-0165
-Journal: Chinese Science Bulletin
-Publisher: Science China Press., Co. Ltd.
-Published: 2026-06-09
-Authors: 塔星 张, 慧玲 胡, 江洪 冉
-GBIF relevance: GBIF_USED
-
-理解生物多样性空间分布的一般规律, 厘清其形成机制与关键影响因素, 对预测生物多样性未来变化趋势并制定科学保护方案具有重要意义. 本研究基于公共数据库和“堆叠物种分布模型”, 在5 km分辨率尺度上估算了青藏高原鸟类物种丰富度、系统发育多样性及功能多样性的空间分布格局, 并分析了生态学中确定性过程与随机过程对这些多样性指标的相对影响. 结果表明, “生态位填充”, 即在有限生态位空间内容纳更多物种, 是在大尺度上驱动青藏高原鸟类多样性自西北向东南递增的主要确定性机制; 而在小尺度上驱动多样性增加的机制可能会发生转换. 此外, 由三维地貌结构所主导的随机扩散过程, 在气候与初级生产力等确定性环境因子的强烈约束下往往被掩盖. 本研究初步阐明了随机过程与确定性过程对青藏高原鸟类多样性分布格局的驱动机制及其相互关系, 为深入理解生物多样性格局的形成机理及制定有针对性的保护策略提供了科学依据.</description><pubDate>Fri, 20 Nov 2026 13:02:09 GMT</pubDate><guid isPermaLink="false">gbif-literature:39c2bf4f-c9cb-305d-836a-c8d9ea29c4e7</guid><category>Chinese Science Bulletin</category></item><item><title>Prediction of Changes in Potential Suitable Distribution Areas of Peucedanum praeruptorum under Future Climate Scenarios</title><link>https://www.gbif.org/literature/0481c098-516d-3d6d-8143-b81e8d384689</link><description>Journal: 中国农业气象
+摘 要 为比较不同扩散阶段外来植物的未来潜在分布格局及其环境响应差异,选取广布入侵种五爪金龙 (Ipomoea cairica (L. ) Sweet)、归化扩散种马齿苋(Portulaca oleracea L. )与潜在入侵种毛马齿苋(Portulaca pilosa L. )为研究对象,采用参数优化后的 MaxEnt 模型进行适生区预测;通过 Bootstrap 重采样量化预测不确定性、结合 多变量环境相似度曲面(MESS)分析识别外推风险,并模拟其在当前及未来两种气候情景( SSP1-2. 6、SSP5-8. 5) 下的分布变化。 结果表明:不同扩散阶段的外来物种主导环境因子存在显著差异;其中,五爪金龙分布同时受温度 因子与人为活动共同调控,马齿苋对人为干扰的响应更为敏感,毛马齿苋分布则主要受气候因子约束。 未来情景 下,3 种外来植物适生区均呈北移趋势,但扩张强度与迁移路径存在差异。 值得关注的是,这 3 种植物适生区在华 南及长江中下游等区域具有较大重叠,且在 SSP1-2. 6 情景下重叠范围更明显,识别出潜在的“共入侵”高风险区。 综上,研究从扩散阶段对比与重叠区识别两</description><pubDate>Fri, 20 Nov 2026 13:17:28 GMT</pubDate><guid isPermaLink="false">gbif-literature:d1015320-8ac5-3f8b-84cc-cf7667db2ae1</guid><category>东北林业大学学报</category></item><item><title>Prediction of Changes in Potential Suitable Distribution Areas of Peucedanum praeruptorum under Future Climate Scenarios</title><link>https://www.gbif.org/literature/0481c098-516d-3d6d-8143-b81e8d384689</link><description>Journal: 中国农业气象
 Publisher: 中国农业气象
 Published: 2026-06-20
 Authors: 青霞 张, 威 林, 祥鑫 徐, 国春 樊, 一冰 刘
@@ -267,430 +694,4 @@ Published: 2026-06-22
 Authors: 国礼 杨, 小燕 郭, 子豪 陈, 学录 刘, 晓丹 李
 GBIF relevance: GBIF_USED
 
-雷公藤Tripterygium wilfordii Hook. f.是我国重要的药用植物。然而受气候变化和人类活动等因素影响，其自然分布区正面临逐渐萎缩与破碎化的风险。本研究旨在系统评估其当前及未来的适宜生境格局。方法 本研究基于430条物种分布记录，采用空间稀疏化方法降低样本空间分布不均的影响，获得独立分布记录。结合气候、土壤和地形等共53个环境变量，利用变量贡献率、Jackknife检验及多重共线性分析(Pearson |r| ≥ 0.8)筛选关键变量。基于MaxEnt建立一个雷公藤适宜性预测模型，通过调节特征组合(Feature classes, FC)与正则化倍数(Regularization multiplier, RM)优化模型超参数，并以修正的赤池信息准则(Akaike information criterion corrected, AICc)和部分受试者工作特征(Receiver operating characteristic, ROC)曲线为评价指标，最终确定最优模型参数组合(FC = LQT，RM = 2.9)。该模型预测了雷公藤在当前及未来4种共享社会经济路径</description><pubDate>Fri, 20 Nov 2026 10:31:28 GMT</pubDate><guid isPermaLink="false">gbif-literature:2c297b03-572a-3cf3-b195-9e7ec8a66f4e</guid><category>华南农业大学学报</category></item><item><title>气候变化下臭蒿的潜在分布格局变化</title><link>https://doi.org/10.13866/j.azr.2026.08.11</link><description>DOI: https://doi.org/10.13866/j.azr.2026.08.11
-Journal: 干旱区研究
-Publisher: 干旱区研究
-Published: 2026-06-29
-Authors: 壮壮 李, 赟 韩, 发起 张
-GBIF relevance: GBIF_USED
-
-基于优化后的MaxEnt模型，选取臭蒿在青藏高原及其毗邻地区136条分布数据，结合历史（末次盛冰期、全新世中期）、当前、未来时期的39个环境变量，模拟臭蒿在不同气候情景下的潜在适生区，分析制约臭蒿自然分布的关键环境变量并阐述臭蒿分布区的变化趋势。结果表明：模型AUC平均值为0.916，预测结果较为准确。影响臭蒿分布的4个主要环境因子为海拔、人类足迹指数、最湿季度降水量、最暖季度平均温度。在当前气候环境下，臭蒿在青藏高原及周边地区的总适生区面积为1.6×106 km2，高适生区面积为7×104 km2，高度适生区集中在祁连山脉、共和盆地、横断山脉和青藏高原南部雅鲁藏布江流域。历史气候条件下，臭蒿适生区存在向青藏高原西南地区大幅收缩且高适生区严重丧失的趋势。在未来三种气候情景（SSP1-2.6、SSP2-4.5和SSP5-8.5）下，臭蒿总适生区面积均呈现扩张趋势。本研究可为臭蒿资源开发提供数据支持。</description><pubDate>Fri, 20 Nov 2026 09:47:56 GMT</pubDate><guid isPermaLink="false">gbif-literature:9414a823-c75b-36c4-baaa-a19b2bdafeb4</guid><category>干旱区研究</category></item><item><title>新疆黑鹳繁殖期潜在适生区预测及保护空缺分析</title><link>https://doi.org/10.13866/j.azr.2026.08.16</link><description>DOI: https://doi.org/10.13866/j.azr.2026.08.16
-Journal: 干旱区研究
-Publisher: 干旱区研究
-Published: 2026-07-01
-Authors: 迪 吴, 家娟 刘, 洹宇 周, 庆明 吴
-GBIF relevance: GBIF_USED
-
-新疆是我国黑鹳的重要繁殖分布地，利用优化后的MaxEnt模型，预测繁殖期黑鹳在新疆的潜在适生区，分析其影响因子，同时通过ArcGIS软件将适生区与新疆自然保护地进行叠加对比，得到保护空缺，从而为黑鹳种群保护与新疆生物多样性保护提供科学依据。结果表明：（1） 植被覆盖度、土地利用类型、距水源距离、温度季节性变化的标准差是影响黑鹳分布的主要环境因子；（2） 繁殖期黑鹳潜在适生区面积435291.9 km2，占新疆总面积的26.1%，且南疆面积远小于北疆；（3） 现有的自然保护地仅覆盖12.8%的繁殖期黑鹳中、高适生区，其中自然保护区在现有保护覆盖中发挥主要作用。研究揭示了新疆黑鹳繁殖期更偏向于选择有适宜植被覆盖度、离水源距离近、气温变化较缓和的生境。同时，较大的保护空缺显示，新疆亟需优化自然保护地规划，以提升对黑鹳繁殖期栖息地的覆盖与保护成效。</description><pubDate>Fri, 20 Nov 2026 09:43:56 GMT</pubDate><guid isPermaLink="false">gbif-literature:fe6fd39e-7c73-314f-bfa4-94314aa1ee0a</guid><category>干旱区研究</category></item><item><title>HABITAT SUITABILITY AND PREY RICHNESS PREDICT DISTRIBUTION CONSTRAINTS OF THE ENDANGERED DHOLE, Cuon alpinus (MAMMALIA: CARNIVORA) IN WEST SUMATRA</title><link>https://doi.org/10.47605/tapro.v15i1.403</link><description>DOI: https://doi.org/10.47605/tapro.v15i1.403
-Journal: Taprobanica
-Publisher: Research Center for Climate Change, University of Indonesia
-Published: 2026-05-30
-Authors: Inda D. Solina, Wilson Novarino, Muhammad H. Saputra, Rajif Iryadi, Aditya Hani
-GBIF relevance: GBIF_USED
-
-The endangered Cuon alpinus faces severe habitat fragmentation and population decline across Asia, including Sumatra, where both the species and its prey are increasingly threatened. Limited ecological data further constrain conservation efforts. This study identifies suitable habitats for dholes and their prey in West Sumatra using MaxEnt modelling, integrating occurrence data from camera traps, GBIF, and Camera Trap Asia with environmental predictors (altitude, land cover, rivers, roads, and b</description><pubDate>Fri, 20 Nov 2026 09:32:49 GMT</pubDate><guid isPermaLink="false">gbif-literature:0da9526b-28c3-35f6-986c-80106f555905</guid><category>Taprobanica</category></item><item><title>Is There a Chance for Endemics to Survive? Calophaca wolgarica (Lf) Pall. Ex Fisch. in the Era of Global Climate Change</title><link>https://doi.org/10.1134/s2079096126700101</link><description>DOI: https://doi.org/10.1134/s2079096126700101
-Journal: Arid Ecosystems
-Publisher: Pleiades Publishing Ltd
-Published: 2026-03-01
-Authors: A. S. Kashin, A. O. Kondratieva, Yu. I. Kuliseva, R. A. Murtazaliev, I. V. Shilova
-GBIF relevance: GBIF_USED
-
-Research into the patterns of morphological variability by 17 parameters were carried out in 2013, 2014, and 2025 in 19 populations of a paleoendemic of the arid territories of the Russian Plain, the “Maykaragan of the Volga” Calophaca wolgarica (Lf) Pall. Ex Fisch. (Fabaceae) throughout its local range. Nonmetric multidimensional scaling (nMDS) was used to identify the nature of variability and its relationship with environmental factors. It was shown that this relict species is characterized b</description><pubDate>Fri, 20 Nov 2026 09:26:22 GMT</pubDate><guid isPermaLink="false">gbif-literature:1a65be11-4c82-3529-af75-720464bcbfb2</guid><category>Arid Ecosystems</category></item><item><title>Climate-driven phenological shifts and biogeographical constraints of the hydrozoan Velella velella in Mediterranean coastal waters</title><link>https://doi.org/10.3389/fmars.2026.1765862</link><description>DOI: https://doi.org/10.3389/fmars.2026.1765862
-Journal: Frontiers in Marine Science
-Publisher: Frontiers Media SA
-Published: 2026-06-26
-Authors: Clémence Epinoux, Soultana Zervoudaki, Maria Protopapa, Katerina Kikaki, Juan Carlos Molinero
-GBIF relevance: GBIF_USED
-
-The pleustonic hydrozoan                     Velella velella                     forms extensive surface swarms worldwide. However, its ecology and biogeography in the Mediterranean Sea remain poorly documented. This study aims to investigate the biogeography and phenology of                     V. velella                     in the Mediterranean Sea and assess its spatial distribution, seasonal dynamics, and long-term phenological shifts linked to regional warming, while evaluating the contribu</description><pubDate>Thu, 19 Nov 2026 14:03:46 GMT</pubDate><guid isPermaLink="false">gbif-literature:a43c1b6b-8dc9-3efb-a253-9d8ab98fad96</guid><category>Frontiers in Marine Science</category></item><item><title>Molecular assessment of the Italian Oedipoda (Orthoptera: Acrididae)</title><link>https://doi.org/10.14411/eje.2026.019</link><description>DOI: https://doi.org/10.14411/eje.2026.019
-Journal: European Journal of Entomology
-Publisher: Biology Centre, AS CR
-Published: 2026-06-28
-Authors: Alessandra RICCIERI, Fabrizio FREDA, Marco A. BOLOGNA, Paolo FONTANA, Bruno MASSA
-GBIF relevance: GBIF_USED
-
-The genus Oedipoda, comprising 29 species and 16 subspecies, has recently undergone a molecular revision in the Mediterranean, which significantly impacted some Italian taxa. In this study, we aimed to reassess the Italian species of Oedipoda using a molecular approach, specifically to: (a) clarify the unknown phylogenetic affinities of O. cynthiae; (b) define the distribution ranges of O. germanica and O. pentagonalis, considered as vicariants in continental and peninsular Italy; and (c) provid</description><pubDate>Thu, 19 Nov 2026 13:03:48 GMT</pubDate><guid isPermaLink="false">gbif-literature:8a6743b7-17db-3797-a5cb-4b25e4afbaa1</guid><category>European Journal of Entomology</category></item><item><title>Eco‐evolutionary shifts in interactions between a globally invasive plant and below‐ground putative pathogens coincide with shifts in plant performance</title><link>https://doi.org/10.1111/1365-2745.70387</link><description>DOI: https://doi.org/10.1111/1365-2745.70387
-Journal: Journal of Ecology
-Publisher: Wiley
-Published: 2026-06-30
-Authors: Min Sheng, Christoph Rosche, Mohammad Al‐Gharaibeh, Lorinda S. Bullington, Ragan M. Callaway
-GBIF relevance: GBIF_USED
-
-Enemy release may promote plant invasions and trigger rapid evolution in traits related to growth and defence in non‐native populations. However, to what extent plants escape enemies, such as root‐associated pathogens, is little known as comparisons between native and non‐native ranges remain scarce. Also, whether plant–pathogen interactions vary between native and non‐native populations under common garden conditions, and if such differences coincide with plant performance, is poorly understood</description><pubDate>Thu, 19 Nov 2026 12:01:56 GMT</pubDate><guid isPermaLink="false">gbif-literature:e9841e97-dcff-3f3c-95d9-ad1497b6ba99</guid><category>Journal of Ecology</category></item><item><title>Human activities and topographical heterogeneity shape Pinus L. species richness patterns in North America</title><link>https://doi.org/10.1002/oik.11834</link><description>DOI: https://doi.org/10.1002/oik.11834
-Journal: Oikos
-Publisher: Wiley
-Published: 2026-06-30
-Authors: Junjie Yue, Huayong Zhang
-GBIF relevance: GBIF_USED
-
-Understanding the distribution patterns of species richness and their underlying drivers is a fundamental issue in macroecology and biogeography. While climate, soil, topography and human activities are widely recognized as key determinants, their interactive effects on species richness patterns remain underexplored, especially for ecologically and economically valuable Pinus species. Furthermore, the role of indirect effects among variables in shaping these patterns remains incompletely clarifi</description><pubDate>Thu, 19 Nov 2026 11:58:49 GMT</pubDate><guid isPermaLink="false">gbif-literature:6404189e-b118-3588-b88f-c36b2a1bc60d</guid><category>Oikos</category></item><item><title>Evolutionary and biogeographic divergence jointly shape competitive outcomes among Quercus congeners</title><link>https://doi.org/10.1111/1365-2745.70388</link><description>DOI: https://doi.org/10.1111/1365-2745.70388
-Journal: Journal of Ecology
-Publisher: Wiley
-Published: 2026-06-30
-Authors: Robert J. Warren
-GBIF relevance: GBIF_USED
-
-Darwin proposed that competition should be strongest among close relatives because shared ancestry drives functional similarity and ecological overlap. Empirical support for phylogenetic effects on competition has been mixed, with some studies finding that congeners exclude one another and others documenting stable coexistence. This variation reflects differences in spatial scale and environmental context: At regional scales, demographic stochasticity and habitat heterogeneity can obscure compet</description><pubDate>Thu, 19 Nov 2026 11:34:20 GMT</pubDate><guid isPermaLink="false">gbif-literature:596ebd3b-8fcf-3371-b4c6-19ef09a0c7be</guid><category>Journal of Ecology</category></item><item><title>Human activities and climatic factors drive decoupling effects of parasitoids‐invasive agromyzid leafminers</title><link>https://doi.org/10.1002/ps.71050</link><description>DOI: https://doi.org/10.1002/ps.71050
-Journal: Pest Management Science
-Publisher: Wiley
-Published: 2026-06-30
-Authors: Zhenan Jin, Haoxiang Zhao, Shiwei Yuan, Lan Huang, Weijie Wan
-GBIF relevance: GBIF_USED
-
-BACKGROUND                                            Human activities disrupt the parasitoid‐mediated control of invasive alien species by fragmenting habitats and intensifying temperature‐driven pest proliferation. However, the synergistic effects of changes in human‐modified landscapes and climatic gradients on parasitoid–herbivore interactions remain underexplored, limiting integrated pest management. Here, we mapped the habitat suitability and dispersal‐risk corridors of two invasive agromy</description><pubDate>Thu, 19 Nov 2026 11:31:52 GMT</pubDate><guid isPermaLink="false">gbif-literature:a92dfde9-18ab-3159-9854-d378337c8327</guid><category>Pest Management Science</category></item><item><title>Society’s struggle with unwanted species: what centuries of history reveal about species bounty programs</title><link>https://doi.org/10.1038/s44185-026-00132-x</link><description>DOI: https://doi.org/10.1038/s44185-026-00132-x
-Journal: npj Biodiversity
-Publisher: Springer Science and Business Media LLC
-Published: 2026-05-30
-Authors: Julian D. Olden, Jessica O. Diallo, Rachel M. Fricke, Emily Jameson, Rachelle C. Johnson
-GBIF relevance: GBIF_CITED
-
-Species bounty programs, much like bounty hunters charged to bring fugitives to justice, enlist the public to locate and remove unwanted species through financial incentives. With the goal of reducing population sizes, these programs address perceived ecological and economic damage caused by target species. In this study, we provide the first global assessment of species bounty programs, drawing on evidence from both historical and contemporary efforts across diverse regions and cultural context</description><pubDate>Thu, 19 Nov 2026 11:30:50 GMT</pubDate><guid isPermaLink="false">gbif-literature:4cd4225a-c5fb-3fdb-af31-ff2e9bb64518</guid><category>npj Biodiversity</category></item><item><title>Tracking kdr alleles associated with pyrethroid resistance in Aedes albopictus across Italy: a nationwide genotypic dataset by MosqIRIT network</title><link>https://doi.org/10.46471/gigabyte.185</link><description>DOI: https://doi.org/10.46471/gigabyte.185
-Journal: Gigabyte
-Publisher: GigaScience Press
-Published: 2026-07-02
-Authors: Carlo Maria De Marco, Verena Pichler, Federica Gobbo, Sara Manzi, Eleonora Rosso
-GBIF relevance: GBIF_CITED
-
-This data paper presents a curated, georeferenced dataset of the frequencies of the two main target site mutations (V1016G and F1534C) associated with resistance to pyrethroid insecticides in Aedes albopictus in Italy. Populations were collected in 102 out 107 Italian provinces between 2023 and 2025. Specimens were sampled by members of the Mosquito Insecticide Resistance Italian Network (MosqIRIT) as part of RN2 activities within the INF-ACT project. Genotyping was performed on 3,517 individual</description><pubDate>Thu, 19 Nov 2026 11:28:31 GMT</pubDate><guid isPermaLink="false">gbif-literature:03e344e1-6a77-3292-b70e-89a8f09a717f</guid><category>Gigabyte</category></item><item><title>A Targeted Survey of Coleoptera on European Plants in Urban Nova Scotia Uncovers Eight New Agriculturally Relevant Species to Canada</title><link>https://doi.org/10.1649/0010-065x-80.2.151</link><description>DOI: https://doi.org/10.1649/0010-065x-80.2.151
-Journal: The Coleopterists Bulletin
-Publisher: Coleopterists Society
-Published: 2026-06-12
-Authors: Mikko Pentinsaari, Robert S. Anderson, Patrice Bouchard, Adam J. Brunke, Hume B. Douglas
-GBIF relevance: GBIF_CITED
-
-We report eight Palearctic beetle species as new to North America (and Canada), including Coccinellidae: Coccidula rufa (Herbst, 1783), Nephus redtenbacheri (Mulsant, 1846), Platynaspis luteorubra (Goeze, 1777); Nitidulidae: Brassicogethes matronalis (Audisio and Spornraft, 1990); Brentidae: Apion frumentarium (Linnaeus, 1758), Catapion seniculus (Kirby, 1808), Ceratapion onopordi (Kirby, 1808), and Protapion dissimile (Germar, 1817). Of these, C. seniculus is a pest of red clover (Trifolium pra</description><pubDate>Thu, 19 Nov 2026 11:07:11 GMT</pubDate><guid isPermaLink="false">gbif-literature:2e275015-6d6f-3bcd-9bf3-e24148b8e670</guid><category>The Coleopterists Bulletin</category></item><item><title>Genetic erosion and projected habitat loss in the protected Alpine moth Actias isabellae galliaegloria (Lepidoptera: Saturniidae)</title><link>https://doi.org/10.1111/icad.70151</link><description>DOI: https://doi.org/10.1111/icad.70151
-Journal: Insect Conservation and Diversity
-Publisher: Wiley
-Published: 2026-10-27
-Authors: Flora Lambert‐Auger, Marina Querejeta, Stéphane Boyer, Marta Vila, Carlos Lopez‐Vaamonde
-GBIF relevance: GBIF_USED
-
-Montane and specialist insects are particularly vulnerable to habitat loss and climate change. The Spanish Moon Moth (Actias isabellae), a rare and protected species, hosts an isolated Alpine population (subspecies galliaegloria), whose conservation status remains unclear.We combined Restriction‐site Associated DNA sequencing (RADseq) and Ecological Niche Modelling (ENM) to assess its genetic diversity, population structure and environmental vulnerability.Genomic analyses revealed extremely low </description><pubDate>Thu, 19 Nov 2026 10:46:34 GMT</pubDate><guid isPermaLink="false">gbif-literature:e1a73d6d-0c34-32f8-9b7d-a24f3555f235</guid><category>Insect Conservation and Diversity</category></item><item><title>GOTeDNA: A Centralized Interactive Guidance and Reporting Tool for Environmental DNA</title><link>https://doi.org/10.1002/edn3.70374</link><description>DOI: https://doi.org/10.1002/edn3.70374
-Journal: Environmental DNA
-Publisher: Wiley
-Published: 2026-10-27
-Authors: Anaïs Lacoursière‐Roussel, Kayley J. Head, Luke McLean, Melissa K. Morrison, Timothy J. Barrett
-GBIF relevance: GBIF_USED
-
-Environmental DNA (eDNA) is transforming biodiversity monitoring by enabling the generation of high‐volume, machine‐readable biological data. When standardized and accessible, these digital assets can support ecosystem management through advanced computational methods, data integration, and temporal analytics. While substantial methodological guidance exists for eDNA field and laboratory protocols, a major unresolved challenge is determining the optimal timing of sampling. Inadequate alignment b</description><pubDate>Thu, 19 Nov 2026 10:35:07 GMT</pubDate><guid isPermaLink="false">gbif-literature:4c5eee57-0403-3240-800c-137c6a986b70</guid><category>Environmental DNA</category></item><item><title>A combined approach of multi-factor assessment for three ascidians invasion</title><link>https://doi.org/10.1007/s10530-026-03879-3</link><description>DOI: https://doi.org/10.1007/s10530-026-03879-3
-Journal: Biological Invasions
-Publisher: Springer Science and Business Media LLC
-Published: 2026-07-01
-Authors: Hailiang Qi, Di Liu, Bo Dong, Haiyan Yu
-GBIF relevance: GBIF_USED
-
-As widely invasive organisms, ascidians have caused significant economic and ecological damage globally. While significant progress has been made in documenting ascidian invasions globally in recent years, there remains a lack of systematic assessments that comprehensively integrate anthropogenic and biological factors, considering the profound and well-documented link between ascidian invasions and human activities. This study established an ascidian invasion risk assessment system. Firstly, we</description><pubDate>Thu, 19 Nov 2026 10:33:52 GMT</pubDate><guid isPermaLink="false">gbif-literature:ece9fbe2-df2e-3eff-8c6c-e368f507da42</guid><category>Biological Invasions</category></item><item><title>Ecological Cartography: Constructing Plant Species Reference Landscapes From Co‐Occurrence Networks</title><link>https://doi.org/10.1111/jvs.70182</link><description>DOI: https://doi.org/10.1111/jvs.70182
-Journal: Journal of Vegetation Science
-Publisher: Wiley
-Published: 2026-10-26
-Authors: Flemming Skov
-GBIF relevance: GBIF_USED
-
-Aims                     This study presents EcoNetMap, a network‐based framework that uses species co‐occurrence alone to build a fixed reference landscape with a common coordinate system in which species, plots, habitat types and datasets can be located and compared. It functions analogously to a geographic map: Distances encode ecological similarity, and directions correspond to environmental gradients.                                                           Location                     Dem</description><pubDate>Thu, 19 Nov 2026 10:13:48 GMT</pubDate><guid isPermaLink="false">gbif-literature:915b6eff-c5e4-3e38-80b6-d74f5f168e8c</guid><category>Journal of Vegetation Science</category></item><item><title>Japan‐Wide eDNA Surveys Bridge Data Gaps and Reveal Novel Out‐of‐Range Fish Records Across Japan</title><link>https://doi.org/10.1111/ddi.70281</link><description>DOI: https://doi.org/10.1111/ddi.70281
-Journal: Diversity and Distributions
-Publisher: Wiley
-Published: 2026-10-26
-Authors: Ayşe Haruka Oshima Açıkbaş, Erina Kawai, Michael Izumiyama, Jeffrey Jolly, Chengze Li
-GBIF relevance: GBIF_USED
-
-Aim                     Poleward range extensions of marine fishes under climate change are increasingly being reported around the world, but tracking northern latitudinal limits of fish species remains challenging. Occurrence data accumulated from eDNA surveys in Japan could be utilized to detect out‐of‐range occurrences and track cool leading range edges as fish species shift in response to climate change and other anthropogenic impacts into the future.                                         </description><pubDate>Thu, 19 Nov 2026 10:07:57 GMT</pubDate><guid isPermaLink="false">gbif-literature:6f930105-1494-323f-8c25-2d03d31f980e</guid><category>Diversity and Distributions</category></item><item><title>Prediction of the Potential Distribution of Ximenia americana L. in Benin (West Africa) Under the Effect of Climate Change</title><link>https://doi.org/10.36347/sajb.2026.v14i10.005</link><description>DOI: https://doi.org/10.36347/sajb.2026.v14i10.005
-Journal: Scholars Academic Journal of Biosciences
-Publisher: SASPR Edu International Pvt. Ltd
-Published: 2026-10-26
-Authors: TOBADA Plechakov, ASSONGBA Yédjanlognon Faustin, KPOGNIWE Zouvewou Jöel, DJEGO M. G. Julien
-GBIF relevance: GBIF_USED
-
-Ximenia americana L. is a multifunctional indigenous woody species of West Africa, exploited for its food, medicinal and energy uses, but whose distribution could be affected by climate change. This study aimed to model the current and future potential distribution of the species in Benin and to identify the main environmental factors that determine it. The modeling mobilized 902 occurrences (field data and GBIF) and four algorithms (Random Forest [RF], MaxEnt, generalized linear model [GLM] and</description><pubDate>Thu, 19 Nov 2026 09:59:44 GMT</pubDate><guid isPermaLink="false">gbif-literature:49724f25-75e0-3ff6-99b2-fe2cfee2adda</guid><category>Scholars Academic Journal of Biosciences</category></item><item><title>Recent advances in hepatoprotective polysaccharides from medicinal fungi: A decade-long review</title><link>https://doi.org/10.1016/j.chmed.2026.06.005</link><description>DOI: https://doi.org/10.1016/j.chmed.2026.06.005
-Journal: Chinese Herbal Medicines
-Publisher: Elsevier BV
-Published: 2026-06-18
-Authors: Wei Gao, Siqi Gao, Peng Xiao, Weihao Chen, Yong Chen
-GBIF relevance: GBIF_USED
-
-The imbalance between the increasing global prevalence of liver disease and the limited availability of effective drugs highlights the need to develop novel hepatoprotective ingredients. Medicinal fungal polysaccharides (MFPs) have shown promise as hepatoprotective agents owing to their diverse liver-beneficial activities. This review summarizes decade-long advancements in hepatoprotective MFPs studies, including their sources, preparation technologies, chemical structures, hepatoprotective prop</description><pubDate>Wed, 18 Nov 2026 22:20:28 GMT</pubDate><guid isPermaLink="false">gbif-literature:07a539f2-3a2d-3a2a-a431-f9813715783b</guid><category>Chinese Herbal Medicines</category></item><item><title>Presence of Dirofilaria immitis in domestic cats and dogs in Chile: Assessment of monthly infection risk as a preventive tool</title><link>https://doi.org/10.1016/j.crpvbd.2026.100403</link><description>DOI: https://doi.org/10.1016/j.crpvbd.2026.100403
-Journal: Current Research in Parasitology &amp; Vector-Borne Diseases
-Publisher: Elsevier BV
-Published: 2026-12-31
-Authors: Rodrigo Morchón, Alberto Gil-Abad, Elena Infante González-Mohino, Manuel Collado-Cuadrado, Alfonso Balmori-de la Puente
-GBIF relevance: GBIF_USED
-
-Dirofilaria immitis is the causative agent of heartworm disease, a cosmopolitan vector-borne zoonotic disease that affects domestic and wild mammalian animals, and can be fatal, affecting the vascular and pulmonary systems, as well as other systems such as the renal system. The aim of this study was to analyze the monthly risk of D. immitis infection in Chile as a disease prevention tool using Ecological Niche Models (ENM), validated with a seroepidemiological study. Vector presence data (Culex </description><pubDate>Wed, 18 Nov 2026 21:42:41 GMT</pubDate><guid isPermaLink="false">gbif-literature:24d99904-912d-3335-b995-04af13eddc1b</guid><category>Current Research in Parasitology &amp; Vector-Borne Diseases</category></item><item><title>Differing effects of climate change on wild bee nesting groups across Europe</title><link>https://doi.org/10.1016/j.ecoinf.2026.103902</link><description>DOI: https://doi.org/10.1016/j.ecoinf.2026.103902
-Journal: Ecological Informatics
-Publisher: Elsevier BV
-Published: 2026-08-31
-Authors: António Santos, Robin Payne, Manuela Branco, José Carlos Franco
-GBIF relevance: GBIF_USED
-
-Wild bees are declining globally, as well as in Europe, and environmental drivers responsible for it are mainly related to climate change. The complex network of environmental effects on groups of bees, mediated by species traits is still not entirely known, especially regarding nesting traits. Therefore, this study assessed the responses of an assemblage of wild bees, according to nesting strategy, to climate change predictors and their distributions, through time. Seventy species were selected</description><pubDate>Wed, 18 Nov 2026 12:09:49 GMT</pubDate><guid isPermaLink="false">gbif-literature:81902ad9-c7d0-3954-8a9d-2929832c6101</guid><category>Ecological Informatics</category></item><item><title>Topographic fragmentation shapes maternal lineage divergence and plastome variation in the seed dispersal limited alpine herb Rhodiola bupleuroides</title><link>https://doi.org/10.1016/j.pld.2026.06.006</link><description>DOI: https://doi.org/10.1016/j.pld.2026.06.006
-Journal: Plant Diversity
-Publisher: Elsevier BV
-Published: 2026-06-27
-Authors: Jia-Qing Hou, Yi Shi, Yong-Xiu Song, Xin-Yi Yu, Xiao-Yu Jiang
-GBIF relevance: GBIF_USED
-
-The fragmented landscape of the Qinghai–Xizang Plateau (QXP) is widely recognized as a driver of speciation. However, the relative contributions of physical topographic barriers versus environmental heterogeneity in shaping the fine-scale genetic structure of alpine plants remain debated. Particularly for species with limited seed dispersal, population plastomic evidence remains limited regarding the extent to which topographic fragmentation restricts seed-mediated gene flow and contributes to m</description><pubDate>Wed, 18 Nov 2026 12:05:49 GMT</pubDate><guid isPermaLink="false">gbif-literature:11d97a92-8bf7-33a9-a008-7ebd4f50775a</guid><category>Plant Diversity</category></item><item><title>Global warming and environmental heterogeneity drive species richness pattern of Picea in China</title><link>https://doi.org/10.1007/s11056-026-10197-y</link><description>DOI: https://doi.org/10.1007/s11056-026-10197-y
-Journal: New Forests
-Publisher: Springer Science and Business Media LLC
-Published: 2026-06-30
-Authors: Xiangyi Xue, Huayong Zhang, Junjie Yue
-GBIF relevance: GBIF_USED
-
-Global warming has emerged as a key driver of global biodiversity loss, substantially impacting on the geographical distribution and richness patterns of species. Picea , a crucial component of China’s forest ecosystem, plays a vital role in ecological functioning and conservation. This study employed the MaxEnt model and integrated distribution data of 22 Picea species in China to predict historical and future diversity patterns and trends. Additionally, using structural equation modeling (SEM)</description><pubDate>Wed, 18 Nov 2026 12:01:33 GMT</pubDate><guid isPermaLink="false">gbif-literature:ed01fe8a-dcb3-3b85-9c64-0948e1a0fc5e</guid><category>New Forests</category></item><item><title>Predicting range expansion of three tropical fruit flies and risks to pome and stone fruit production in temperate regions</title><link>https://doi.org/10.1093/jee/toag181</link><description>DOI: https://doi.org/10.1093/jee/toag181
-Journal: Journal of Economic Entomology
-Publisher: Oxford University Press (OUP)
-Published: 2026-06-11
-Authors: Jinhong Chen, Jiang Xie, J P Michaud, Xuguo Zhou, Xiaoxia Liu
-GBIF relevance: GBIF_USED
-
-Human activities and climate change are driving the northward expansion of invasive fruit flies (Diptera: Tephritidae), posing increasing threats to temperate fruit production. Here, we combine the MaxEnt model with direct field observations to assess the potential range expansion of three tephritid species—Bactrocera dorsalis, Zeugodacus tau, and Z. cucurbitae—under climate change scenarios through 2060, and to evaluate the associated risks to temperate fruit production. Model projections indic</description><pubDate>Wed, 18 Nov 2026 11:57:04 GMT</pubDate><guid isPermaLink="false">gbif-literature:a3e46cc9-34b6-3518-ada1-0d3e8e93141f</guid><category>Journal of Economic Entomology</category></item><item><title>Genome Scanning Reveals the Genetic Basis of a Color Pattern Morphotype in an Island Population of the European Adder ( Vipera berus )</title><link>https://doi.org/10.1093/gbe/evag144</link><description>DOI: https://doi.org/10.1093/gbe/evag144
-Journal: Genome Biology and Evolution
-Publisher: Oxford University Press (OUP)
-Published: 2026-06-25
-Authors: Nina Casillas, Bent Petersen, Sarah L F Martin, Kjeld Henrik Ophus, Henrik Bringsøe
-GBIF relevance: GBIF_CITED
-
-Color polymorphism is an important trait due to its role in defense strategies, feeding habits, environmental responses such as temperature regulation, and overall fitness. While the genetic basis of color polymorphism is well understood in mammals, it remains relatively understudied in nonavian reptiles. Vipera berus, the European adder, is the most widely distributed and northernmost terrestrial snake in the world. Similar to other European vipers, V. berus exhibits a range of dorsal color pat</description><pubDate>Wed, 18 Nov 2026 11:23:45 GMT</pubDate><guid isPermaLink="false">gbif-literature:775be782-a218-3997-b976-abd53f0bbec6</guid><category>Genome Biology and Evolution</category></item><item><title>Endemic species Allium kujukense Vved. in Kazakhstan: distribution, history, and prospects for study,Қазақстандағы Allium kujukense Vved. эндем түрі: таралуы, тарихы және зерттеу перспективалары,Эндемичный вид Allium kujukense Vved. в Казахстане: распространение, история и перспективы изучения</title><link>https://doi.org/10.31489/2026feb2/105-117</link><description>DOI: https://doi.org/10.31489/2026feb2/105-117
-Journal: Fundamental and Experimental Biology
-Publisher: Karagandy University of the name of academician E.A. Buketov
-Published: 2026-06-26
-Authors: Anna Ivashchenko, Moldir Yermagambetova
-GBIF relevance: GBIF_CITED
-
-The article presents the results of a comprehensive analysis of the distribution of Allium kujukense Vved., a rare paleoendemic species of the mountains of southern Kazakhstan, based on the study of herbarium materials and modern electronic databases. A total of 49 documented records were analyzed, including 43 herbarium specimens from collections in Kazakhstan (AA) and Russia (MW, LE), as well as the collections of the Institute of Plant Biology and Biotechnology (IPBB), and 6 occurrence record</description><pubDate>Wed, 18 Nov 2026 10:41:58 GMT</pubDate><guid isPermaLink="false">gbif-literature:0357124f-916c-396c-9573-6dc6c6b054ad</guid><category>Fundamental and Experimental Biology</category></item><item><title>How did climate drive the historical distribution of relict plants: a case study on Metasequoia using deep-time ecological niche modelling</title><link>https://doi.org/10.7717/peerj.21192</link><description>DOI: https://doi.org/10.7717/peerj.21192
-Journal: PeerJ
-Publisher: PeerJ
-Published: 2026-06-22
-Authors: Junmei Chen, Ai Song, Li Wang, Shufeng Li, Tao Su
-GBIF relevance: GBIF_USED
-
-Relict plants are those that once had a wide distribution but are now restricted to small areas. It is important to study the process of their distribution in the geological past to better understand the climatic factors that shape their current distribution.                     Metasequoia                     is one of the best-known genera of relict plants in Asia, with rich fossil records dating back to the Late Cretaceous. In this study, we used Deep-time Ecological Niche Modelling (DENM) an</description><pubDate>Wed, 18 Nov 2026 10:39:04 GMT</pubDate><guid isPermaLink="false">gbif-literature:710454e3-8d40-3051-b085-fe42e8c234b1</guid><category>PeerJ</category></item><item><title>Contrasting geographic patterns of parasite and hantavirus diversity in the rodent Oligoryzomys longicaudatus (Rodentia, Cricetidae)</title><link>https://doi.org/10.1371/journal.pntd.0014424</link><description>DOI: https://doi.org/10.1371/journal.pntd.0014424
-Journal: PLOS Neglected Tropical Diseases
-Publisher: Public Library of Science (PLoS)
-Published: 2026-06-26
-Authors: Reilly N. Brennan, R. Eduardo Palma, Sally L. Paulson, Wendy C. Hernández-Mazariegos, Luis E. Escobar
-GBIF relevance: GBIF_USED
-
-Host–parasite interactions arise from a complex interplay of evolutionary history, ecological context, and community structure, yet these dimensions are rarely examined together. Here, we introduce a unified framework that links the macroevolutionary processes shaping host–parasite associations with the microevolutionary dynamics driving intraspecific viral and host diversity. This approach reveals how evolutionary and ecological forces jointly structure parasite and viral diversity across a hos</description><pubDate>Wed, 18 Nov 2026 10:29:44 GMT</pubDate><guid isPermaLink="false">gbif-literature:edd9a73a-42f2-3726-b86e-51040dee6bae</guid><category>PLOS Neglected Tropical Diseases</category></item><item><title>Remotely-sensed vegetation and habitat structure can serve as suitable surrogates to predict the distribution of a micro-endemic bird species</title><link>https://doi.org/10.3112/erdkunde.2026.02.04</link><description>DOI: https://doi.org/10.3112/erdkunde.2026.02.04
-Journal: ERDKUNDE
-Publisher: Erdkunde
-Published: 2026-06-26
-Authors: Edwin Zárate, Christine Wallis, Vinicio Santillán, Roland Brandl, Nina Farwig
-GBIF relevance: GBIF_USED
-
-Biodiversity is increasingly threatened by human land use and climate change, making predictive modeling crucial for conservation planning and the identification of priority conservation areas. Large-scale species distribution projections can be improved by integrating remotely sensed vegetation indices, as they reflect important vegetation and habitat characteristics. The Normalized Difference Vegetation Index (NDVI) and Normalized Difference Water Index (NDWI) indicate vegetation productivity,</description><pubDate>Wed, 18 Nov 2026 10:26:16 GMT</pubDate><guid isPermaLink="false">gbif-literature:49070689-1a07-30b7-96d7-9108e328d838</guid><category>ERDKUNDE</category></item><item><title>Seed disperser connectivity in a heterogeneous landscape of the Colombian Coffee Region</title><link>https://doi.org/10.1371/journal.pone.0351834</link><description>DOI: https://doi.org/10.1371/journal.pone.0351834
-Journal: PLOS One
-Publisher: Public Library of Science (PLoS)
-Published: 2026-06-26
-Authors: Isabel Cristina Restrepo-Carvajal, Nicola Clerici, Swanni T. Alvarado
-GBIF relevance: GBIF_CITED
-
-Habitat fragmentation is a major threat to biodiversity in tropical montane ecosystems, where limited forest cover and steep elevational gradients can strongly constrain species movement and connectivity between habitat fragments. We assessed landscape fragmentation, functional connectivity of habitat patches for four seed-dispersing mammals (i.e., the capacity of species to move among habitat patches), and conservation priorities in the Colombian Coffee Region, a highly transformed Andean lands</description><pubDate>Wed, 18 Nov 2026 10:09:17 GMT</pubDate><guid isPermaLink="false">gbif-literature:f2e454e9-94b4-3d46-96ab-23c824710fcf</guid><category>PLOS One</category></item><item><title>Climate-driven Range Shifts Threaten Keystone Endemic Figs of Java: Complementing IUCN Red List Assessment with Species Distribution Modelling to Guide Conservation Priorities</title><link>https://doi.org/10.55981/reinwardtia.2026.635</link><description>DOI: https://doi.org/10.55981/reinwardtia.2026.635
-Journal: Reinwardtia
-Publisher: National Research and Innovation Agency
-Published: 2026-06-26
-Authors: Rosniati Apriani Risna, Ade Yusup Yuswandi, Dian Latifah, Damayanti Buchori, Jack Francis Plummer
-GBIF relevance: GBIF_USED
-
-Version 2 Note: This article was updated on 29 June 2026 to correct an omission where Angga Irfandi Yudistira as a co-author was left out of the Indonesian abstract. The author has now been added to the official author list following approval from all original authors and the editorial board. Check the updated Galley PDF RISNA, R. A., LUGHADHA, E. N., PRASETYO, L. B., SUTOMO, AIDI, M. N., BUCHORI, D., PLUMMER, J., LATIFAH, D., YUSWANDI, A. Y.  &amp; YUDISTIRA, A. I. 2026. Climate-driven range shifts</description><pubDate>Wed, 18 Nov 2026 10:00:41 GMT</pubDate><guid isPermaLink="false">gbif-literature:83d8f253-ef7b-369b-a31d-e61bede08175</guid><category>Reinwardtia</category></item><item><title>Record of Coendou mexicanus (Kerr, 1792) (Rodentia, Erethizontidae) in an oil palm monoculture plantation with comments on its threats in Chiapas, Mexico</title><link>https://doi.org/10.47603/mano.v12n1.570</link><description>DOI: https://doi.org/10.47603/mano.v12n1.570
-Journal: Mammalogy Notes
-Publisher: Sociedad Colombiana de Mastozoologia
-Published: 2026-06-27
-Authors: Angel I. Contreras-Calvario, Erika García-Casimiro, César Camilo Julián Caballero
-GBIF relevance: GBIF_USED
-
-The biology of the Mexican hairy dwarf porcupine, Coendou mexicanus, remains poorly documented, including its distribution and ecology. We report a new direct observation of a juvenile C. mexicanus in the municipality of Mapastepec, Chiapas, Mexico, within an oil palm monoculture plantation and highlight the threats it faces due to the expansion of agricultural activities. The transformation of natural forests into monocultures reduces resource availability for the species, increasing its vulner</description><pubDate>Wed, 18 Nov 2026 09:43:02 GMT</pubDate><guid isPermaLink="false">gbif-literature:7f25c024-b030-3dbf-908d-43a05a2dcb4a</guid><category>Mammalogy Notes</category></item><item><title>The Silphinae (Staphylinidae) and Agyrtidae of Kentucky with an illustrated key to the fauna of eastern North America</title><link>https://doi.org/10.11646/zootaxa.5839.1.3</link><description>DOI: https://doi.org/10.11646/zootaxa.5839.1.3
-Journal: Zootaxa
-Publisher: Magnolia Press
-Published: 2026-06-25
-Authors: ERIC G. CHAPMAN, MELISSA D CLARKSON, CHARLES E WRIGHT, JULIAN R. DUPUIS
-GBIF relevance: GBIF_USED
-
-The carrion beetle fauna (Staphylinidae: Silphinae) of eastern North America has seen some recent changes and additions in the past decade. Two species of Silpha have been introduced and have become established and Nicrophorus vespilloides was discovered to be two species. In this paper, we present a fully illustrated key to the Silphinae of eastern North America (U.S. states entirely east of the Mississippi River and Canadian provinces east of the Ontario-Manitoba border) that reflects these fa</description><pubDate>Wed, 18 Nov 2026 09:06:56 GMT</pubDate><guid isPermaLink="false">gbif-literature:c3046e23-3d17-3bc7-87cb-aff97a1dc19e</guid><category>Zootaxa</category></item><item><title>Rarely reported Planothidium Round et Bukhtiyarova (Bacillariophyceae) from flowing waters of southern Poland</title><link>https://doi.org/10.26881/oahs-2026.1.11</link><description>DOI: https://doi.org/10.26881/oahs-2026.1.11
-Journal: Oceanological and Hydrobiological Studies
-Publisher: Uniwersytet Gdanski
-Published: 2026-07-01
-Authors: Teresa Noga, Anna Bysiek, Aleksandra Sobiło, Wiktoria Bąk, Anita Poradowska
-GBIF relevance: GBIF_CITED
-
-The aim of this study was to document new records for Poland of Planothidium species occurring in running waters of southern Poland and to characterise their morphology, ecology and distribution. The study material was collected during the spring (April–June) and autumn (September–October) seasons in years 2013, 2017, 2023 and 2024. Species identification was conducted using light microscopy and scanning electron microscopy. Environmental parameters were measured in situ and complemented by labo</description><pubDate>Wed, 18 Nov 2026 08:31:38 GMT</pubDate><guid isPermaLink="false">gbif-literature:be57815e-dadd-3f51-8e92-a4d5cb6b6a3a</guid><category>Oceanological and Hydrobiological Studies</category></item><item><title>A thesaurus for improved communication and data integration in sandy beach ecosystem research</title><link>https://doi.org/10.1007/s12145-026-02181-z</link><description>DOI: https://doi.org/10.1007/s12145-026-02181-z
-Journal: Earth Science Informatics
-Publisher: Springer Science and Business Media LLC
-Published: 2026-06-26
-Authors: Senem Onen Tarantini, Jessica Titocci, Andrea Tarallo, Omar Defeo, Thomas Schlacher
-GBIF relevance: GBIF_CITED
-
-Sandy beaches are important interfaces between land and sea that support unique biodiversity and provide ecosystem services on which many coastal communities depend. However, beaches are under significant anthropogenic pressures, compounded by global change impacts. These contemporary challenges require greater multidisciplinary research and collaboration to develop management solutions that meet social, economic and ecological demands. Communication gaps among scientists from different discipli</description><pubDate>Wed, 18 Nov 2026 07:10:43 GMT</pubDate><guid isPermaLink="false">gbif-literature:3bff1cf7-347b-312c-8e38-0074563f7e10</guid><category>Earth Science Informatics</category></item><item><title>Habitat suitability model of an usada medicinal plant Zingiber officinale (based on bioclimatic variables) and its conservation in Bali</title><link>https://doi.org/10.1007/s42535-026-01826-0</link><description>DOI: https://doi.org/10.1007/s42535-026-01826-0
-Journal: Vegetos
-Publisher: Springer Science and Business Media LLC
-Published: 2026-06-30
-Authors: Sutomo, M. Bima Atmaja, M. Hadi Saputra, Hedi Indra Januar, Nida Humaida
-GBIF relevance: GBIF_CITED
-
-This study examines the current and future habitat suitability of Zingiber officinale (ginger), an important medicinal plant in Balinese traditional medicine (Usada), using Species Distribution Modeling (SDM). Utilizing occurrence data from herbarium records and local databases, we employed the MaxEnt algorithm with WorldClim 2.1 bioclimatic variables to model current distribution patterns and project future scenarios for 2081–2100 under the UKESM 1-0-LL climate model (ssp585). The models achiev</description><pubDate>Wed, 18 Nov 2026 07:03:23 GMT</pubDate><guid isPermaLink="false">gbif-literature:62003841-bdc8-3bcc-87e9-771ada880ef5</guid><category>Vegetos</category></item><item><title>Predicting global distribution of Caryopteris under climate change using an optimized MaxEnt model: insights into ecological adaptation and conservation</title><link>https://doi.org/10.1186/s12870-026-09391-z</link><description>DOI: https://doi.org/10.1186/s12870-026-09391-z
-Journal: BMC Plant Biology
-Publisher: Springer Science and Business Media LLC
-Published: 2026-06-30
-Authors: Yang Liu, Feihong Liang, Wei Liu, Meng Zhu, Mili Liu
-GBIF relevance: GBIF_USED
-
-Climate change is reshaping plant species distributions, posing challenges for drought-adapted taxa with restricted native ranges. This study employed an optimized MaxEnt ecological niche model, using GBIF occurrence records and a suite of bioclimatic and UV-B radiation variables, to project the current and future potential distribution of Caryopteris Bunge under four climate scenarios (SSP126, SSP245, SSP370, and SSP585). The model exhibited relatively high predictive performance, forecasting a</description><pubDate>Wed, 18 Nov 2026 07:01:29 GMT</pubDate><guid isPermaLink="false">gbif-literature:ddf6c303-f38a-34d1-a2cc-8e143eb4ba81</guid><category>BMC Plant Biology</category></item><item><title>Paleogene vegetation dynamics in low-latitude Asia: spatio-temporal evolution of the Guangxi biodiversity hotspot</title><link>https://doi.org/10.1016/j.palaeo.2026.113984</link><description>DOI: https://doi.org/10.1016/j.palaeo.2026.113984
-Journal: Palaeogeography, Palaeoclimatology, Palaeoecology
-Publisher: Elsevier BV
-Published: 2026-10-01
-Authors: Caihong Yin, Chengyu Song, Lian Zhang, Qijia Li, Cheng Quan
-GBIF relevance: GBIF_USED
-
-Guangxi is a subregion of the Gulf of Tonkin Floristic Region and comprises a hotspot of plant diversity across the tropical to subtropical transitional zone. In this paper, we analyze nine fossil floras from Guangxi to reconstruct vegetation types and paleoclimate through the Paleocene-Oligocene interval. Application of the Plant Functional Type (PFT) method and the Coexistence Approach (CA) reveal significant spatio-temporal differentiation in the Paleogene vegetation. Vegetation was character</description><pubDate>Tue, 17 Nov 2026 22:27:37 GMT</pubDate><guid isPermaLink="false">gbif-literature:f752833c-91b8-30b4-b2f6-06b9d062ca1b</guid><category>Palaeogeography, Palaeoclimatology, Palaeoecology</category></item><item><title>Urbanisation Favours Ground Beetle (Carabidae) Species That Prefer Dry Soils and Have Reduced Dispersal Capacity</title><link>https://doi.org/10.1002/ece3.73872</link><description>DOI: https://doi.org/10.1002/ece3.73872
-Journal: Ecology and Evolution
-Publisher: Wiley
-Published: 2026-06-22
-Authors: Jack R. Walker, Karl L. Evans, Rachel M. Jeffreys, Catherine L. Parr
-GBIF relevance: GBIF_USED
-
-Urbanisation imposes strong environmental filters on ecological communities through habitat fragmentation, increased local temperatures, pollution, and the presence of invasive species. Species possessing functional traits that enable them to tolerate these conditions are expected to become more prevalent in highly urbanised areas. However, it remains unclear whether cities with similar climates and regional species pools show comparable trait‐urbanisation relationships. We examined how five fun</description><pubDate>Tue, 17 Nov 2026 21:43:48 GMT</pubDate><guid isPermaLink="false">gbif-literature:15e445f8-96ed-3a17-b41b-2fb75119f97b</guid><category>Ecology and Evolution</category></item><item><title>Charophytes (Charales, Characeae) of Baikal Siberia and Lake Baikal: A charophyte flora of low originality as elsewhere in North Asia</title><link>https://doi.org/10.1016/j.japb.2026.05.008</link><description>DOI: https://doi.org/10.1016/j.japb.2026.05.008
-Journal: Journal of Asia-Pacific Biodiversity
-Publisher: Elsevier BV
-Published: 2026-06-25
-Authors: Roman E. Romanov, Balzhit B. Bazarova, Victor V. Chepinoga, Bulat B. Naidanov, Alexey P. Kuklin
-GBIF relevance: GBIF_USED
-
-A checklist of charophytes of Baikal Siberia, 23 species (including three unconfirmed species) across approximately 250 sites, was compiled based on field studies conducted from 1998 to 2024, checked available voucher specimens collected from 1772 to 2024, and a critical examination of published records. Chara hispida was excluded from the checklist as having no evidence for the occurrence. In total, we recognized 20 reliably known species across three genera (15 Chara, four Nitella, and one Sph</description><pubDate>Tue, 17 Nov 2026 11:01:03 GMT</pubDate><guid isPermaLink="false">gbif-literature:dd34c673-b7bf-3ae5-97c8-c5827ee7dde7</guid><category>Journal of Asia-Pacific Biodiversity</category></item><item><title>Quantifying the spatiotemporal dynamics of climate-matched regions for Leptopilina japonica against Drosophila suzukii in its invasion areas</title><link>https://doi.org/10.1016/j.biocontrol.2026.106098</link><description>DOI: https://doi.org/10.1016/j.biocontrol.2026.106098
-Journal: Biological Control
-Publisher: Elsevier BV
-Published: 2026-08-31
-Authors: Shanqing Yi, Yu Zhang, Nianwan Yang, Jianyang Guo, Frédéric Francis
-GBIF relevance: GBIF_USED
-
-Many invasive species exhibit enhanced performance in their non-native ranges compared to native ranges, particularly due to the absence of natural enemies in these novel ecosystems. Classical biological control (CBC) is a key strategy to manage invasive species. The success of classical biological control lies in selecting appropriate species and ensuring the establishment of populations in the invaded areas and effectively controlling target pests. After being approved for release, the most su</description><pubDate>Tue, 17 Nov 2026 10:58:38 GMT</pubDate><guid isPermaLink="false">gbif-literature:4e54a27a-d7e3-3417-a311-7075f2b23144</guid><category>Biological Control</category></item><item><title>Genomic evidence for speciation with gene flow and adaptive divergence between two closely related gold-thread Nanmu species</title><link>https://doi.org/10.1016/j.pld.2026.06.009</link><description>DOI: https://doi.org/10.1016/j.pld.2026.06.009
-Journal: Plant Diversity
-Publisher: Elsevier BV
-Published: 2026-06-26
-Authors: Yi Wang, Yanzhou Zhang, Liang Shi, Minhao Liu, Hanbo Yang
-GBIF relevance: GBIF_USED
-
-Speciation is central to evolutionary biology, yet how genomic divergence arises and persists between closely related species with overlapping distributions and ongoing gene flow remains poorly understood. Here, we investigated two endangered sister tree species, Phoebe zhennan and P. hui, endemic to southwestern China, with partially overlapping ranges centered along the western Sichuan Basin. By integrating morphological and ecological evidence with whole-genome resequencing data from 181 P. z</description><pubDate>Tue, 17 Nov 2026 10:38:39 GMT</pubDate><guid isPermaLink="false">gbif-literature:5f9b0620-576c-3e0d-b30d-0d394b966fea</guid><category>Plant Diversity</category></item><item><title>Asymmetric introgression and reticulate evolution result from palaeoclimate-driven range dynamics of the Smilax hispida group in North and Central America</title><link>https://doi.org/10.1016/j.palaeo.2026.114017</link><description>DOI: https://doi.org/10.1016/j.palaeo.2026.114017
-Journal: Palaeogeography, Palaeoclimatology, Palaeoecology
-Publisher: Elsevier BV
-Published: 2026-10-01
-Authors: Xin-Yi Fan, Han-Yang Lin, Ya-Lu Ru, Yun-Peng Zhao
-GBIF relevance: GBIF_USED
-
-Asymmetric introgression commonly occurs in interspecific hybridization while its underlying evolutionary mechanisms remain poorly known. In this study, we integrated phylogenomics, coalescent demographic simulations, and palaeo-ecological niche modeling (palaeo-ENM) to investigate the evolutionary history of the Smilax hispida group in North America and to elucidate the processes driving asymmetric gene flow between relative species. Phylogenomic inferences revealed profound cytonuclear discord</description><pubDate>Tue, 17 Nov 2026 10:31:34 GMT</pubDate><guid isPermaLink="false">gbif-literature:54671834-089b-3de1-827d-7fd6a9f9094d</guid><category>Palaeogeography, Palaeoclimatology, Palaeoecology</category></item><item><title>Climate warming increases the risk of habitat reshaping and interspecific gene flow among closely related species: A case study of the genus Hoplobatrachus</title><link>https://doi.org/10.1016/j.gecco.2026.e04314</link><description>DOI: https://doi.org/10.1016/j.gecco.2026.e04314
-Journal: Global Ecology and Conservation
-Publisher: Elsevier BV
-Published: 2026-09-30
-Authors: Jianming Dai, Meng Li, Yongfei Xu, Fucheng Chen, Yingxian Yao
-GBIF relevance: GBIF_USED
-
-Under the accelerating pace of global climate warming, climate change is reshaping species’ geographic distributions, posing substantial challenges to biodiversity and ecosystem stability. Amphibians, characterized by biphasic life cycles spanning aquatic and terrestrial environments, are widely regarded as sensitive indicators of environmental change. As an ecologically important amphibian lineage, the genus Hoplobatrachus plays a key role in regional biodiversity through its distribution and p</description><pubDate>Tue, 17 Nov 2026 10:29:28 GMT</pubDate><guid isPermaLink="false">gbif-literature:c1e0a5a8-3a9c-3f77-b582-ede5252a0698</guid><category>Global Ecology and Conservation</category></item><item><title>Climate-driven redistribution of Cheilinus wrasses and Acanthaster planci</title><link>https://doi.org/10.1016/j.marpolbul.2026.120069</link><description>DOI: https://doi.org/10.1016/j.marpolbul.2026.120069
-Journal: Marine Pollution Bulletin
-Publisher: Elsevier BV
-Published: 2026-11-30
-Authors: Yixuan Huang, Peng Wu, Tao Zhou, Zhi Zhang, Feiyan Du
-GBIF relevance: GBIF_USED
-
-Anthropogenic carbon emissions are a major driver of ocean warming, with increasing consequences for marine species distributions and potential ecological interactions. This study investigates the cascading impacts of emission-driven climate change on the distributions and interspecific spatial relationships of ecologically important Cheilinus wrasses across the Indo-Pacific convergence zone. Using species distribution modelling (MaxEnt) under multiple future emission scenarios (RCP2.6–8.5 for t</description><pubDate>Tue, 17 Nov 2026 10:14:56 GMT</pubDate><guid isPermaLink="false">gbif-literature:9a3cf1f0-6eb0-3b86-9a8d-1e69197af1b0</guid><category>Marine Pollution Bulletin</category></item><item><title>Invasive status of the rough bent-toed gecko Cyrtopodion scabrum in Algeria inferred from spatial, climatic, and genetic data</title><link>https://doi.org/10.1016/j.jaridenv.2026.105675</link><description>DOI: https://doi.org/10.1016/j.jaridenv.2026.105675
-Journal: Journal of Arid Environments
-Publisher: Elsevier BV
-Published: 2026-07-31
-Authors: Idriss Bouam, D. James Harris, Salah Eddine Sadine
-GBIF relevance: GBIF_USED
-
-Invasive alien species are major drivers of global change, with reptiles, particularly geckos, representing a rapidly expanding group of concern. The rough bent-toed gecko, Cyrtopodion scabrum, is a successful invader whose status and range dynamics in Algeria remain poorly understood. We present the first integrated assessment of its invasion status, combining spatial, ecological, and molecular evidence. Our results indicate sustained and rapid expansion since the inferred introduction, includi</description><pubDate>Tue, 17 Nov 2026 10:10:58 GMT</pubDate><guid isPermaLink="false">gbif-literature:ad6fda14-2f5e-3701-9036-20b5a9290958</guid><category>Journal of Arid Environments</category></item><item><title>Comprehensive spatial risk assessment using community-based species distribution models stratified by ant damage types</title><link>https://doi.org/10.1016/j.ecoinf.2026.103882</link><description>DOI: https://doi.org/10.1016/j.ecoinf.2026.103882
-Journal: Ecological Informatics
-Publisher: Elsevier BV
-Published: 2026-08-31
-Authors: Sunhee Yoon, Wang-Hee Lee
-GBIF relevance: GBIF_USED
-
-Ants (Hymenoptera: Formicidae) include highly adaptable and aggressive species, some of which act as invasive species, posing serious threats to ecosystems and human society by causing biodiversity loss, agricultural damage, and adverse effects on human health. This study used an ensemble species distribution model (SDM) to predict the potential distribution of ant communities categorized by damage type, biodiversity impacts, direct or indirect agricultural damage, and threats to human health, i</description><pubDate>Tue, 17 Nov 2026 09:48:56 GMT</pubDate><guid isPermaLink="false">gbif-literature:a667563a-d51e-3d7e-8b8a-72a9b7f947f5</guid><category>Ecological Informatics</category></item><item><title>Dispersal and Regional Diversification Reveal Tropical Mountain Systems as Cradles of Diversification for the Forking Ferns (Gleicheniaceae, Polypodiopsida)</title><link>https://doi.org/10.1111/jbi.70286</link><description>DOI: https://doi.org/10.1111/jbi.70286
-Journal: Journal of Biogeography
-Publisher: Wiley
-Published: 2026-06-29
-Authors: Lucas Vieira Lima, Alexandre Salino, Michael Kessler, Germinal Rouhan, Weston Testo
-GBIF relevance: GBIF_USED
-
-Aim                     To reconstruct the historical biogeography and diversification dynamics of the fern family Gleicheniaceae, testing whether (1) its main centres of diversity are the result of within‐area speciation or lineage immigration, (2) dispersal shows directionality across tropical regions and (3) shifts in geographic distribution are correlated with diversification rates.                                                           Location                     Tropical and subtropica</description><pubDate>Tue, 17 Nov 2026 09:45:19 GMT</pubDate><guid isPermaLink="false">gbif-literature:736606e6-3c3a-3d37-a103-0052b2134507</guid><category>Journal of Biogeography</category></item><item><title>A Tale of Tail Loss: Fine‐Scale Landscape Composition Predicts Caudal Autotomy Along an Urban Gradient in Two Congeneric Lizards</title><link>https://doi.org/10.1002/ece3.73906</link><description>DOI: https://doi.org/10.1002/ece3.73906
-Journal: Ecology and Evolution
-Publisher: Wiley
-Published: 2026-06-29
-Authors: Natan Gottari, Mattia Falaschi, Stéphanie Sherpa, Agostino Apa, Giulia Arioli
-GBIF relevance: GBIF_USED
-
-Human‐modified landscapes alter species interactions, yet the spatial scale at which landscape features influence predator–prey interactions remains poorly understood. Caudal autotomy, a widespread antipredator defense in many reptile species, has been proposed as a proxy of predation pressure. We investigated landscape‐scale variation in tail autotomy frequency in two synanthropic lizards, Podarcis muralis and P. siculus, across four metropolitan areas in Italy. We combined extensive field samp</description><pubDate>Tue, 17 Nov 2026 09:25:50 GMT</pubDate><guid isPermaLink="false">gbif-literature:0376de2c-4d21-3128-9ff5-0198ce75900f</guid><category>Ecology and Evolution</category></item><item><title>Spatial distribution, habitat suitability, and threat status of Diponthus crassus (Orthoptera: Romaleidae: Romaleini)</title><link>https://doi.org/10.1007/s10841-026-00790-z</link><description>DOI: https://doi.org/10.1007/s10841-026-00790-z
-Journal: Journal of Insect Conservation
-Publisher: Springer Science and Business Media LLC
-Published: 2026-06-29
-Authors: Neucir Szinwelski, Victor Mateus Prasniewski, Luana Stefany Nascimento Vendruscolo, Maria Kátia Matiotti Costa, Edison Zefa
-GBIF relevance: GBIF_USED
-
-Diponthus crassus is a grasshopper distributed across Argentina, Brazil, and Paraguay, and despite its broad geographic range, little is known about its habitat preferences, climatic requirements, or vulnerability to land‑use change. Understanding how climate and landscape structure jointly shape its distribution is crucial to assess extinction risk and guide conservation planning. We compiled 152 occurrence records (1985–2022) and modeled the species’ climatic and landscape suitability using ei</description><pubDate>Tue, 17 Nov 2026 09:16:51 GMT</pubDate><guid isPermaLink="false">gbif-literature:fe6c1d3e-8389-390c-be82-6f1994ba4ef2</guid><category>Journal of Insect Conservation</category></item><item><title>A Serious and Potentially New Aphid Pest in the Genus Cinara (Sternorrhyncha: Aphididae) Attacking Cupressus sempervirens in Coastal Southern California</title><link>https://www.gbif.org/literature/697f004c-0218-336b-9a32-87c2e93090bb</link><description>Journal: PALMARBOR
-Publisher: PALMARBOR
-Published: 2025-10-17
-Authors: PAUL SANTOS, DONALD R. HODEL
-GBIF relevance: GBIF_CITED
-
-Co-author Paul Santos recently detected a serious and potentially new aphid pest of Cupressus sempervirens (Italian cypress) in coastal regions of southern California in May and July, 2025. The aphid is in the genus Cinara, the conifer aphids, but identification to species is difficult based on morphological characters only; molecular data are necessary to resolve a species level identification. We provide an overview of Cinara aphids and in particular the C. cupressispecies complex to which the</description><pubDate>Tue, 17 Nov 2026 09:03:56 GMT</pubDate><guid isPermaLink="false">gbif-literature:697f004c-0218-336b-9a32-87c2e93090bb</guid><category>PALMARBOR</category></item><item><title>Future range dynamics of the Egyptian mongoose, Herpestes ichneumon Linnaeus, 1758 (Carnivora: Herpestidae), with notes on its distribution in Türkiye</title><link>https://doi.org/10.5281/zenodo.23303377</link><description>DOI: https://doi.org/10.5281/zenodo.23303377
-Journal: Journal of Wildlife and Biodiversity
-Publisher: Zenodo
-Published: 2026-10-27
-Authors: Şafak Bulut Ahmet Karataş
-GBIF relevance: GBIF_USED
-
-The Egyptian mongoose (Herpestes ichneumon Linnaeus, 1758) is a small, widely distributed carnivore found across sub-Saharan Africa, North Africa, the Arabian Peninsula, and the Middle East, as well as in isolated peripheral ranges in Türkiye and the Iberian Peninsula. This study used ecological niche modeling with MaxEnt to explore the present and future habitat suitability of H. ichneumon under three Shared Socioeconomic Pathways (SSPs): SSP1-2.6, SSP3-7.0, and SSP5-8.5, and for three future p</description><pubDate>Tue, 17 Nov 2026 08:59:29 GMT</pubDate><guid isPermaLink="false">gbif-literature:8bd7eb9b-11a9-36d3-b11b-8d5995f784f5</guid><category>Journal of Wildlife and Biodiversity</category></item><item><title>Conservation Status and Red List Assessment of the Genus Verbascum (Scrophulariaceae) in the Arabian Peninsula</title><link>https://doi.org/10.3390/d18070389</link><description>DOI: https://doi.org/10.3390/d18070389
-Journal: Diversity
-Publisher: MDPI AG
-Published: 2026-06-25
-Authors: Ali Mohammed Alzahrani, Joana Magos Brehm, Nigel Maxted
-GBIF relevance: GBIF_USED
-
-The aims of this study were to determine the geographical range and habitats of the Verbascum species in the Arabian Peninsula and to assess their conservation status at national, regional, and global levels by using the International Union for Conservation of Nature (IUCN) Red List categories and criteria. Verbascum is represented by 16 species with four varieties in the area of the study, and most of these species are endemic to Saudi Arabia, Yemen, Oman, and the United Arab Emirates (UAE). Th</description><pubDate>Tue, 17 Nov 2026 08:14:38 GMT</pubDate><guid isPermaLink="false">gbif-literature:3e566895-09e1-3550-a7af-eb7ac59bc917</guid><category>Diversity</category></item><item><title>Roadside invasion of Dittrichia graveolens in Slovakia and prediction of its potential future distribution</title><link>https://doi.org/10.23855/preslia.2026.145</link><description>DOI: https://doi.org/10.23855/preslia.2026.145
-Journal: Preslia
-Publisher: Czech Botanical Society
-Published: 2026-06-16
-Authors: Hubert Žarnovičan, Róbert Šuvada, Božena Šerá, Marian Gábor, Pavol Eliáš
-GBIF relevance: GBIF_USED
-
-The aim of this study was to determine the current distribution of Dittrichia graveolens along motorways in Slovakia, including adjacent sections in the Czech Republic, Austria, and Hungary, to assess to what extent the density of the species depends on the age of operation of the studied motorways, and to predict the potential distribution of the species in Slovakia for the period 2021–2040. In total, 1,440 occurrence points of the species were recorded along 419.9 km of surveyed motorways (out</description><pubDate>Tue, 17 Nov 2026 07:53:20 GMT</pubDate><guid isPermaLink="false">gbif-literature:a6cbfd21-6426-3338-84a9-faa236365d36</guid><category>Preslia</category></item><item><title>Myrtaceae Juss.: a review of historical context, biogeographical distribution, ethnobotanical and ethnopharmacological aspects</title><link>https://doi.org/10.32859/era.34.69.1-23</link><description>DOI: https://doi.org/10.32859/era.34.69.1-23
-Journal: Ethnobotany Research and Applications
-Publisher: Ilia State University
-Published: 2026-06-25
-Authors: Camylla Janiele Lucas Tenório, Janaína Carla Barbosa Machado, Mágda Rhayanny Assunção Fereeira, Luiz Alberto Lira Soares
-GBIF relevance: GBIF_USED
-
-Background: The Myrtaceae family is a taxonomically rich and widely distributed group of plants occurring predominantly in tropical and subtropical regions, extensively used in traditional medicine and recognized for its strong ethnopharmacological relevance across diverse cultural contexts. This review integrates historical, taxonomic, biogeographical, ethnobotanical, and ethnopharmacological knowledge to identify use patterns, centers of diversity, and knowledge gaps limiting sustainable valor</description><pubDate>Tue, 17 Nov 2026 07:43:12 GMT</pubDate><guid isPermaLink="false">gbif-literature:c3113b97-b54b-3117-8f2b-2b9375d6144d</guid><category>Ethnobotany Research and Applications</category></item><item><title>Key agroecosystems for the conservation of amphibians and reptiles in Europe</title><link>https://doi.org/10.1111/cobi.70340</link><description>DOI: https://doi.org/10.1111/cobi.70340
-Journal: Conservation Biology
-Publisher: Wiley
-Published: 2026-06-20
-Authors: Andrea Dalpasso, Stefano Canessa, Mattia Falaschi, Alejandra Moràn‐Ordoñez, Gentile Francesco Ficetola
-GBIF relevance: GBIF_USED
-
-Agricultural expansion and intensification are driving amphibian and reptile declines worldwide. However, sustainably managed agroecosystems can support a high diversity of herpetofauna, which play a key role in pest control, reducing crop damage. Therefore, integrating herpetofauna conservation into agricultural policies is vital for enhancing human well‐being, but it remains largely overlooked. High nature value farmlands (HNVFs) offer a promising framework for conserving herpetofauna outside </description><pubDate>Mon, 16 Nov 2026 22:00:31 GMT</pubDate><guid isPermaLink="false">gbif-literature:cd782c96-6113-3edf-8156-20eb9902eb56</guid><category>Conservation Biology</category></item><item><title>Predicting the effects of future climate change on the distribution of the genus Selaginella in Java, Indonesia</title><link>https://doi.org/10.13057/asianjfor/r100134</link><description>DOI: https://doi.org/10.13057/asianjfor/r100134
-Journal: Asian Journal of Forestry
-Publisher: UNS Solo
-Published: 2026-06-26
-Authors: AHMAD DWI SETYAWAN, SUTARNO SUTARNO, SUGIYARTO SUGIYARTO, SUNARTO SUNARTO, GILANG DWI NUGROHO
-GBIF relevance: GBIF_USED
-
-Ongoing climate change poses significant threats to ecosystems and species by altering environmental conditions beyond historical norms. Climatic factors strongly influence the distribution of plant species. Selaginella is a fern ally that relies on water for fertilization, making it potentially sensitive to climatic changes. This study assessed the current and future climatic suitability of Selaginella using the Maximum Entropy (MaxEnt) model based on 1,962 occurrence records in Java, Indonesia</description><pubDate>Mon, 16 Nov 2026 21:39:40 GMT</pubDate><guid isPermaLink="false">gbif-literature:9141ec89-e899-3c9d-a917-430aef2539b5</guid><category>Asian Journal of Forestry</category></item><item><title>Seasonal abundance and populational density of Chaitophorus populialbae (Hemiptera: Aphidididae) and its natural enemies in central Mexico</title><link>https://doi.org/10.30550/j.azl/2381</link><description>DOI: https://doi.org/10.30550/j.azl/2381
-Journal: Acta Zoológica Lilloana
-Publisher: Fundacion Miguel Lillo
-Published: 2026-06-17
-Authors: Daniela Domínguez-Rodríguez, Ana Lilia Muñoz-Viveros, Oscar Martínez-Morales, Nadia Salomé Gómez-Domínguez, Luis Enrique Páez Gerardo
-GBIF relevance: GBIF_USED
-
-In Central Mexico, the population fluctuation of the aphid Chaitophorus populialbae was studied. This is an exotic species that develops on Populus alba, a tree species that is also exotic and used for ornamental. From February 2023 to April 2024, 41 specimens of these trees were examined at the facilities of the Iztacala Faculty of Higher Studies. The incidence and severity of the aphid were recorded, generating an infestation scale, and its natural enemies were collected and counted. An incide</description><pubDate>Mon, 16 Nov 2026 21:19:22 GMT</pubDate><guid isPermaLink="false">gbif-literature:9efe7a75-920b-319e-8237-082c05f98fee</guid><category>Acta Zoológica Lilloana</category></item><item><title>Pre-zygotic reproductive isolation effectively isolates two Actae a species with different flower colour and pollinators</title><link>https://doi.org/10.1093/botlinnean/boag049</link><description>DOI: https://doi.org/10.1093/botlinnean/boag049
-Journal: Botanical Journal of the Linnean Society
-Publisher: Oxford University Press (OUP)
-Published: 2026-05-01
-Authors: Ming-Yang Zheng, Lin-Feng Qiu, Ying Li, Ya-Peng Yang, Zi-Wei Ma
-GBIF relevance: GBIF_USED
-
-Speciation has long been a central topic in evolutionary biology, with reproductive isolation (RI) playing a fundamental role in this process by limiting gene flow between diverging populations. However, the relative contributions and temporal sequence of establishment of different reproductive barriers remain poorly understood, particularly in plants. In this study, we quantify RI between Actaea purpurea and A. japonica—two species exhibiting significant differences in floral morphology and pol</description><pubDate>Mon, 16 Nov 2026 21:02:26 GMT</pubDate><guid isPermaLink="false">gbif-literature:2e3ce1d3-5c53-3cfa-bb8a-4ef81f1bb72e</guid><category>Botanical Journal of the Linnean Society</category></item><item><title>Potential distribution of the cashew tree (Anacardium occidentale) in the Caatinga under CMIP6 climate projections from EC-Earth3-Veg and MIROC6</title><link>https://doi.org/10.3389/feart.2026.1751554</link><description>DOI: https://doi.org/10.3389/feart.2026.1751554
-Journal: Frontiers in Earth Science
-Publisher: Frontiers Media SA
-Published: 2026-10-23
-Authors: Luciana Cristina de Sousa Vieira, Diego Oliveira Brandão, Luiz Augusto Lopes Serrano, Minella Martins, Aline Anderson de Castro
-GBIF relevance: GBIF_USED
-
-Introduction                                            Cashew (                       Anacardium occidentale                       ) is one of the most economically and socially important perennial crops in the Brazilian semiarid region, supporting rural livelihoods while also representing a native species adapted to tropical drylands. Understanding how climate change may alter the environmental suitability of native species is critical for conservation planning and sustainable land use in dryl</description><pubDate>Mon, 16 Nov 2026 16:06:17 GMT</pubDate><guid isPermaLink="false">gbif-literature:7b028749-e49d-36e4-a961-9f1559266813</guid><category>Frontiers in Earth Science</category></item></channel></rss>
+雷公藤Tripterygium wilfordii Hook. f.是我国重要的药用植物。然而受气候变化和人类活动等因素影响，其自然分布区正面临逐渐萎缩与破碎化的风险。本研究旨在系统评估其当前及未来的适宜生境格局。方法 本研究基于430条物种分布记录，采用空间稀疏化方法降低样本空间分布不均的影响，获得独立分布记录。结合气候、土壤和地形等共53个环境变量，利用变量贡献率、Jackknife检验及多重共线性分析(Pearson |r| ≥ 0.8)筛选关键变量。基于MaxEnt建立一个雷公藤适宜性预测模型，通过调节特征组合(Feature classes, FC)与正则化倍数(Regularization multiplier, RM)优化模型超参数，并以修正的赤池信息准则(Akaike information criterion corrected, AICc)和部分受试者工作特征(Receiver operating characteristic, ROC)曲线为评价指标，最终确定最优模型参数组合(FC = LQT，RM = 2.9)。该模型预测了雷公藤在当前及未来4种共享社会经济路径</description><pubDate>Fri, 20 Nov 2026 10:31:28 GMT</pubDate><guid isPermaLink="false">gbif-literature:2c297b03-572a-3cf3-b195-9e7ec8a66f4e</guid><category>华南农业大学学报</category></item></channel></rss>

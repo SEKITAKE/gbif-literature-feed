@@ -1,5 +1,82 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>GBIF Literature Feed</title><link>https://sekitake.github.io/gbif-literature-feed/</link><description>Journal articles from GBIF Literature API where GBIF is used or cited.</description><language>en</language><lastBuildDate>Tue, 08 Dec 2026 06:35:44 GMT</lastBuildDate><item><title>Nutrient reduction scenarios cannot offset climate-driven habitat deterioration of Posidonia oceanica</title><link>https://doi.org/10.3389/fmars.2026.1828983</link><description>DOI: https://doi.org/10.3389/fmars.2026.1828983
+<rss version="2.0"><channel><title>GBIF Literature Feed</title><link>https://sekitake.github.io/gbif-literature-feed/</link><description>Journal articles from GBIF Literature API where GBIF is used or cited.</description><language>en</language><lastBuildDate>Wed, 09 Dec 2026 04:26:21 GMT</lastBuildDate><item><title>Empirically Calibrated Phytoindication Scales Resolve Complementary Edaphic and Topographic Components of the Moisture Regime</title><link>https://doi.org/10.3390/d18090507</link><description>DOI: https://doi.org/10.3390/d18090507
+Journal: Diversity
+Publisher: MDPI AG
+Published: 2026-08-25
+Authors: Hanna Tutova, Olena Lisovets, Olha Kunakh, Olexander Zhukov
+GBIF relevance: GBIF_USED
+
+The moisture regime is one of the principal determinants of plant distribution; however, traditional phytoindication systems generally treat it as a single ecological gradient, despite its complex environmental controls. This study examined whether vegetation responses could be used to integrate climatic, edaphic, and topographic determinants of moisture availability into ecologically meaningful indicator scales. European GBIF occurrence records for the regional flora were combined with climatic</description><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:296a36db-1586-3f70-b154-b1b98c9d83a0</guid><category>Diversity</category></item><item><title>Predicting the Potential Distribution of Stachys fontqueri Pau (Lamiaceae), a Strictly Endemic Medicinal Species of the Moroccan Rif, Under the Effects of Climate Change for Sustainable Conservation</title><link>https://doi.org/10.3390/su18168279</link><description>DOI: https://doi.org/10.3390/su18168279
+Journal: Sustainability
+Publisher: MDPI AG
+Published: 2026-08-12
+Authors: Hanane Driouech, Inass El Haddouti, Omar Alaoui Mhamdi, Azzedine Hafid, Said Louahlia
+GBIF relevance: GBIF_USED
+
+Stachys fontqueri is a strict endemic species of the Moroccan Rif that depends on specific ecological conditions. To understand the effect of climate change on the projected change in potential distribution under current and future climatic scenarios, ecological niche modelling was performed using MaxEnt algorithm based on 70 occurrence records, and 5 bioclimatic variables at a spatial resolution of 30 arc-seconds. To model the effect of climate change, four climatic scenarios were used, namely </description><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:f3203568-d082-3fc3-9961-8e543101bc32</guid><category>Sustainability</category></item><item><title>Comprehensive Terrestrial Vertebrates Inventory and Conservation Implications in the Sierra de Zapalinamé State Natural Reserve, Northeastern Mexico</title><link>https://doi.org/10.3390/wild3030029</link><description>DOI: https://doi.org/10.3390/wild3030029
+Journal: Wild
+Publisher: MDPI AG
+Published: 2026-07-08
+Authors: Jorge E. Ramírez-Albores, Erika J. Cruz-Bazan, Juan A. Encina-Domínguez, Eber G. Chavez-Lugo, Francisco Cruz-García
+GBIF relevance: GBIF_USED
+
+Detailed knowledge of biodiversity is fundamental to supporting conservation and management strategies in protected natural areas, especially in mountain systems located in biogeographic transition zones (Chihuahuan Desert and Sierra Madre Oriental regions). The Sierra de Zapalinamé State Natural Reserve is a priority system in northeastern Mexico; however, comprehensive long-term inventories of its terrestrial vertebrate fauna have been limited. The objective of this study was to comprehensivel</description><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:d4b985ab-2bd4-3163-8604-e352ca76bfc4</guid><category>Wild</category></item><item><title>Climate and land-use change reshape shorebird habitat networks in China's greater bay area: Trends from scenario-based projections</title><link>https://doi.org/10.1016/j.indic.2026.101413</link><description>DOI: https://doi.org/10.1016/j.indic.2026.101413
+Journal: Environmental and Sustainability Indicators
+Publisher: Elsevier BV
+Published: 2026-09-30
+Authors: Geng Huang, Wenjia Hu, Jianguo Du, Yunzhe Huang, Yifei Jia
+GBIF relevance: GBIF_USED
+
+Accelerated urbanization and land reclamation have caused widespread loss of coastal wetlands, reduced habitat availability and increased migration costs for shorebirds. However, the interactive effects of climate change and land-use transitions on habitat networks remain insufficiently understood, especially in rapidly developing bay regions. We developed a scenario-based framework to disentangle climate and land-use impacts on shorebird habitat networks. Integrating species distribution models</description><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:cfbfc504-6826-3c67-9ff0-e9ac83543d93</guid><category>Environmental and Sustainability Indicators</category></item><item><title>气候变化下菟丝子属3种植物在中国的潜在地理分布</title><link>https://doi.org/10.12074/202502.00220</link><description>DOI: https://doi.org/10.12074/202502.00220
+Journal: 干旱区研究
+Publisher: 干旱区研究
+Published: 2024-12-09
+Authors: 宇阳 瞿, 田田 文, 佳敏 刘, 平 阎
+GBIF relevance: GBIF_USED
+
+(no abstract available)</description><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:c6c6f23f-dee3-32eb-8812-fe016a7fad12</guid><category>干旱区研究</category></item><item><title>A global three-dimensional leaf functional space reveals partial decoupling between carbon investment and water regulation</title><link>https://doi.org/10.1093/aob/mcag198</link><description>DOI: https://doi.org/10.1093/aob/mcag198
+Journal: Annals of Botany
+Publisher: Oxford University Press (OUP)
+Published: 2026-07-07
+Authors: Guangkai Zhou, Yang Cao, Guangze Jin, Zhili Liu
+GBIF relevance: GBIF_USED
+
+Background and Aims                     Plant–atmosphere exchanges of CO2 and water are commonly parameterized using trait-based assumptions that implicitly couple leaf economic strategies with hydraulic and stomatal regulation. Yet the extent to which leaf carbon–water economy traits and hydraulic traits constitute a unified versus independent constraint remains unclear at the global scale.                                                           Methods                     We compiled a globa</description><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:5b72ce6f-c665-369a-aae9-529de9f6e83b</guid><category>Annals of Botany</category></item><item><title>Assessing the state of deep-sea biological knowledge and charting a path for scientific research in Barbados</title><link>https://doi.org/10.7717/peerj.21380</link><description>DOI: https://doi.org/10.7717/peerj.21380
+Journal: PeerJ
+Publisher: PeerJ
+Published: 2026-07-07
+Authors: Kyle Foster, Muriel Rabone, Juliano Palacios-Abrantes, Judith Gobin, La Daana Kada Kanhai
+GBIF relevance: GBIF_USED
+
+For Small Island Developing States, including those in the Caribbean, the deep sea remains a challenging ecosystem to study as it requires expensive technology and specialised expertise. The deep-sea environment of Barbados (200–5,776 m) accounts for 99.8% of its Exclusive Economic Zone (EEZ). Barbados is presently in the initial phases of developing a marine spatial plan for its EEZ. Comprehensive baseline information on the deep-sea ecosystems is crucial for evidence-based decision-making. Thi</description><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:539385dd-3947-3448-84dc-49cbc521dd0f</guid><category>PeerJ</category></item><item><title>When more invaders add less: cumulative impact risk saturates in a multi-species invasion of fire-promoting grasses</title><link>https://doi.org/10.1007/s10530-026-03888-2</link><description>DOI: https://doi.org/10.1007/s10530-026-03888-2
+Journal: Biological Invasions
+Publisher: Springer Science and Business Media LLC
+Published: 2026-07-12
+Authors: Kelsey C. Brock, Curtis C. Daehler, Lucas Berio Fortini
+GBIF relevance: GBIF_USED
+
+The cumulative ecological risk from invasions is assumed to increase as more species invade. However, we propose that cumulative risk can saturate when multiple, functionally similar species are present, limiting the marginal contribution of newcomers. We explored this idea by quantifying the spatial footprint of climatic suitability for 12 fire-promoting grasses in Hawaii using species distribution models, using the total climatically suitable area as a landscape-scale measure of fire risk. We </description><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:1b838f7d-f98a-3302-aa07-ce76b5ef5ae6</guid><category>Biological Invasions</category></item><item><title>Флора, рослинність та біотопи проєктованого НПП «Ірдинське болото»</title><link>https://doi.org/10.67531/uncg-j.2026.1.1.57-76</link><description>DOI: https://doi.org/10.67531/uncg-j.2026.1.1.57-76
+Journal: Український природоохоронний журнал (Ukrainian Nature Conservation Journal)
+Publisher: NGO "Ukrainian Nature Conservation Group"
+Published: 2026-07-08
+Authors: Василь ШЕВЧИК, Олександр Катерина, Оксана СПРЯГАЙЛО, Олена СПРЯГАЙЛО, Василь ШАМРАЙ
+GBIF relevance: GBIF_CITED
+
+Стаття присвячена комплексному аналізу флори, рослинності та біотопів проєктованого націо-нального природного парку «Ірдинське болото», розташованого у межах Черкасько-Чигиринського фізико-географічного району Лісостепу України. Узагальнено результати багаторічних польових досліджень, аналізу літературних та гербарних джерел, а також даних відкритих баз біорізноманіт-тя. Встановлено, що флора території налічує 817 видів судинних рослин, серед яких провідними є родини Asteraceae, Poaceae, Cyperac</description><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:93c48315-4881-38d1-b8e7-c4bdda66a2b2</guid><category>Український природоохоронний журнал (Ukrainian Nature Conservation Journal)</category></item><item><title>Four new species of subgenus Drino (sensu stricto) Robineau-Desvoidy, 1863 from China, with a review of the Chinese species (Diptera, Tachinidae)</title><link>https://doi.org/10.3897/bdj.14.e175030</link><description>DOI: https://doi.org/10.3897/bdj.14.e175030
+Journal: Biodiversity Data Journal
+Publisher: Pensoft Publishers
+Published: 2026-07-08
+Authors: Xusheng Liu, Chuntian Zhang
+GBIF relevance: GBIF_CITED
+
+BackgroundThe subgenus Drino (sensu stricto) Robineau-Desvoidy (Diptera, Tachinidae) is a group within the tribe Eryciini, comprising 27 valid species with a wide global distribution, though it is absent from the Australasian region.New informationThe species of the subgenus Drino (sensu stricto) Robineau-Desvoidy, 1863 (Diptera, Tachinidae) from China are revised. Fifteen valid species were recognized: D.adiscalis (Chao, 1982), D.angustivitta Liang &amp; Chao, 1998, D.argenticeps (Macquart, 1851), </description><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:8ee8a2da-f40f-32b4-9a64-d106b3857f86</guid><category>Biodiversity Data Journal</category></item><item><title>Global and Regional IUCN Red List Assessments: 20</title><link>https://doi.org/10.3897/italianbotanist.21.202195</link><description>DOI: https://doi.org/10.3897/italianbotanist.21.202195
+Journal: Italian Botanist
+Publisher: Pensoft Publishers
+Published: 2026-07-08
+Authors: Simone Orsenigo, Natalya Beskho, Donatella Cogoni, Alexander Dubynin, Vladimir Epiktetov
+GBIF relevance: GBIF_CITED
+
+In this contribution, the conservation status assessment of five vascular plants according to IUCN categories and criteria are presented. It includes the assessment of Iriskuschakewiczii B.Fedtsch., Lepidiumolgae (R.M.Vinogr.) Al-Shehbaz &amp; Mummenhoff, Parryasaxifraga Botsch. &amp; Vved., Phleumsardoum (Hack.) Hack. and Tanacetumulutavicum Tzvelev at global level.</description><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:70898cae-2063-3365-9f55-554743fffd11</guid><category>Italian Botanist</category></item><item><title>Nutrient reduction scenarios cannot offset climate-driven habitat deterioration of Posidonia oceanica</title><link>https://doi.org/10.3389/fmars.2026.1828983</link><description>DOI: https://doi.org/10.3389/fmars.2026.1828983
 Journal: Frontiers in Marine Science
 Publisher: Frontiers Media SA
 Published: 2026-07-08
@@ -612,81 +689,4 @@ Published: 2026-07-06
 Authors: Kalpapran Patowary, Antonio Uzal, Julien Fattebert
 GBIF relevance: GBIF_USED
 
-Large carnivores continue to decline across Africa, yet effective conservation planning for the leopard (Panthera pardus) is constrained by the lack of empirical, range‐wide population data needed to support robust assessments and evidence‐based management. Leopards have disappeared from approximately 41% of their historical African range, underscoring the need for continent‐scale evaluation of their remaining population and recovery potential.We compiled published leopard density estimates, dev</description><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:7ec4ad8c-df98-3b67-b1d2-33e8b53dd14e</guid><category>Journal of Applied Ecology</category></item><item><title>Areas of endemism of Malvales: Insights for conservation in the Atlantic Forest and Dry Diagonal</title><link>https://doi.org/10.1111/cla.70051</link><description>DOI: https://doi.org/10.1111/cla.70051
-Journal: Cladistics
-Publisher: Wiley
-Published: 2026-07-07
-Authors: Vania Nobuko Yoshikawa, Marília Cristina Duarte, Fausto Erritto Barbo, Júlia Sousa Siqueira, José Rubens Pirani
-GBIF relevance: GBIF_USED
-
-The Atlantic Forest (AF) and the Dry Diagonal (DD) include tropical and dry forests in South America, and they have a high diversity of species in the order Malvales. This work aimed to find areas of endemism (AEs) in the AF and DD using Malvales as a model. We obtained all preserved specimen data of Malvales stored in GBIF in 2024 and constructed a dataset by removing the duplicate entries and records outside the AF and DD, identifying all specimens (accepting identifications made by specialist</description><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:37a64ad8-4a6d-3359-8f93-4f00da13cac4</guid><category>Cladistics</category></item><item><title>First Record of the Amphi-Atlantic Rafting Crab Plagusia depressa (Fabricius, 1775) (Crustacea, Decapoda, Brachyura) in the European Continental Waters: Southern Spain as a Gateway for Non-Native Species</title><link>https://doi.org/10.3390/d18060324</link><description>DOI: https://doi.org/10.3390/d18060324
-Journal: Diversity
-Publisher: MDPI AG
-Published: 2026-05-29
-Authors: Ángel Mateo-Ramírez, Jose A. Cuesta, Álvaro Moreno Cantero, José Enrique García-Raso
-GBIF relevance: GBIF_CITED
-
-The amphi-atlantic rafting crab Plagusia depressa (Brachyura: Plagusiidae) has been recorded for the first time in European continental waters. Three specimens were captured manually in a rocky shore intertidal/subtidal of a beach located in the Gulf of Cádiz (Spain). These specimens were identified using morphological and molecular techniques (DNA barcoding of the 16S and COI genes). The 16S sequence suggests that these specimens are more closely related to African specimens than to those from </description><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:a6192eff-f7de-3b57-aada-20a15a1b1271</guid><category>Diversity</category></item><item><title>Climate Change Impacts on Suitable Habitats of the Endangered Parnassius imperator, an Alpine Butterfly Endemic to China</title><link>https://doi.org/10.3390/insects17060635</link><description>DOI: https://doi.org/10.3390/insects17060635
-Journal: Insects
-Publisher: MDPI AG
-Published: 2026-06-17
-Authors: Keshi Ma, Yongli Wang, Weili Ding, Yiran Ma, Xiaojiao Tang
-GBIF relevance: GBIF_USED
-
-Climate change and habitat loss pose severe threats to the survival of alpine butterflies worldwide. Parnassius imperator is a rare, endemic, and endangered butterfly in China, yet the spatiotemporal dynamics of its suitable habitats under climate change remain largely unknown. In this study, we applied ensemble species distribution models to simulate the shifts of its current and future suitable habitats, incorporating bioclimatic variables, elevation, normalized difference vegetation index, an</description><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:f27b7176-f6aa-3ae1-86bd-d51f31a9f556</guid><category>Insects</category></item><item><title>Ecological and Transcriptomic Insights into Lonicera caerulea Distribution Pattern and the Role of Its SWEET Gene Family</title><link>https://doi.org/10.3390/horticulturae12060685</link><description>DOI: https://doi.org/10.3390/horticulturae12060685
-Journal: Horticulturae
-Publisher: MDPI AG
-Published: 2026-06-03
-Authors: Tianyi Wang, Fei Xia, Cai Qin, Tingting Du, Hongyan Cao
-GBIF relevance: GBIF_USED
-
-Rapid climate shifts in high-latitude regions profoundly impact the geographical distribution boundaries and molecular adaptive strategies of cold-tolerant plants. Lonicera caerulea, known for its excellent cold tolerance, provides an ideal model for exploring the molecular mechanisms of climate adaptation and trait formation. To elucidate the ecological and molecular mechanisms of climate adaptation in L. caerulea, we integrated species distribution modeling with multi-tissue transcriptome prof</description><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:a0e1901d-aed7-31e9-b7a8-a62bd0598a96</guid><category>Horticulturae</category></item><item><title>Global distribution and invasive potential of Arundo donax and Paulownia spp.: a case study in Slovakia</title><link>https://doi.org/10.5513/jcea01/27.2.4898</link><description>DOI: https://doi.org/10.5513/jcea01/27.2.4898
-Journal: Journal of Central European Agriculture
-Publisher: University of Zagreb Faculty of Agriculture
-Published: 2026-06-26
-Authors: Žaneta PAUKOVÁ, Martin HAUPTVOGL
-GBIF relevance: GBIF_USED
-
-The cultivation of fast-growing plant species for biomass production is frequently promoted in European policies aimed at enhancing energy security and sustainability. Still, the role of biomass varies widely across EU regions. However, some of these species pose ecological risks due to their invasive potential. The recorded global distributions of Arundo donax and Paulownia spp. exhibit similar patterns, with the highest concentrations occurring in Europe and North America, indicating widesprea</description><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:291023cd-39d7-313c-a53b-246267cd7914</guid><category>Journal of Central European Agriculture</category></item><item><title>Pest consumption by common bats in diverse landscapes</title><link>https://doi.org/10.1371/journal.pone.0347853</link><description>DOI: https://doi.org/10.1371/journal.pone.0347853
-Journal: PLOS One
-Publisher: Public Library of Science (PLoS)
-Published: 2026-06-17
-Authors: Miren Aldasoro, Oihane Diaz de Cerio, Nerea Vallejo, Lander Olasagasti, Joxerra Aihartza
-GBIF relevance: GBIF_USED
-
-Insectivorous bats are increasingly recognised for their role in suppressing agricultural pests. To better understand the value of their ecosystem services, it is pertinent to assess their predation quantitatively. In this context, studying frequent anthropophilic bats that form large colonies is particularly interesting, as the ecosystem services they provide are more substantial. Building on this motivation, we analysed the diet of six horseshoe bat colonies—three                     Rhinoloph</description><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:19c09e0d-fc3f-39fa-a58c-58a569f6c86c</guid><category>PLOS One</category></item><item><title>Insights Into Global Elasmobranch Occurrence Using the Citizens Science Database</title><link>https://doi.org/10.5281/zenodo.21158770</link><description>DOI: https://doi.org/10.5281/zenodo.21158770
-Journal: International Journal of Research Studies on Environment, Earth, and Allied Sciences
-Publisher: Zenodo
-Published: 2026-04-30
-Authors: Akerkar Aditya, Vaity Rupali, Madhavan Gopalan, Shetty Pushparaj
-GBIF relevance: GBIF_USED
-
-Elasmobranchs are top-level predators that are generally known to occur globally. These unique groups of animals are facing imminent threat due to various anthropogenic activities like overfishing, bycatch, lack of awareness, etc. Conservation efforts underway need to use the existing data and employ community engagement, which will help to design policies and aid in global conservation. To understand the occurrence patterns of these animals, this study used the citizen science database GBIF and</description><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:28782317-7a54-3782-bc9e-26768ac2f5bd</guid><category>International Journal of Research Studies on Environment, Earth, and Allied Sciences</category></item><item><title>Moderate molecular difference in phenotypically indistinguishable populations of Luciobarbus albanicus (Teleostei: Cyprinidae)</title><link>https://doi.org/10.11646/zootaxa.5810.3.6</link><description>DOI: https://doi.org/10.11646/zootaxa.5810.3.6
-Journal: Zootaxa
-Publisher: Magnolia Press
-Published: 2026-05-18
-Authors: JÖRG FREYHOF, VICTORIA RABENSTEIN, STAMATIS ZOGARIS, IRAJ HASHEMZADEH SEGHERLOO
-GBIF relevance: GBIF_USED
-
-The distribution of Luciobarbus albanicus is almost completely restricted to the Ionian Freshwater Ecoregion of western Greece, and exhibits a marked north–south phylogeographic split. We examined 27 COI sequences (635 bp) from different populations in the northern (Kalamas, Louros, Arachthos) and southern (Acheloos, Trichonis, Pinios) sections of the ecoregion to see if these groups represent distinct species. Maximum Likelihood analysis recovered two well-supported clades that matched the geog</description><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:b280ff66-b277-350e-831c-c7dcde9932ca</guid><category>Zootaxa</category></item><item><title>Dominance des vecteurs mécaniques et comparaison de trois pièges entomologiques pour la surveillance de la trypanosomose animale africaine au Sud-Bénin,Dominance of mechanical vectors and comparison of three entomological traps for African animal trypanosomosis surveillance in Southern Bénin</title><link>https://doi.org/10.62344/k4m8v727</link><description>DOI: https://doi.org/10.62344/k4m8v727
-Journal: Bulletin de la Recherche Agronomique du Bénin
-Publisher: Institut National des Recherches Agricoles du Bénin
-Published: 2026-07-04
-Authors: Zul-Kifl AFFOLABI, Razaki A. OSSÈ, Minassou Juvénal AHOUANDJINOU, Prudenciène A. AGBOHO, Koffi Djigbodi KOUMODJI
-GBIF relevance: GBIF_CITED
-
-Dans de nombreuses zones d’élevage d’Afrique de l’Ouest, la trypanosomose animale africaine (TAA) persiste alors même que les populations de glossines semblent en régression. Les performances comparées des pièges entomologiques utilisés pour la surveillance des diptères hématophages impliqués dans la transmission de la trypanosomose animale africaine (TAA) restent insuffisamment documentées. Cette étude a évalué l’efficacité de trois pièges notamment piège Vavoua (monoconique), biconique et Nzi </description><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:d337ef52-d1d7-3067-965d-aadbc13b78d6</guid><category>Bulletin de la Recherche Agronomique du Bénin</category></item><item><title>Connaissance révélée sur Vernonia glaberrima welw. Ex o. Hoffm. (Asteraceae) : une plongée dans son passé, ses usages et sa structure</title><link>https://doi.org/10.59384/rev.ecosyst.paysages.v6i1.190</link><description>DOI: https://doi.org/10.59384/rev.ecosyst.paysages.v6i1.190
-Journal: Revue Ecosystèmes et Paysages
-Publisher: University of Lomé
-Published: 2026-07-03
-Authors: Komi Dodji Djagnikpor, Hodabalo Kamou, Kodjovi Mawuégnigan Léonard Agbodan, Essossimna Magamana, Sêmihinva Akpavi
-GBIF relevance: GBIF_USED
-
-Vernonia glaberrima, un arbuste des savanes tropicales africaines mesurant 1-2 m de hauteur est une plante à multiples usages. Elle est malheureusement moins disponible et méconnue par la population togolaise. L’objectif de cette présente synthèse est de contribuer à une meilleure connaissance de V. glaberrima en vue de sa gestion durable au Togo. Au total, 104 références ont été retenues et analysées dans un tableur Microsoft Excel 2016. Il ressort majoritairement des rapports de collecte/occur</description><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:5703974b-4d9e-3f7f-bdd9-48fd7ab621d9</guid><category>Revue Ecosystèmes et Paysages</category></item><item><title>Bridging biodiversity gaps: Updated taxonomy and diversity of Sri Lankan Myllocerus (Coleoptera, Curculionidae, Entiminae)</title><link>https://doi.org/10.3897/zookeys.1284.191034</link><description>DOI: https://doi.org/10.3897/zookeys.1284.191034
-Journal: ZooKeys
-Publisher: Pensoft Publishers
-Published: 2026-07-03
-Authors: Dilshara D. Wijesinghe, Ki-Jeong Hong
-GBIF relevance: GBIF_USED
-
-The genus Myllocerus includes numerous economically important species because both adults and larvae cause damage to agricultural, horticultural, and forest crops. To date, 11 species of Myllocerus have been recorded from Sri Lanka. However, taxonomic knowledge remains limited, and specimens in established Sri Lankan institutional collections are scarce, with most historical material housed in overseas institutions. This study presents an updated account of Myllocerus species in Sri Lanka, inclu</description><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:f59bf56d-902d-33b4-9c27-86c2082ef482</guid><category>ZooKeys</category></item></channel></rss>
+Large carnivores continue to decline across Africa, yet effective conservation planning for the leopard (Panthera pardus) is constrained by the lack of empirical, range‐wide population data needed to support robust assessments and evidence‐based management. Leopards have disappeared from approximately 41% of their historical African range, underscoring the need for continent‐scale evaluation of their remaining population and recovery potential.We compiled published leopard density estimates, dev</description><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:7ec4ad8c-df98-3b67-b1d2-33e8b53dd14e</guid><category>Journal of Applied Ecology</category></item></channel></rss>

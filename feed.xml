@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>GBIF Literature Feed</title><link>https://sekitake.github.io/gbif-literature-feed/</link><description>Journal articles from GBIF Literature API where GBIF is used or cited.</description><language>en</language><lastBuildDate>Tue, 15 Dec 2026 14:51:32 GMT</lastBuildDate><item><title>Mountaintop-Extinction Risk for Polylepis tarapacana: An Elevational-Ceiling and No-Escape Framework in the South-Central Andes</title><link>https://doi.org/10.3390/d18070423</link><description>DOI: https://doi.org/10.3390/d18070423
+<rss version="2.0"><channel><title>GBIF Literature Feed</title><link>https://sekitake.github.io/gbif-literature-feed/</link><description>Journal articles from GBIF Literature API where GBIF is used or cited.</description><language>en</language><lastBuildDate>Wed, 16 Dec 2026 09:01:29 GMT</lastBuildDate><item><title>Mountaintop-Extinction Risk for Polylepis tarapacana: An Elevational-Ceiling and No-Escape Framework in the South-Central Andes</title><link>https://doi.org/10.3390/d18070423</link><description>DOI: https://doi.org/10.3390/d18070423
 Journal: Diversity
 Publisher: MDPI AG
 Published: 2026-07-15
@@ -77,7 +77,35 @@ Published: 2026-06-26
 Authors: 星月 项, 雅姝 孙, 爱明 周
 GBIF relevance: GBIF_USED
 
-【目的】明确重大林业入侵害虫黑腹尼虎天牛〔Neoclytus acuminatus（Fabricius）〕在我国的适生区 分布格局及其对未来气候变化的响应和潜在入侵风险，为该虫精准防控提供科学依据。【方法】基于黑腹尼虎天牛 全球分布数据、当前与未来 4 种 SSP 气候情景（SSP1-2.6、SSP2-4.5、SSP3-7.0、SSP5-8.5）数据、地形因子及寄 主植被分布数据，采用 Biomod2 组合模型预测黑腹尼虎天牛在我国的潜在适生区，通过空间叠加分析识别潜在为害 区，解析气候变化下该虫适生区时空动态与质心迁移规律。【结果】当前气候条件下，黑腹尼虎天牛在我国潜在 适生区总面积为 474.02×104  km2 ，占国土面积 49.38%，高适生区（92.69×104  km2 ）主要集中于河南南部、湖北、 湖南、浙江、江苏、上海、江西、安徽、福建、广西和广东等地。未来 4 种 SSP 气候情景下，其适生区总面积随 CO2 排放浓度升高均呈现扩大趋势，新增适生区面积为 77.36×104 ~177.85×104  km2 ，整体向高纬度和西部地区扩 张，质心最大西迁距离达 1 </description><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:63835d10-771e-39b5-9389-24ff30e5cdb4</guid><category>广东农业科学</category></item><item><title>Newly‐Digitized Long‐Term Dataset of Brown Bear Distribution in Hokkaido, Japan (1978–2017), Covering a Period of Management Policy Transformation</title><link>https://doi.org/10.1111/1440-1703.70139</link><description>DOI: https://doi.org/10.1111/1440-1703.70139
+【目的】明确重大林业入侵害虫黑腹尼虎天牛〔Neoclytus acuminatus（Fabricius）〕在我国的适生区 分布格局及其对未来气候变化的响应和潜在入侵风险，为该虫精准防控提供科学依据。【方法】基于黑腹尼虎天牛 全球分布数据、当前与未来 4 种 SSP 气候情景（SSP1-2.6、SSP2-4.5、SSP3-7.0、SSP5-8.5）数据、地形因子及寄 主植被分布数据，采用 Biomod2 组合模型预测黑腹尼虎天牛在我国的潜在适生区，通过空间叠加分析识别潜在为害 区，解析气候变化下该虫适生区时空动态与质心迁移规律。【结果】当前气候条件下，黑腹尼虎天牛在我国潜在 适生区总面积为 474.02×104  km2 ，占国土面积 49.38%，高适生区（92.69×104  km2 ）主要集中于河南南部、湖北、 湖南、浙江、江苏、上海、江西、安徽、福建、广西和广东等地。未来 4 种 SSP 气候情景下，其适生区总面积随 CO2 排放浓度升高均呈现扩大趋势，新增适生区面积为 77.36×104 ~177.85×104  km2 ，整体向高纬度和西部地区扩 张，质心最大西迁距离达 1 </description><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:63835d10-771e-39b5-9389-24ff30e5cdb4</guid><category>广东农业科学</category></item><item><title>Distribution and richness of Orthohantavirus reservoir hosts: Implications for zoonotic risk in southern South America</title><link>https://doi.org/10.1016/j.actatropica.2026.108234</link><description>DOI: https://doi.org/10.1016/j.actatropica.2026.108234
+Journal: Acta Tropica
+Publisher: Elsevier BV
+Published: 2026-09-30
+Authors: Juan Diego Pinotti, Verónica Andreo
+GBIF relevance: GBIF_USED
+
+Orthohantaviruses represent a major zoonotic threat in Southern South America (SSA), where 13 native rodent species are recognized reservoir hosts of 15 different viral genotypes. The information on their geographic distribution remains scattered, limiting regional assessments of exposure risk. We compiled and curated occurrence records for the Orthohantavirus reservoir hosts in SSA and used ecological niche modeling to estimate their potential distributions. We integrated binary presence predic</description><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:d0e3df58-ea13-3ada-b12c-d1fe45961ccd</guid><category>Acta Tropica</category></item><item><title>Complementary approaches to identify, characterize, and prioritize invasive plants in a biodiversity hotspot</title><link>https://doi.org/10.1017/inp.2026.10055</link><description>DOI: https://doi.org/10.1017/inp.2026.10055
+Journal: Invasive Plant Science and Management
+Publisher: Cambridge University Press (CUP)
+Published: 2026-07-10
+Authors: Megha Ojha, Akanksha Ingale, Ashish N. Nerlekar, Bhanudas P. Chavan, Ovee Thorat
+GBIF relevance: GBIF_USED
+
+Prioritizing invasive species is crucial for managing invasions and mitigating impacts on biodiversity globally, yet most efforts are concentrated in the Global North, with significant gaps in the Global South. In the absence of region-specific assessments, land managers in the Global South often rely on broad global priority frameworks, whose relevance at smaller spatial scales remains uncertain. Robust prioritization frameworks should incorporate multiple dimensions of species distribution and</description><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:f38af0a7-55b7-3192-b4ff-ec6b31ca367e</guid><category>Invasive Plant Science and Management</category></item><item><title>Future nutrient pollution poses a threat to Africa’s freshwater fishes</title><link>https://doi.org/10.1088/3033-4942/ae892f</link><description>DOI: https://doi.org/10.1088/3033-4942/ae892f
+Journal: Environmental Research: Water
+Publisher: IOP Publishing
+Published: 2026-07-10
+Authors: Maria Theresa Nakkazi, Albert Nkwasa, Sofia La Fuente, Katoria Lesaalon Lekarkar, Keerthana Suresh
+GBIF relevance: GBIF_USED
+
+Purpose-Led Publishing, find out more.    ER-Logo.png, find out more.    Paper • The following article isOpen access Future nutrient pollution poses a threat to Africa’s freshwater fishes Maria Theresa Nakkazi*, Albert Nkwasa, Sofia La Fuente, Katoria Lesaalon Lekarkar, Keerthana Suresh, Jodey Peyton, Arthur H W Beusen and Ann van Griensven  Published 31 July 2026 • © 2026 The Author(s). Published by IOP Publishing Ltd Environmental Research: Water, Volume 2, Number 3 Focus on Model Intercompari</description><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:06739a22-d6d4-3cec-944c-cfee50bbf730</guid><category>Environmental Research: Water</category></item><item><title>Metrics for Geometrids: Phylogenetic Diversity of European Sterrhinae (Geometridae, Lepidoptera)</title><link>https://doi.org/10.1111/jbi.70284</link><description>DOI: https://doi.org/10.1111/jbi.70284
+Journal: Journal of Biogeography
+Publisher: Wiley
+Published: 2026-07-10
+Authors: Zita Roithmair, Axel Hausmann, Konrad Fiedler, Patrick Strutzenberger
+GBIF relevance: GBIF_USED
+
+Aim                     Phylogenetic diversity, structure and endemism of European Sterrhinae were investigated for the first time and interpreted in relation to species richness, latitude and mean annual temperature. Furthermore, ecological trait data for each species were analysed in a spatial context.                                                           Location                     Europe.                                                           Taxon                     Sterrhinae (Geo</description><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:192315c5-790f-3994-9966-45abb7860717</guid><category>Journal of Biogeography</category></item><item><title>Newly‐Digitized Long‐Term Dataset of Brown Bear Distribution in Hokkaido, Japan (1978–2017), Covering a Period of Management Policy Transformation</title><link>https://doi.org/10.1111/1440-1703.70139</link><description>DOI: https://doi.org/10.1111/1440-1703.70139
 Journal: Ecological Research
 Publisher: Wiley
 Published: 2026-11-04
@@ -335,14 +363,7 @@ Published: 2026-11-03
 Authors: Diego A. Esquivel, Angie Penagos, Anderson Feijó, Maria João Ramos Pereira
 GBIF relevance: GBIF_USED
 
-Numerous undescribed species face extinction before formal scientific recognition. Despite research advances, the exceptional bat diversity of the Neotropics remains overlooked, with accelerating habitat loss threatening unrecognized lineages with silent extinction, requiring urgent conservation prioritization. Here, we integrate molecular species delimitation, phylogenetic inference, ecological niche modelling, and spatial conservation analyses to identify 95 Neotropical bat lineages that may r</description><pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:2a3ce936-f4a1-37ee-8262-4a7b940691e9</guid><category>Nature Communications</category></item><item><title>Distribution and richness of Orthohantavirus reservoir hosts: Implications for zoonotic risk in southern South America</title><link>https://doi.org/10.1016/j.actatropica.2026.108234</link><description>DOI: https://doi.org/10.1016/j.actatropica.2026.108234
-Journal: Acta Tropica
-Publisher: Elsevier BV
-Published: 2026-09-30
-Authors: Juan Diego Pinotti, Verónica Andreo
-GBIF relevance: GBIF_USED
-
-Orthohantaviruses represent a major zoonotic threat in Southern South America (SSA), where 13 native rodent species are recognized reservoir hosts of 15 different viral genotypes. The information on their geographic distribution remains scattered, limiting regional assessments of exposure risk. We compiled and curated occurrence records for the Orthohantavirus reservoir hosts in SSA and used ecological niche modeling to estimate their potential distributions. We integrated binary presence predic</description><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:d0e3df58-ea13-3ada-b12c-d1fe45961ccd</guid><category>Acta Tropica</category></item><item><title>HIVE: Hierarchical identification in visual entomology for pest recognition</title><link>https://doi.org/10.1016/j.ecoinf.2026.103911</link><description>DOI: https://doi.org/10.1016/j.ecoinf.2026.103911
+Numerous undescribed species face extinction before formal scientific recognition. Despite research advances, the exceptional bat diversity of the Neotropics remains overlooked, with accelerating habitat loss threatening unrecognized lineages with silent extinction, requiring urgent conservation prioritization. Here, we integrate molecular species delimitation, phylogenetic inference, ecological niche modelling, and spatial conservation analyses to identify 95 Neotropical bat lineages that may r</description><pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:2a3ce936-f4a1-37ee-8262-4a7b940691e9</guid><category>Nature Communications</category></item><item><title>HIVE: Hierarchical identification in visual entomology for pest recognition</title><link>https://doi.org/10.1016/j.ecoinf.2026.103911</link><description>DOI: https://doi.org/10.1016/j.ecoinf.2026.103911
 Journal: Ecological Informatics
 Publisher: Elsevier BV
 Published: 2026-08-31
@@ -461,21 +482,7 @@ Published: 2026-09-30
 Authors: Marina Chiappi, Ernesto Azzurro, Oumayma Chkili, Halima Daou, El Enzize Ahamada
 GBIF relevance: GBIF_USED
 
-The Manila clam, Ruditapes philippinarum, is a commercially valuable non-native species that has successfully colonized European coastal ecosystems. Here, by integrating physiological experiments with a metabolic performance-based habitat suitability mapping approach, we investigate its thermal tolerance and habitat suitability in the Mediterranean Sea, with a focus on the Berre Lagoon. Using a respirometry-based thermal performance curve modelling, we quantified respiration rates across a tempe</description><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:fad8854e-f33d-38b0-90b5-9fc9ed5c315c</guid><category>Marine Environmental Research</category></item><item><title>Complementary approaches to identify, characterize, and prioritize invasive plants in a biodiversity hotspot</title><link>https://doi.org/10.1017/inp.2026.10055</link><description>DOI: https://doi.org/10.1017/inp.2026.10055
-Journal: Invasive Plant Science and Management
-Publisher: Cambridge University Press (CUP)
-Published: 2026-07-10
-Authors: Megha Ojha, Akanksha Ingale, Ashish N. Nerlekar, Bhanudas P. Chavan, Ovee Thorat
-GBIF relevance: GBIF_USED
-
-Prioritizing invasive species is crucial for managing invasions and mitigating impacts on biodiversity globally, yet most efforts are concentrated in the Global North, with significant gaps in the Global South. In the absence of region-specific assessments, land managers in the Global South often rely on broad global priority frameworks, whose relevance at smaller spatial scales remains uncertain. Robust prioritization frameworks should incorporate multiple dimensions of species distribution and</description><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:f38af0a7-55b7-3192-b4ff-ec6b31ca367e</guid><category>Invasive Plant Science and Management</category></item><item><title>Future nutrient pollution poses a threat to Africa’s freshwater fishes</title><link>https://doi.org/10.1088/3033-4942/ae892f</link><description>DOI: https://doi.org/10.1088/3033-4942/ae892f
-Journal: Environmental Research: Water
-Publisher: IOP Publishing
-Published: 2026-07-10
-Authors: Maria Theresa Nakkazi, Albert Nkwasa, Sofia La Fuente, Katoria Lesaalon Lekarkar, Keerthana Suresh
-GBIF relevance: GBIF_USED
-
-Purpose-Led Publishing, find out more.    ER-Logo.png, find out more.    Paper • The following article isOpen access Future nutrient pollution poses a threat to Africa’s freshwater fishes Maria Theresa Nakkazi*, Albert Nkwasa, Sofia La Fuente, Katoria Lesaalon Lekarkar, Keerthana Suresh, Jodey Peyton, Arthur H W Beusen and Ann van Griensven  Published 31 July 2026 • © 2026 The Author(s). Published by IOP Publishing Ltd Environmental Research: Water, Volume 2, Number 3 Focus on Model Intercompari</description><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:06739a22-d6d4-3cec-944c-cfee50bbf730</guid><category>Environmental Research: Water</category></item><item><title>The genome sequence of the wharf borer, Nacerdes melanura (Linnaeus, 1758) (Coleoptera: Oedemeridae)</title><link>https://doi.org/10.12688/wellcomeopenres.26952.1</link><description>DOI: https://doi.org/10.12688/wellcomeopenres.26952.1
+The Manila clam, Ruditapes philippinarum, is a commercially valuable non-native species that has successfully colonized European coastal ecosystems. Here, by integrating physiological experiments with a metabolic performance-based habitat suitability mapping approach, we investigate its thermal tolerance and habitat suitability in the Mediterranean Sea, with a focus on the Berre Lagoon. Using a respirometry-based thermal performance curve modelling, we quantified respiration rates across a tempe</description><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:fad8854e-f33d-38b0-90b5-9fc9ed5c315c</guid><category>Marine Environmental Research</category></item><item><title>The genome sequence of the wharf borer, Nacerdes melanura (Linnaeus, 1758) (Coleoptera: Oedemeridae)</title><link>https://doi.org/10.12688/wellcomeopenres.26952.1</link><description>DOI: https://doi.org/10.12688/wellcomeopenres.26952.1
 Journal: Wellcome Open Research
 Publisher: F1000 Research Ltd
 Published: 2026-07-06
@@ -601,14 +608,7 @@ Published: 2026-07-09
 Authors: Jiawei Sun, Ruike Huang, Zitong Zhang, Yilin Yang, Runxi Luo
 GBIF relevance: GBIF_USED
 
-Urban vegetation is increasingly exposed to the compound heat and drought stress due to global warming and urban heat island effects, yet heat tolerance and its linkage with drought resistance or photosynthesis remain unclear for plants in urban environments. We evaluated corresponding traits in nine woody species common to northern China's highly urbanized megacity cluster dominated by temperate continental monsoon climate. Specifically, we assessed: (1) temperature thresholds causing declines </description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:3991a938-1ebd-37a1-a457-b5aa03c284c7</guid><category>Physiologia Plantarum</category></item><item><title>Metrics for Geometrids: Phylogenetic Diversity of European Sterrhinae (Geometridae, Lepidoptera)</title><link>https://doi.org/10.1111/jbi.70284</link><description>DOI: https://doi.org/10.1111/jbi.70284
-Journal: Journal of Biogeography
-Publisher: Wiley
-Published: 2026-07-10
-Authors: Zita Roithmair, Axel Hausmann, Konrad Fiedler, Patrick Strutzenberger
-GBIF relevance: GBIF_USED
-
-Aim                     Phylogenetic diversity, structure and endemism of European Sterrhinae were investigated for the first time and interpreted in relation to species richness, latitude and mean annual temperature. Furthermore, ecological trait data for each species were analysed in a spatial context.                                                           Location                     Europe.                                                           Taxon                     Sterrhinae (Geo</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:192315c5-790f-3994-9966-45abb7860717</guid><category>Journal of Biogeography</category></item><item><title>Evolutionary Transitions Drive Molecular Adaptation in Sculpin Rhodopsin</title><link>https://doi.org/10.1007/s00239-026-10333-4</link><description>DOI: https://doi.org/10.1007/s00239-026-10333-4
+Urban vegetation is increasingly exposed to the compound heat and drought stress due to global warming and urban heat island effects, yet heat tolerance and its linkage with drought resistance or photosynthesis remain unclear for plants in urban environments. We evaluated corresponding traits in nine woody species common to northern China's highly urbanized megacity cluster dominated by temperate continental monsoon climate. Specifically, we assessed: (1) temperature thresholds causing declines </description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:3991a938-1ebd-37a1-a457-b5aa03c284c7</guid><category>Physiologia Plantarum</category></item><item><title>Evolutionary Transitions Drive Molecular Adaptation in Sculpin Rhodopsin</title><link>https://doi.org/10.1007/s00239-026-10333-4</link><description>DOI: https://doi.org/10.1007/s00239-026-10333-4
 Journal: Journal of Molecular Evolution
 Publisher: Springer Science and Business Media LLC
 Published: 2026-08-01

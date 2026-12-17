@@ -1,5 +1,102 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>GBIF Literature Feed</title><link>https://sekitake.github.io/gbif-literature-feed/</link><description>Journal articles from GBIF Literature API where GBIF is used or cited.</description><language>en</language><lastBuildDate>Wed, 16 Dec 2026 09:01:29 GMT</lastBuildDate><item><title>Mountaintop-Extinction Risk for Polylepis tarapacana: An Elevational-Ceiling and No-Escape Framework in the South-Central Andes</title><link>https://doi.org/10.3390/d18070423</link><description>DOI: https://doi.org/10.3390/d18070423
+<rss version="2.0"><channel><title>GBIF Literature Feed</title><link>https://sekitake.github.io/gbif-literature-feed/</link><description>Journal articles from GBIF Literature API where GBIF is used or cited.</description><language>en</language><lastBuildDate>Thu, 17 Dec 2026 01:12:49 GMT</lastBuildDate><item><title>Environmental specialization decouples geographic range and habitat occupancy in Ragala ucuquirana-branca (Sapotaceae) across the Amazon Basin</title><link>https://doi.org/10.5091/plecevo.185741</link><description>DOI: https://doi.org/10.5091/plecevo.185741
+Journal: Plant Ecology and Evolution
+Publisher: Agentschap Plantentuin Meise
+Published: 2026-07-10
+Authors: Kaio C.M. da Cunha, Flávia M. Durgante, Laura L. Rivera-Parada, Itamara G. da Gama, Glaucileide Ferreira
+GBIF relevance: GBIF_USED
+
+Background and aims                     – Understanding the distribution of Amazonian tree species is hindered by sparse occurrence data and strong environmental heterogeneity. Species with wide geographic ranges but restricted habitat occupancy challenge climate-only explanations of distribution patterns. Here, we investigate the environmental drivers shaping the distribution of                     Ragala ucuquirana-branca                     (Sapotaceae) and the environmental filters constrain</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:9d6668ab-da0d-36fa-a955-ca7bffd64b83</guid><category>Plant Ecology and Evolution</category></item><item><title>Taxonomic reassessment of the Chinese endemic Lindbergia brevifolia with L. grandiretis confirmed for China</title><link>https://doi.org/10.13158/heia.39.1.2026.243</link><description>DOI: https://doi.org/10.13158/heia.39.1.2026.243
+Journal: Herzogia
+Publisher: Herzogia
+Published: 2026-07-10
+Authors: Kai-Li Kang, Yan-Jiao Dai, Boon-Chuan Ho, Min Li, Xiao Zheng
+GBIF relevance: GBIF_USED
+
+Kang, K.-L., Dai, Y.-J., Ho, B.-C., Li, M., Zheng, X., Yang, Z.-Q., Wei, Y-M. &amp; Peng, T. 2026. Taxonomische Neubewertung der in China endemischen Art Lindbergia brevifolia und Bestätigung von L. grandiretis für China. – Herzogia 39: 243 – 256. Lindbergia grandiretis (Lindb. ex Broth.) Ignatov &amp; Ignatova, die bislang nur aus Armenien, Georgien und Russland bekannt war, wird als neuer Nachweis für China bestätigt. Zur Klärung ihrer Verwandtschaftsbeziehung wurde ein detaillierter morphologischer V</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:40629a7a-8111-3ff2-beed-88ec6516d6e8</guid><category>Herzogia</category></item><item><title>New canopy legume species highlight liana gap sampling across Amazonian and Atlantic rain forests</title><link>https://doi.org/10.1002/tax.70193</link><description>DOI: https://doi.org/10.1002/tax.70193
+Journal: TAXON
+Publisher: Wiley
+Published: 2026-07-17
+Authors: Andrés Fonseca‐Cortés, Cristiane Snak, Ruth Clark, Domingos Cardoso, Luciano Paganucci Queiroz
+GBIF relevance: GBIF_USED
+
+Lianas are a key component of the Neotropical flora, accounting for 10% of angiosperm richness and playing important ecological roles. However, the canopy preference of some species often leads to their underrepresentation in herbarium collections, thereby exacerbating Linnaean, Darwinian, and Wallacean shortfalls. The papilionoid legume genus Macropsychanthus exemplifies this challenge, with 37% of its species documented from 10 or fewer herbarium collections. In this study, we describe two new</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:1f543f1f-5cc3-303f-8970-ef4bc4ad010e</guid><category>TAXON</category></item><item><title>Spatial Phylogenetic and Functional Diversity in Africa—A Case Study of the Cyperaceae (Poales)</title><link>https://doi.org/10.1111/jbi.70306</link><description>DOI: https://doi.org/10.1111/jbi.70306
+Journal: Journal of Biogeography
+Publisher: Wiley
+Published: 2026-07-17
+Authors: Benjamin D. Williams, Israel T. Borokini, Daniel A. Zhigila, Alfred A. Oteng‐Yeboah, A. Muthama Muasya
+GBIF relevance: GBIF_USED
+
+Aim                     Understanding the mechanisms that influence the patterns of diversification and spatiotemporal distribution of biodiversity requires integrating species, functional and phylogenetic data. In this study, we assembled, generated and integrated trait data of native plants in Cyperaceae across Africa with their known occurrences and a pruned phylogeny to map the centres of diversity and diversification in Africa.                                                           Locat</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:ad22a747-a245-3633-88d4-8c2602d32999</guid><category>Journal of Biogeography</category></item><item><title>Assessing Translocation Success or Failure of the African Buffalo ( Syncerus caffer ) in Post‐War Mozambique Using Species Distribution Modelling</title><link>https://doi.org/10.1111/aje.70202</link><description>DOI: https://doi.org/10.1111/aje.70202
+Journal: African Journal of Ecology
+Publisher: Wiley
+Published: 2026-07-16
+Authors: Carlos M. Bento, Paulo E. Cardoso, Richard D. Beilfuss, Christian T. Chimimba
+GBIF relevance: GBIF_USED
+
+Post‐war Mozambique provides a rare setting to evaluate ecological models of African buffalo (Syncerus caffer) translocation outcomes. Following severe declines caused by armed conflict, translocations were implemented to restore ecological functioning. We tested whether Species Distribution Modelling (SDM) with MaxEnt, combined with Mahalanobis climatic distance, can retrospectively explain success or failure and guide future planning. Using 369 filtered occurrence records (1994–2014) and seven</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:0374e3b6-070a-36e2-86b7-857a07a030f4</guid><category>African Journal of Ecology</category></item><item><title>Première observation de l’Otala de Catalogne Otala punctata (O. F. Müller, 1774) en Île-de-France (Gastropoda, Helicidae)</title><link>https://www.gbif.org/literature/8146c0ec-d224-3006-93d6-849c54bc16ee</link><description>Journal: MalaCo
+Publisher: Patrinat
+Published: 2026-05-29
+Authors: Pierre Tillier
+GBIF relevance: GBIF_USED
+
+(no abstract available)</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:8146c0ec-d224-3006-93d6-849c54bc16ee</guid><category>MalaCo</category></item><item><title>Ecological Niche Modeling of Nuxia capitata and Phyllarthron madagascariensis: Delineating Bioclimatic Envelopes for Sustainable Forest Management in Madagascar</title><link>https://doi.org/10.65857/raee.026.v4.i1.44</link><description>DOI: https://doi.org/10.65857/raee.026.v4.i1.44
+Journal: Revue Africaine d'Ethnobiologie &amp; Ethnomédecine
+Publisher: Laboratoire d’Ethnobiologie et de Phytochimie Médicale (LAV/E-PHYMED)
+Published: 2026-07-14
+Authors: RATSARAEFATRARIVO Mihaja Henintsoa Toejanahary, LETSARA Rokiman, RAZANADRASOA Vololonome Bodomalala, ROBIJAONA RAHELIVOLOLONIAINA Baholy, RAZAFIMAHATRATRA Dieudonné
+GBIF relevance: GBIF_USED
+
+Nuxia capitata Baker (Stilbaceae) et Phyllarthron madagascariensis K. Schum. (Bignoniaceae) constituent des ressources forestières endémiques de grande valeur à Madagascar, traditionnellement exploitées pour leurs propriétés médicinales et leur bois. Cependant, l'accélération des pressions anthropiques et la fragmentation de leur habitat menacent gravement leurs populations sauvages, freinant la transition vers une gestion durable des ressources. Cette étude utilise la modélisation de niche écol</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:4ad1178d-7997-3dd1-9d03-180a13bf2ada</guid><category>Revue Africaine d'Ethnobiologie &amp; Ethnomédecine</category></item><item><title>Confirmation that Malagarasi sardine Engraulicypris spinifer is indigenous to the Lake Malawi/Nyasa/Niassa catchment</title><link>https://doi.org/10.1080/15627020.2026.2663775</link><description>DOI: https://doi.org/10.1080/15627020.2026.2663775
+Journal: African Zoology
+Publisher: Informa UK Limited
+Published: 2026-07-13
+Authors: Freya Farr, Benjamin P Ngatunga, Asilatu H Shechonge, Mary A Kishe, George F Turner
+GBIF relevance: GBIF_USED
+
+Lake Malawi/Nyasa/Niassa (LMNN) contains exceptional fish diversity with more than 800 species recognised, yet the rivers flowing into LMNN also contain a rich variety of fish species. Here, we report a study, using a combination of morphological and genetic evidence, that shows that the Malagarasi sardine Engraulicypris spinifer Bailey and Matthes, 1971 is present in the northern sector of the LMNN catchment. Previously, the species was only known from the Lake Rukwa, Rufiji River and Malagaras</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:7c3335a6-9aca-3bc4-ab24-96301a04a1a9</guid><category>African Zoology</category></item><item><title>New records of freshwater mussels (Unionida, Unionidae and Mycetopodidae) from rivers, lakes, and lagoons in El Salvador, with notes on the expansion of invasive mollusc species</title><link>https://doi.org/10.15560/22.4.618</link><description>DOI: https://doi.org/10.15560/22.4.618
+Journal: Check List
+Publisher: Pensoft Publishers
+Published: 2026-07-13
+Authors: José Enrique Barraza, Verónica Melara, Yasmín Quintana, Charles R. Knapp, Kentaro Inoue
+GBIF relevance: GBIF_USED
+
+We examined 35 sites across 24 rivers, lakes, and lagoons in El Salvador and documented two native and one non-native freshwater mussel species in addition to the invasive Corbicula. Phylogenetic analyses supported the synonymy of                     Nephronaias lempensis                     Marshall, 1926, under                     Nephronaias goascoranensis                     (Lea, 1858). Mussel distributions were patchy;                     Mycetopoda subsinuata                     (Sowerby,</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:7702d62d-1485-3600-b3a0-c215bfc2b09c</guid><category>Check List</category></item><item><title>Post-Translocation Establishment of the Endemic Cyprinid Squalidus multimaculatus Under Favorable Biogeochemical Conditions and Regional Winter Warming</title><link>https://doi.org/10.3390/biology15141140</link><description>DOI: https://doi.org/10.3390/biology15141140
+Journal: Biology
+Publisher: MDPI AG
+Published: 2026-07-14
+Authors: Sun Kyeong Choi, Seul Yi, Samuel Praveen, Young Baek Son, Seonggil Go
+GBIF relevance: GBIF_USED
+
+Human-mediated species translocations are increasingly interacting with global climate change, yet empirical insights into how introduced populations achieve long-term demographic stability in new frontiers remain limited. This study systematically investigates the post-translocation establishment and multi-generational persistence of the endemic cyprinid Squalidus multimaculatus at its newly identified northern distribution limit in Goseong, Republic of Korea, following historical human-mediate</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:169f81ac-72bf-3e8a-a838-f1709ae6b448</guid><category>Biology</category></item><item><title>Trade, Climate and Habitat Shape the Distribution of Pythons in Benin</title><link>https://doi.org/10.12691/aees-14-2-1</link><description>DOI: https://doi.org/10.12691/aees-14-2-1
+Journal: Applied Ecology and Environmental Sciences
+Publisher: Science and Education Publishing Co., Ltd.
+Published: 2026-07-14
+Authors: Barnabé Sossa, Stanislas Zanvo, Romaël B. Badou, Nathalie Kpera, Georges Nobime
+GBIF relevance: GBIF_USED
+
+Although Benin is known as one of the most prolific exporting countries of python and where the two native species are highly traded for local consumption and traditional medicine, their conservation remains uncertain in the country. This study used a LEK-based survey with hunters in 224 villages and occurrence data from Global Biodiversity Information Facility database to delineate the spatial density distribution, habitat correlation and climatic influences in Python regius and Python sebae ac</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:05589c5a-9049-3a95-8380-843101654e45</guid><category>Applied Ecology and Environmental Sciences</category></item><item><title>Xiphophorus hellerii Heckel, 1848 (Cyprinodontiformes, Poeciliidae): new record, updated distribution, and the role of urbanization in its invasion in Brazil</title><link>https://doi.org/10.15560/22.4.635</link><description>DOI: https://doi.org/10.15560/22.4.635
+Journal: Check List
+Publisher: Pensoft Publishers
+Published: 2026-07-14
+Authors: Flavia Begnini, Renan B. dos Reis, Érika Spanhol Lemunie, Luciano Lazzarini Wolff, Franco Teixeira-de-Mello
+GBIF relevance: GBIF_USED
+
+Biological invasions threaten freshwater biodiversity, particularly in anthropogenically impacted ecosys-tems. We report the first record of the fish                     Xiphophorus hellerii                     Heckel, 1848 in the Piquiri river basin (Upper Paran&amp;aacute;), which was found in recent surveys, and investigate its distribution in Brazilian streams, using secondary data. We recorded 19 individuals in the Piquiri river basin. The results indicate predominance of occurrences in metropo</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:c92ca11c-9dd4-3347-a351-1b2afd3284ae</guid><category>Check List</category></item><item><title>Neotropical seasonally dry forests host diverse bee communities despite sampling, conservation, and taxonomical challenges</title><link>https://doi.org/10.1007/s10841-026-00794-9</link><description>DOI: https://doi.org/10.1007/s10841-026-00794-9
+Journal: Journal of Insect Conservation
+Publisher: Springer Science and Business Media LLC
+Published: 2026-07-16
+Authors: Andrés Felipe Herrera-Motta, Claudia Nuñez-Penichet, Víctor H Gonzalez, Jorge Soberón
+GBIF relevance: GBIF_USED
+
+Biodiversity knowledge in tropical regions remains limited due to incomplete species inventories and strong spatial and temporal sampling biases, particularly for diverse and ecologically important groups such as bees. Bees are key pollinators whose diversity is well documented in temperate and xeric regions but remains poorly understood in tropical biomes such as seasonally dry tropical forests (SDTFs). This biome is among the most threatened in the Neotropics and may harbor substantial, yet un</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:0b935536-a428-31ac-b429-3272e874f218</guid><category>Journal of Insect Conservation</category></item><item><title>First record of the Twospot Livebearer, Pseudoxiphophorus bimaculatus (Heckel, 1848) (Poeciliidae), a non-native fish in an endorheic sub-basin of the highlands of Chiapas, Mexico</title><link>https://doi.org/10.15560/22.4.604</link><description>DOI: https://doi.org/10.15560/22.4.604
+Journal: Check List
+Publisher: Pensoft Publishers
+Published: 2026-07-07
+Authors: Jesús M. López-Vila, Alfonso Á. González-Díaz
+GBIF relevance: GBIF_USED
+
+From November 2025 to March 2026, we recorded the presence of the Twospot Livebearer, Pseudoxiphophorus bimaculatus (Heckel, 1848), as a non-native species in the Amarillo River sub-basin, Chiapas, Mexico.  Specimens were found at 2,113 m above sea level in a drainage ditch connecting an artificial lagoon to an urbanized river in the municipality of San Cristóbal de Las Casas. We collected 327 individuals with standard lengths of 7–38 mm. The presence of multiple size classes, including juvenile</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:c543a5f1-7a80-37b4-a7ed-6bcbdee3a862</guid><category>Check List</category></item><item><title>Mountaintop-Extinction Risk for Polylepis tarapacana: An Elevational-Ceiling and No-Escape Framework in the South-Central Andes</title><link>https://doi.org/10.3390/d18070423</link><description>DOI: https://doi.org/10.3390/d18070423
 Journal: Diversity
 Publisher: MDPI AG
 Published: 2026-07-15
@@ -13,28 +110,14 @@ Published: 2026-07-15
 Authors: Ulrike Herzschuh, Laura Schild, Luca Farkas, Danu Caus, Jie Xia
 GBIF relevance: GBIF_USED
 
-Global biodiversity change demands decision-ready forecasts that integrate heterogeneous biological and environmental data across space and time. Current species distribution models (SDMs) support conservation tasks, but most remain trained and evaluated as static snapshots, whereas restoration trajectories, range shifts, and ecological baselines are shaped by dispersal limitation, disturbance, demographic inertia, and historical legacies. We argue that the next step is a paleo-grounded biodiver</description><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:d8349f71-daa4-3fa2-81f8-ae58fe372ad9</guid><category>Frontiers in Ecology and Evolution</category></item><item><title>Neotropical seasonally dry forests host diverse bee communities despite sampling, conservation, and taxonomical challenges</title><link>https://doi.org/10.1007/s10841-026-00794-9</link><description>DOI: https://doi.org/10.1007/s10841-026-00794-9
-Journal: Journal of Insect Conservation
-Publisher: Springer Science and Business Media LLC
-Published: 2026-07-16
-Authors: Andrés Felipe Herrera-Motta, Claudia Nuñez-Penichet, Víctor H Gonzalez, Jorge Soberón
-GBIF relevance: GBIF_USED
-
-Biodiversity knowledge in tropical regions remains limited due to incomplete species inventories and strong spatial and temporal sampling biases, particularly for diverse and ecologically important groups such as bees. Bees are key pollinators whose diversity is well documented in temperate and xeric regions but remains poorly understood in tropical biomes such as seasonally dry tropical forests (SDTFs). This biome is among the most threatened in the Neotropics and may harbor substantial, yet un</description><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:0b935536-a428-31ac-b429-3272e874f218</guid><category>Journal of Insect Conservation</category></item><item><title>Genomic and ecological evidence reveal historical vicariance, secondary contact, and recent dispersal in Artemia sinica from Northern China</title><link>https://doi.org/10.1007/s10750-026-06289-7</link><description>DOI: https://doi.org/10.1007/s10750-026-06289-7
+Global biodiversity change demands decision-ready forecasts that integrate heterogeneous biological and environmental data across space and time. Current species distribution models (SDMs) support conservation tasks, but most remain trained and evaluated as static snapshots, whereas restoration trajectories, range shifts, and ecological baselines are shaped by dispersal limitation, disturbance, demographic inertia, and historical legacies. We argue that the next step is a paleo-grounded biodiver</description><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:d8349f71-daa4-3fa2-81f8-ae58fe372ad9</guid><category>Frontiers in Ecology and Evolution</category></item><item><title>Genomic and ecological evidence reveal historical vicariance, secondary contact, and recent dispersal in Artemia sinica from Northern China</title><link>https://doi.org/10.1007/s10750-026-06289-7</link><description>DOI: https://doi.org/10.1007/s10750-026-06289-7
 Journal: Hydrobiologia
 Publisher: Springer Science and Business Media LLC
 Published: 2026-11-01
 Authors: Huizhong Pang, Zhenrui Peng, Kaixuan Zheng, Jie Kou, Siqin Liu
 GBIF relevance: GBIF_USED
 
-Inland salt lakes in East Asia are extreme, fragmented ecosystems shaped by neotectonics and Quaternary climatic oscillations. Artemia sinica , broadly distributed across northern China, provides a model for studying evolution in hypersaline habitats. Although previous mitochondrial study suggests regional genetic differentiation, its genome-wide evolutionary history and distribution dynamics remain unclear. Here, we integrated CO1 and SLAF-seq data from seven populations across northern China w</description><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:f4c40a08-dc2b-36bd-98ad-c023d74ce09f</guid><category>Hydrobiologia</category></item><item><title>First record of the Twospot Livebearer, Pseudoxiphophorus bimaculatus (Heckel, 1848) (Poeciliidae), a non-native fish in an endorheic sub-basin of the highlands of Chiapas, Mexico</title><link>https://doi.org/10.15560/22.4.604</link><description>DOI: https://doi.org/10.15560/22.4.604
-Journal: Check List
-Publisher: Pensoft Publishers
-Published: 2026-07-07
-Authors: Jesús M. López-Vila, Alfonso Á. González-Díaz
-GBIF relevance: GBIF_USED
-
-From November 2025 to March 2026, we recorded the presence of the Twospot Livebearer, Pseudoxiphophorus bimaculatus (Heckel, 1848), as a non-native species in the Amarillo River sub-basin, Chiapas, Mexico.  Specimens were found at 2,113 m above sea level in a drainage ditch connecting an artificial lagoon to an urbanized river in the municipality of San Cristóbal de Las Casas. We collected 327 individuals with standard lengths of 7–38 mm. The presence of multiple size classes, including juvenile</description><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:c543a5f1-7a80-37b4-a7ed-6bcbdee3a862</guid><category>Check List</category></item><item><title>Global sea urchin diversity patterns reveal shifts between shallow-water and deep-water benthic assemblages</title><link>https://doi.org/10.1038/s43247-026-03579-9</link><description>DOI: https://doi.org/10.1038/s43247-026-03579-9
+Inland salt lakes in East Asia are extreme, fragmented ecosystems shaped by neotectonics and Quaternary climatic oscillations. Artemia sinica , broadly distributed across northern China, provides a model for studying evolution in hypersaline habitats. Although previous mitochondrial study suggests regional genetic differentiation, its genome-wide evolutionary history and distribution dynamics remain unclear. Here, we integrated CO1 and SLAF-seq data from seven populations across northern China w</description><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:f4c40a08-dc2b-36bd-98ad-c023d74ce09f</guid><category>Hydrobiologia</category></item><item><title>Global sea urchin diversity patterns reveal shifts between shallow-water and deep-water benthic assemblages</title><link>https://doi.org/10.1038/s43247-026-03579-9</link><description>DOI: https://doi.org/10.1038/s43247-026-03579-9
 Journal: Communications Earth &amp; Environment
 Publisher: Springer Science and Business Media LLC
 Published: 2026-05-02
@@ -615,87 +698,4 @@ Published: 2026-08-01
 Authors: Esmé S. B. Macpherson, Belinda S. W. Chang, Nathan R. Lovejoy
 GBIF relevance: GBIF_USED
 
-Evolutionary habitat transitions are known to drive rapid evolution. In fishes, switches between marine and freshwater can promote adaptation in sensory systems; in particular, the disparate visual environments in these aquatic habitats can lead to evolution at all levels of the visual system. We investigate the evolution of dim light-sensitive rhodopsin genes within the sculpin (Cottoidea), a species-rich group of fishes occupying diverse benthic habitats. Two main families include Psychrolutid</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:f2dc0095-21f5-34fe-94a4-9abd5904036e</guid><category>Journal of Molecular Evolution</category></item><item><title>New distribution, anatomy, phytoconstituents, and antioxidant potential of Boesenbergia pulcherrima (Zingiberaceae) from Assam, India</title><link>https://doi.org/10.1007/s42535-026-01835-z</link><description>DOI: https://doi.org/10.1007/s42535-026-01835-z
-Journal: Vegetos
-Publisher: Springer Science and Business Media LLC
-Published: 2026-07-11
-Authors: Selim Mehmud, Pranab Bujarbarua, Gangutri Saikia, Rakhi Bhattacharyya, Himu Roy
-GBIF relevance: GBIF_CITED
-
-This study reports Boesenbergia pulcherrima (Zingiberaceae) as a new addition to the flora of Assam, India. While previously recorded in Meghalaya, the species’ distribution in south Indian states (Kerala, Karnataka, and Tamil Nadu), has remained ambiguous due to frequent misidentification with B. tiliifolia . Here, a comprehensive characterization of the species is presented, integrating anatomical, phytochemical, and antioxidant properties. Key anatomical characters include the presence of a l</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:70dbe009-f992-3a1d-83ee-6e5d64cd42b7</guid><category>Vegetos</category></item><item><title>A Bayesian Joint Model for Multiple Point Processes with Application to Presence-Only Data</title><link>https://doi.org/10.48550/arxiv.2607.02786</link><description>DOI: https://doi.org/10.48550/arxiv.2607.02786
-Journal: arXiv
-Publisher: arXiv
-Published: 2026-07-02
-Authors: Laura C. M. Teixeira, Dani Gamerman, Vinicius Peripato, Carolina Levis
-GBIF relevance: GBIF_USED
-
-Joint modeling of multiple point processes is relevant in applications where relationships among processes are of interest, such as in ecological and archaeological studies. Statistical inference becomes particularly challenging when multiple processes are analyzed jointly and the observed data correspond to presence-only patterns, which are subject to preferential sampling and partial observability. This paper proposes a Bayesian joint model for multiple point processes, with application to the</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:2167fbcf-26b4-3c6a-a0a5-cc1ffbd6e26c</guid><category>arXiv</category></item><item><title>A comprehensive reference genome assembly dataset of birds inhabiting Denmark, Greenland, and the Faroe Islands</title><link>https://doi.org/10.1093/gigascience/giag078</link><description>DOI: https://doi.org/10.1093/gigascience/giag078
-Journal: GigaScience
-Publisher: Oxford University Press (OUP)
-Published: 2026-07-07
-Authors: Daniel Bilyeli Øksnebjerg, Sascha Dreyer Nielsen, Guangji Chen, Michael J Andersen, Vanessa Almagro
-GBIF relevance: GBIF_USED
-
-Reference genome assemblies are essential infrastructure for investigating phylogeny and population/conservation genetics of wild organisms. Birds serve as model vertebrates in ecology and evolutionary biology due to their well-documented natural histories and extensive community science data. We release a set of 350 newly assembled avian genomes, which, when combined with 97 previously published genomes, represent 447 of the bird species recorded in Denmark, the Faroe Islands, and Greenland—the</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:03b70ac0-e2b5-398c-aef7-a14d43ffa7d9</guid><category>GigaScience</category></item><item><title>A key to the water boatmen (Hemiptera: Corixidae) of the Canadian prairie provinces, with an updated checklist for Canada and Alaska and salinity ranges for species</title><link>https://doi.org/10.3752/cjai.2026.59</link><description>DOI: https://doi.org/10.3752/cjai.2026.59
-Journal: Canadian Journal of Arthropod Identification
-Publisher: The Biological Survey of Canada
-Published: 2026-06-30
-GBIF relevance: GBIF_CITED
-
-A photographically illustrated identification key to the species of adult water boatmen (Hemiptera: Corixidae) known from the Canadian provinces of Alberta, Saskatchewan, and Manitoba is presented, including brief notes on distribution, ecology, and taxonomy. The key is a synthesis and modification of several previous keys with novel characters and couplets added, particularly for female water boatmen. In addition to the key, an updated checklist for the Corixidae of Canada and Alaska and specie</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:3dd257a0-0060-369e-bc7a-4ee6060093f3</guid><category>Canadian Journal of Arthropod Identification</category></item><item><title>EcoVision: AI-Powered Drone Imaging for Salt Marsh Vegetation Monitoring and Dominance Mapping</title><link>https://doi.org/10.48550/arxiv.2607.06105</link><description>DOI: https://doi.org/10.48550/arxiv.2607.06105
-Journal: arXiv
-Publisher: arXiv
-Published: 2026-07-07
-Authors: Innocent Onyenonachi, Peter J. Lawerance, Nadia Kanwal
-GBIF relevance: GBIF_USED
-
-High-resolution RGB imagery acquired from low-altitude UAV surveys was processed through a modular pipeline incorporating transformer-based semantic segmentation, connected-component vegetation extraction, fine-grained species classification using a ConvNeXt architecture, and grid-based dominance scoring at 2x2m resolution. The framework targeted two ecologically significant halophytic grasses, Spartina maritima and Puccinellia maritima, and was trained using a curated and manually annotated UAV</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:6fa8f977-5c45-387d-b78d-d8a74c8238a8</guid><category>arXiv</category></item><item><title>A revision of Chinese Probolomyrmex Mayr, 1901 (Hymenoptera: Formicidae: Proceratiinae), with descriptions of two new species and a global key to species</title><link>https://doi.org/10.11646/zootaxa.5845.3.4</link><description>DOI: https://doi.org/10.11646/zootaxa.5845.3.4
-Journal: Zootaxa
-Publisher: Magnolia Press
-Published: 2026-07-07
-Authors: TIANQI WU, YING ZHONG, SHUOJIE WANG, JIADONG YIN, YI HUANG
-GBIF relevance: GBIF_CITED
-
-Based on morphological evidence, the ant genus Probolomyrmex Mayr, 1901 in China is revised, indicating the presence of at least five confirmed species, with an additional taxon (P. longinodus Terayama &amp; Ogata, 1988) requiring further clarification. In addition to the previously recorded P. dammermani Wheeler, 1928, P. longiscapus Xu &amp; Zeng, 2000, and P. vieti Eguchi, 2006, two new species are described herein: P. bispinatus sp. nov. from Tibet and P. similis sp. nov. from Guangxi. The new speci</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:9d02bcd3-ea97-3c2b-ad8e-84ddeaca0fb3</guid><category>Zootaxa</category></item><item><title>Integrative Taxonomic Evidence Supports a New Genus of Schizopygopsinae and a Redefinition of the Genus Gymnodiptychus (Cypriniformes, Cyprinidae)</title><link>https://doi.org/10.3390/taxonomy6030043</link><description>DOI: https://doi.org/10.3390/taxonomy6030043
-Journal: Taxonomy
-Publisher: MDPI AG
-Published: 2026-07-07
-Authors: Cai-Xin Liu, Shu-Wei Liu, Lu-Lu Xu, You He, De-Kui He
-GBIF relevance: GBIF_USED
-
-Gymnodiptychus Herzenstein, 1892, a genus of the subfamily Schizopygopsinae, currently comprises three valid species: Gymnodiptychus dybowskii, Gymnodiptychus pachycheilus, and Gymnodiptychus integrigymnatus. Previous molecular phylogenetic studies have suggested that the genus is not monophyletic, but the taxonomic status of Gymnodiptychus integrigymnatus has not been comprehensively reassessed. In this study, we conducted an integrative taxonomic investigation of Gymnodiptychus based on mitoch</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:674f981a-678c-3b2f-92a1-615cc52df2ae</guid><category>Taxonomy</category></item><item><title>The insects as food and feed industry needs integrative solutions</title><link>https://doi.org/10.1016/j.cris.2026.100127</link><description>DOI: https://doi.org/10.1016/j.cris.2026.100127
-Journal: Current Research in Insect Science
-Publisher: Elsevier BV
-Published: 2026-12-31
-Authors: Jacinta D. Kong, Matthew J. Muzzatti, Catherine I. Cullingham, Vivian Hoffmann, Susan M. Bertram
-GBIF relevance: GBIF_CITED
-
-The edible insect industry is inherently multidisciplinary. The increasing interest in edible insect production for food and feed has driven an increasing number of research outputs covering biology, engineering, economics, and more. However, research spanning disciplines lags behind discipline-specific research and there is a need for interdisciplinary research to address emerging challenges and support industrial advancement. Here, we integrate perspectives across biology and economics to high</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:3e316ac8-4b68-3009-88e5-49f9bd6832c0</guid><category>Current Research in Insect Science</category></item><item><title>Malacological collections as educational resources for interactive visual learning and biodiversity exploration</title><link>https://doi.org/10.1007/s44396-026-00037-w</link><description>DOI: https://doi.org/10.1007/s44396-026-00037-w
-Journal: Discover Ecology
-Publisher: Springer Science and Business Media LLC
-Published: 2026-07-07
-Authors: Heliana Custodio, Julieta Motta, Agustina Amoia, Milagros Arregui Longui, Alfredo Vilches
-GBIF relevance: GBIF_CITED
-
-Biodiversity loss remains one of the major environmental challenges worldwide, highlighting the need for educational resources that promote awareness and understanding of biodiversity conservation. Biological collections constitute valuable tools for research, conservation, and education, while virtual collections offer new opportunities to expand access to biodiversity-related materials. This study describes the administration and educational use of a Malacological Collection (MC) and the devel</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:70093340-2166-33f0-90e5-8bf7bdcfcae0</guid><category>Discover Ecology</category></item><item><title>Taxonomic reassessment of the Chinese endemic Lindbergia brevifolia with L. grandiretis confirmed for China</title><link>https://doi.org/10.13158/heia.39.1.2026.243</link><description>DOI: https://doi.org/10.13158/heia.39.1.2026.243
-Journal: Herzogia
-Publisher: Herzogia
-Published: 2026-07-10
-Authors: Kai-Li Kang, Yan-Jiao Dai, Boon-Chuan Ho, Min Li, Xiao Zheng
-GBIF relevance: GBIF_USED
-
-Kang, K.-L., Dai, Y.-J., Ho, B.-C., Li, M., Zheng, X., Yang, Z.-Q., Wei, Y-M. &amp; Peng, T. 2026. Taxonomische Neubewertung der in China endemischen Art Lindbergia brevifolia und Bestätigung von L. grandiretis für China. – Herzogia 39: 243 – 256. Lindbergia grandiretis (Lindb. ex Broth.) Ignatov &amp; Ignatova, die bislang nur aus Armenien, Georgien und Russland bekannt war, wird als neuer Nachweis für China bestätigt. Zur Klärung ihrer Verwandtschaftsbeziehung wurde ein detaillierter morphologischer V</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:5c8230f4-b54d-3a51-8692-1a49bca49671</guid><category>Herzogia</category></item><item><title>Ecological network resilience - Updating projections of ecological networks under optimistic and pessimistic scenarios of biodiversity loss</title><link>https://doi.org/10.1016/j.ecocom.2026.101176</link><description>DOI: https://doi.org/10.1016/j.ecocom.2026.101176
-Journal: Ecological Complexity
-Publisher: Elsevier BV
-Published: 2026-12-31
-Authors: Erik Kusch, Alejandro Ordonez
-GBIF relevance: GBIF_USED
-
-Forecasting ecosystems under climate change requires multi-species approaches that account for ecological interactions through ecological networks. While previous projections have used network approaches mainly focusing on extinction-cascade directionality as a driver of ecological change, few multi-species projections have considered the resilience mechanisms of ecological networks to species extinctions. These mechanisms are link-loss sensitivity (the inverse of a network’s ability to withstan</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:fbb302ee-59b2-370e-bb6f-9cdaf1b69d5d</guid><category>Ecological Complexity</category></item><item><title>SEED MASS AND HYDRATION CHARACTERISTICS OF MEDIASIA MACROPHYLLA (REGEL ET SCHMALH.) PIMENOV</title><link>https://doi.org/10.26577/bb107220263</link><description>DOI: https://doi.org/10.26577/bb107220263
-Journal: Experimental biology
-Publisher: al-Farabi Kazakh National University
-Published: 2026-07-14
-Authors: Zh.Е. Aimenova, F.А. Ubaev, Дуисебаев Duissebayev, G.Е. Islamova, А.М. Есимова
-GBIF relevance: GBIF_USED
-
-Seed biology plays a crucial role in understanding plant reproduction, adaptation, and persistence in natural ecosystems. Studies of rare and endemic species are particularly important because information on their reproductive characteristics remains limited. The present study provides the first assessment of seed mass and hydration properties of the rare endemic species Mediasia macrophylla (Apiaceae). The aim of the study was to analyze seed mass, investigate imbibition dynamics, and visually </description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:2399085c-5276-3ad6-8fa1-a80caea838fd</guid><category>Experimental biology</category></item></channel></rss>
+Evolutionary habitat transitions are known to drive rapid evolution. In fishes, switches between marine and freshwater can promote adaptation in sensory systems; in particular, the disparate visual environments in these aquatic habitats can lead to evolution at all levels of the visual system. We investigate the evolution of dim light-sensitive rhodopsin genes within the sculpin (Cottoidea), a species-rich group of fishes occupying diverse benthic habitats. Two main families include Psychrolutid</description><pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate><guid isPermaLink="false">gbif-literature:f2dc0095-21f5-34fe-94a4-9abd5904036e</guid><category>Journal of Molecular Evolution</category></item></channel></rss>
